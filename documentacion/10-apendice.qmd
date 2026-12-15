@@ -1,0 +1,62 @@
+---
+format:
+  html:
+    toc: true
+    css: justify.css
+---
+
+```{r setup-appendix, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
+library(DT)
+```
+
+# Apéndice {#app}
+
+## Textos de los tratamientos {#sec-textos}
+
+Los textos son los mismos en la ola 2 del Estudio 3 y en la ola 1 de la encuesta factorial. Cada bloque se mostró en varias pantallas, acompañadas de imágenes o gráficos.
+
+### Pobreza
+
+> En los últimos años, una serie de estudios muestran la disminución de la pobreza en Chile durante las recientes décadas. Según un estudio del año 2017 del Programa de las Naciones Unidas Para el Desarrollo (PNUD), junto a un crecimiento económico relativamente acelerado y siempre positivo, en Chile se ha incrementado el ingreso de las familias y se ha ampliado su acceso a bienes, signos evidentes de una transformación de las condiciones de vida. A continuación, le mostraremos unas imágenes que resumen los principales resultados del estudio respecto del tema de la pobreza en Chile.
+>
+> En el año 1990, el porcentaje de pobres en Chile fue de 68%. En otras palabras, de 100 personas, 68 eran pobres en 1990.
+>
+> Luego de 10 años, el porcentaje de pobres en Chile disminuyó al 36%. En otras palabras, de 100 personas, 36 eran pobres en el año 2000.
+>
+> Las estimaciones más recientes indican que la pobreza ha seguido disminuyendo. En el año 2015, el porcentaje de pobres en Chile cayó al 11,7%. En otras palabras, de 100 personas, alrededor de 12 eran pobres en el año 2015.
+
+**Verificación:** "Entre el año 1990 y el año 2015, el porcentaje de pobres en Chile..." (Ha aumentado / No ha cambiado / Ha disminuido).
+
+### Desigualdad
+
+> En los últimos años, una serie de estudios especializados han mostrado que Chile presenta un nivel de desigualdad económica muy alta. Usando datos de varios países, la Organización para la Cooperación y el Desarrollo Económico (OCDE) muestra, que después de México, Chile presenta el nivel de desigualdad de ingresos más alto entre los países analizados.
+>
+> El gráfico que se presenta a continuación muestra la situación de los países OCDE con uno de los indicadores más utilizados para medir desigualdad de ingresos, el indicador 10/10. Este indicador compara los ingresos de los hogares que pertenecen al 10% más rico, con los ingresos de los hogares del 10% más pobre. La cifra del indicador 10/10 indica cuantas veces más altos son los ingresos del 10% más rico respecto del 10% más pobre de los hogares de un país. Por eso mientras más alto el número, mayor desigualdad de ingresos entre los hogares.
+>
+> En el gráfico que observa, Chile aparece en color rojo. El país posee un indicador 10/10 de 26,5, es decir, que el 10% de los hogares más ricos del país poseen en promedio ingresos 26,5 veces más altos que el 10% de los hogares más pobres. Esto significa que, en promedio, por cada \$100.000 que tiene un hogar del 10% más pobre, un hogar del 10% más rico tiene \$2.650.000.
+
+**Verificación:** "En comparación con los países de la OCDE, la desigualdad de ingresos en Chile..." (Es de las más bajas / Es parecida al resto de los países / Es de las más altas).
+
+### Control (consumo de cigarrillos)
+
+> En los últimos años, expertos han producido una serie de estudios que muestran la disminución del consumo de cigarros en Chile durante las recientes décadas. Uno de los estudios más utilizados sobre este tema por el Ministerio de Salud de Chile es la Encuesta Nacional de Salud, la cual ha entregado información sobre el consumo de cigarros en Chile. A continuación, le mostraremos unas imágenes que resumen los principales resultados del estudio respecto del tema del consumo de cigarros en Chile durante las últimas décadas.
+>
+> En el año 2003, el porcentaje de consumo de cigarrillos en Chile fue de 44%. En otras palabras, de 100 personas, 44 eran fumadores en el año 2003.
+>
+> Luego de 7 años, el porcentaje de consumo de cigarrillos en Chile disminuyó al 40%. En otras palabras, de 100 personas, 40 eran fumadores en el año 2010.
+>
+> Las estimaciones más recientes indican que el consumo de cigarrillo ha seguido disminuyendo. En el año 2017, el porcentaje de consumo de cigarrillo en Chile cayó al 33%. En otras palabras, de 100 personas, 33 eran fumadores en el año 2017.
+
+**Verificación:** "Entre el año 2003 y el año 2017, el consumo de cigarrillo en Chile..." (Ha aumentado / No ha disminuido [Estudio 3] o No ha cambiado [factorial] / Ha disminuido).
+
+## Viñetas del módulo factorial {#sec-tabla-vinetas}
+
+Atributos de las 120 viñetas (`input/factorial-vinetas-atributos.csv`). La columna `vig_id` corresponde al sufijo de las variables `p_a_*` y `p_b_*`.
+
+```{r vinetas}
+vig <- read.csv("../input/factorial-vinetas-atributos.csv",
+                colClasses = c(vig_id = "character"), encoding = "UTF-8")
+datatable(vig, rownames = FALSE, filter = "top",
+          options = list(pageLength = 12, scrollX = TRUE))
+```

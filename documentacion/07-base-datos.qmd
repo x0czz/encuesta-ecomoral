@@ -1,0 +1,87 @@
+---
+format:
+  html:
+    toc: true
+    css: justify.css
+---
+
+# Bases de datos {#sec-bases}
+
+Este capítulo documenta la procedencia, el procesamiento y la clasificación de las bases de datos de ambos levantamientos. Su propósito es asegurar la trazabilidad entre los archivos exportados desde Qualtrics, los scripts de procesamiento y las bases finales.
+
+## Fuentes de datos (insumos)
+
+Las bases originales son exportaciones de Qualtrics en formato SPSS. Se guardan en `input/data/original/`, carpeta excluida de git porque contienen datos personales (ver más abajo) y porque las de la encuesta factorial superan el límite de 100 MB de GitHub.
+
+| Estudio | Ola | Archivo | Registros | Variables |
+|---|---|---|---|---|
+| Estudio 3 | 1 | `estudio3/Estudio_3_ola1.sav` | 2.457 | 91 |
+| Estudio 3 | 2 | `estudio3/Estudio_3_ola2.sav` | 1.882 | 108 |
+| Estudio 3 | 3 | `estudio3/Estudio_3_ola3.sav` | 1.489 | 77 |
+| Factorial | 1 | `factorial/factorial_ola1.sav` | 2.334 | 1.330 |
+| Factorial | 2 | `factorial/factorial_ola2.sav` | 1.470 | 1.303 |
+
+: Bases originales {#tbl-originales}
+
+En la carpeta compartida del proyecto, las bases del Estudio 3 están en `data-experimentos2018/datos/Ola 1`, `Ola 2` y `Ola 3`, junto a un libro de códigos HTML por ola (`codebook_w01.html`, etc.); las de la factorial están en `Factorial Survey/datos/`. Los scripts antiguos del proyecto leen las bases desde una carpeta `input/data/original` que no está en la carpeta compartida.
+
+Además, `input/factorial-vinetas-atributos.csv` contiene los atributos de las 120 viñetas, extraídos del cuestionario de la factorial.
+
+### Datos personales en las bases originales
+
+Las exportaciones de Qualtrics contienen:
+
+- `IPAddress`, `LocationLatitude` y `LocationLongitude` (dirección IP y ubicación aproximada de cada respuesta);
+- `ticket`, que incluye el identificador del panelista en Netquest;
+- `ResponseId` y campos de destinatario de Qualtrics.
+
+Estas variables se eliminan en el procesamiento.
+
+## Procedimiento de procesamiento
+
+Los scripts están en `processing/` y se corren en orden desde la raíz del proyecto (`encuesta-ecomoral.Rproj`).
+
+**1. Identificador anónimo (`00-ids.R`).** Extrae el identificador de panelista del `ticket` en las cinco bases y le asigna un número correlativo (`id`), ordenado por la fecha de la primera participación. El mismo `id` se usa en ambos levantamientos, de modo que las 93 personas que respondieron los dos pueden identificarse. La tabla de correspondencia se guarda en `input/data/private/`, también excluida de git.
+
+**2. Procesamiento del Estudio 3 (`e3-01-proc-data.R`).** Para cada ola: conserva a quienes aceptaron participar y completaron la encuesta; si una persona respondió más de una vez, conserva su primera respuesta completa; elimina datos personales y variables de flujo y cuotas de Qualtrics; crea `version_merit` (ola 1) y `tratamiento` (ola 2); y exporta cada ola.
+
+**3. Panel del Estudio 3 (`e3-02-panel-data.R`).** Une las tres olas en formato ancho (sufijos `_w01`, `_w02`, `_w03`) y en formato largo con las variables armonizadas.
+
+**4. Procesamiento de la factorial (`fs-01-proc-data.R`).** Igual que el paso 2, y además convierte las respuestas a las viñetas a números (quita el signo "$" y los puntos de miles), crea `tratamiento` (ola 1), `mazo` y `n_vinetas`.
+
+**5. Viñetas en formato largo (`fs-02-vignettes-long.R`).** Una fila por encuestado, ola y viñeta, con los atributos de la viñeta y las dos respuestas.
+
+**6. Libro de códigos (`99-codebook.R`).** Genera `Libro_de_codigos_Encuesta_Economia_Moral.xlsx` en la raíz del repositorio, con una pestaña por base.
+
+## Armonización entre olas
+
+Al unir las olas del Estudio 3 se resolvieron estas diferencias:
+
+- **Factores para surgir en la vida:** `get_ah_1`, `get_ah_3` y `get_ah_5` son ítems distintos en la ola 1 y en las olas 2 y 3. En la base ancha y larga, los de la ola 1 pasan a llamarse `get_ah_w1_*`.
+- **Escala de meritocracia:** las tres versiones de la ola 1 se combinan en `merit_perc_*` y `merit_pref_*`, igual que la versión única de las olas 2 y 3.
+- **Comuna:** la ola 1 usa una lista acotada de comunas con códigos desde 1065; las olas 2 y 3 usan la lista nacional con códigos 1 a 346. En la base larga la comuna se guarda como texto.
+- **Salario justo:** `Q190_1` y `Q190_3` de la ola 3 se renombran `sal_just_1` y `sal_just_2`.
+- **Nombres con punto:** Qualtrics repitió `merit_perc_scale` en las tres versiones de la ola 1 (`merit_perc_scale.0`, `.1`); se renombran `merit_perc_scale_v01` a `_v03`. Stata no admite puntos en los nombres, así que cualquier otro punto se reemplaza por "_".
+
+## Convenciones de nomenclatura
+
+- **Bases procesadas por ola:** `db_proc_<estudio>_w<ola>`, donde `e3` es el Estudio 3 y `fs` la encuesta factorial (*factorial survey*).
+- **Bases combinadas:** `ecomoral_e3_wide`, `ecomoral_e3_long` y `ecomoral_fs_vignettes_long`.
+- **Formatos:** cada base se exporta en `.RData`, `.dta` y `.sav`.
+
+## Clasificación de las bases de datos
+
+| Base | Unidad | Filas | Contenido |
+|---|---|---|---|
+| `db_proc_e3_w01` | Persona | 2.087 | Estudio 3, ola 1 (línea base) |
+| `db_proc_e3_w02` | Persona | 1.745 | Estudio 3, ola 2 (experimento) |
+| `db_proc_e3_w03` | Persona | 1.406 | Estudio 3, ola 3 (seguimiento) |
+| `ecomoral_e3_wide` | Persona | 2.087 | Las 3 olas en formato ancho; `participa_w02` y `participa_w03` indican permanencia |
+| `ecomoral_e3_long` | Persona x ola | 5.238 | Variables armonizadas de las 3 olas |
+| `db_proc_fs_w01` | Persona | 1.774 | Factorial, ola 1 (experimento + viñetas) |
+| `db_proc_fs_w02` | Persona | 1.234 | Factorial, ola 2 |
+| `ecomoral_fs_vignettes_long` | Persona x ola x viñeta | 35.679 | Respuestas a viñetas con sus atributos |
+
+: Bases procesadas en `output/data/` {#tbl-bases}
+
+Las bases procesadas no tienen IP, ubicación, ticket ni `ResponseId`. Sí conservan sexo, tramo de edad, educación, comuna e ingresos del hogar en tramos. Antes de publicarlas conviene evaluar si esa combinación permite reidentificar a personas en comunas pequeñas.

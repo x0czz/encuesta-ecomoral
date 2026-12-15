@@ -1,0 +1,113 @@
+---
+format:
+  html:
+    toc: true
+    css: justify.css
+---
+
+```{r setup-codebook, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
+library(readxl)
+library(DT)
+
+cb_file <- "../Libro_de_codigos_Encuesta_Economia_Moral.xlsx"
+
+show_cb <- function(sheet) {
+  d <- read_excel(cb_file, sheet = sheet)
+  names(d) <- c("Variable", "Etiqueta", "Tipo", "Categorías", "Casos válidos", "% perdidos")
+  # Las etiquetas muy largas (por ejemplo, el texto del consentimiento) se
+  # acortan en la vista web; el Excel conserva el texto completo
+  largo <- !is.na(d$Etiqueta) & nchar(d$Etiqueta) > 200
+  d$Etiqueta[largo] <- paste0(substr(d$Etiqueta[largo], 1, 200), "…")
+  datatable(d, rownames = FALSE,
+            options = list(pageLength = 15, scrollX = TRUE, autoWidth = FALSE,
+                           language = list(search = "Buscar:",
+                                           lengthMenu = "Mostrar _MENU_ variables",
+                                           info = "Variables _START_ a _END_ de _TOTAL_",
+                                           paginate = list(previous = "Anterior", `next` = "Siguiente"))))
+}
+```
+
+# Libro de códigos {#codebook}
+
+## Introducción
+
+El libro de códigos describe cada variable de las bases procesadas de la Encuesta Economía Moral. Para cada variable indica su nombre, su etiqueta (el texto de la pregunta), su tipo, sus categorías de respuesta, el número de casos válidos y el porcentaje de casos perdidos.
+
+El libro completo está disponible en Excel, en la raíz del repositorio: [`Libro_de_codigos_Encuesta_Economia_Moral.xlsx`](../Libro_de_codigos_Encuesta_Economia_Moral.xlsx). Tiene una pestaña de índice, una pestaña por base y una pestaña con los atributos de las 120 viñetas del módulo factorial.
+
+## Instrucciones
+
+Cada pestaña de abajo corresponde a una base. Las tablas permiten buscar por nombre de variable o por texto de la pregunta, y ordenar por cualquier columna.
+
+El porcentaje de casos perdidos incluye a quienes no vieron la pregunta por el flujo del cuestionario. Por ejemplo, las variables de tiempo de cada tratamiento solo tienen datos para el grupo asignado a ese tratamiento, y cada pregunta de viñeta solo para quienes recibieron ese mazo.
+
+## Bases de datos
+
+::: {.panel-tabset}
+
+### Panel ola 1
+
+`db_proc_e3_w01`: línea base del panel 2019-2020 (2.087 personas).
+
+```{r cb-e3-w1}
+show_cb("db_proc_e3_w01")
+```
+
+### Panel ola 2
+
+`db_proc_e3_w02`: experimento de información del panel 2019-2020 (1.745 personas).
+
+```{r cb-e3-w2}
+show_cb("db_proc_e3_w02")
+```
+
+### Panel ola 3
+
+`db_proc_e3_w03`: seguimiento del panel 2019-2020 (1.406 personas).
+
+```{r cb-e3-w3}
+show_cb("db_proc_e3_w03")
+```
+
+### Panel ancho
+
+`ecomoral_e3_wide`: las tres olas del panel en formato ancho, una fila por persona (2.087 filas). Las variables de cada ola llevan el sufijo `_w01`, `_w02` o `_w03`.
+
+```{r cb-e3-wide}
+show_cb("ecomoral_e3_wide")
+```
+
+### Panel largo
+
+`ecomoral_e3_long`: las tres olas del panel en formato largo, una fila por persona y ola (5.238 filas), con las variables medidas de la misma forma en más de una ola.
+
+```{r cb-e3-long}
+show_cb("ecomoral_e3_long")
+```
+
+### Factorial ola 1
+
+`db_proc_fs_w01`: experimento de información y viñetas del módulo factorial 2020 (1.774 personas).
+
+```{r cb-fs-w1}
+show_cb("db_proc_fs_w01")
+```
+
+### Factorial ola 2
+
+`db_proc_fs_w02`: segunda ola del módulo factorial 2020 (1.234 personas).
+
+```{r cb-fs-w2}
+show_cb("db_proc_fs_w02")
+```
+
+### Viñetas
+
+`ecomoral_fs_vignettes_long`: una fila por persona, ola y viñeta respondida (35.679 filas), con los atributos de la viñeta y las dos respuestas sobre impuestos.
+
+```{r cb-fs-long}
+show_cb("ecomoral_fs_vignettes_long")
+```
+
+:::

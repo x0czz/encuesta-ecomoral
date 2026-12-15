@@ -1,0 +1,50 @@
+---
+format:
+  html:
+    toc: true
+    css: justify.css
+---
+
+# Antecedentes {#sec-background}
+
+## El proyecto
+
+"Economía moral de la meritocracia y preferencias redistributivas" (Fondecyt Regular N.º 1160921, 2016-2020) se propuso analizar la relación entre creencias en la meritocracia y preferencias sobre la redistribución de recursos en Chile. El proyecto original contemplaba tres fases: (1) teoría, significados y prácticas de la meritocracia; (2) contexto, mérito y preferencias; y (3) medición e impactos de la meritocracia en Chile. Las dos primeras combinaron estudios cualitativos (entrevistas y grupos de discusión) con análisis de datos secundarios. Este manual documenta la tercera fase.
+
+El marco conceptual distingue entre la **percepción** de la meritocracia (en qué medida se cree que el esfuerzo y el talento son recompensados en la sociedad) y las **preferencias** por la meritocracia (en qué medida se desea que lo sean) [@castillo_meritocracia_2019]. Los experimentos de encuesta del proyecto se inspiran en estudios que exponen a los participantes a información objetiva sobre desigualdad para observar su efecto sobre creencias y preferencias [@kuziemko_how_2015; @mccall_exposure_2017].
+
+## Cambio de una encuesta presencial a encuestas online
+
+El proyecto original proponía una encuesta de opinión pública cara a cara (N = 1.200). El 26 de noviembre de 2018, el investigador responsable solicitó a FONDECYT reemplazarla por encuestas online, por tres razones:
+
+1. Las encuestas online facilitan las manipulaciones experimentales manteniendo tamaños muestrales considerables.
+2. Su costo es menor, lo que permite incluir más participantes.
+3. Son el diseño habitual en la investigación internacional sobre preferencias redistributivas.
+
+La carta indica que los pilotos se reclutarían mediante avisos en Facebook y los estudios principales con una empresa de paneles online (en ese momento se mencionaba a Survey Sampling International, SSI), y que los cuestionarios se programarían en Qualtrics. También precisa que los experimentos entregan información real, sin engaño, y que el cambio ya contaba con la aprobación del comité de ética (ver @sec-etica). Finalmente, el proveedor de los estudios principales fue **Netquest**.
+
+## Secuencia de levantamientos
+
+La fase cuantitativa avanzó mediante pilotos sucesivos hasta llegar a los dos estudios principales:
+
+| Fecha | Levantamiento | Reclutamiento | Propósito |
+|---|---|---|---|
+| Jul 2018 | Pilotos de desigualdad e ingreso real | Facebook | Primeras pruebas de tratamientos |
+| Oct 2018 | Piloto de pobreza (imágenes vs. video) | Facebook | Formato del tratamiento |
+| Nov 2018 | Piloto pobreza, desigualdad y control | Facebook | Diseño de tres grupos |
+| May 2019 | Piloto pobreza, desigualdad y control | Facebook | Réplica del diseño |
+| Jun-Jul 2019 | Estudio I (piloto Netquest) | Netquest | Prueba con panel online, Gran Santiago |
+| Sep 2019 | Estudio II (piloto de cuotas) | Netquest | Verificar el control de cuotas en Qualtrics |
+| **Nov 2019 - Mar 2020** | **Estudio 3 (3 olas)** | **Netquest** | **Estudio principal** |
+| Jun 2020 | Piloto de la encuesta factorial | Facebook | Prueba de las viñetas |
+| **Sep - Oct 2020** | **Encuesta factorial (2 olas)** | **Netquest** | **Módulo de impuestos** |
+
+: Levantamientos de la fase cuantitativa {#tbl-levantamientos}
+
+Los pilotos no se documentan en este manual. Sus bases y reportes están en la carpeta compartida del proyecto ("Estudio cuantitativo").
+
+## Levantamientos y muestras
+
+La Encuesta Economía Moral reúne dos levantamientos: el panel 2019-2020 (Estudio 3) y el módulo factorial 2020. Ambos comparten el experimento de información (textos de pobreza, desigualdad y control), el proveedor y las cuotas de sexo, edad y educación.
+
+Sin embargo, **cada levantamiento y cada piloto tiene una muestra distinta**. Netquest excluyó del panel 2019-2020 a quienes habían respondido los pilotos de 2019 (estudios I y II). El módulo factorial se cotizó en junio de 2020 como un estudio nuevo, sin volver a contactar a la muestra del panel: solo 93 personas completaron la primera ola de ambos levantamientos (ver @sec-longitudinal). Por eso los experimentos de cada levantamiento se analizan con su propia muestra, y el módulo factorial funciona como una réplica del experimento de información en otra muestra, más un diseño de viñetas.

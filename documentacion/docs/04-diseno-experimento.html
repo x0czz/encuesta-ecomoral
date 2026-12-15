@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>4&nbsp; Diseño de los experimentos – Manual Metodológico de la Encuesta Economía Moral</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./05-diseno-items.html" rel="next">
+<link href="./03-cuestionario.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-fc1eb8c2240a868aeb37263316bb2658.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="justify.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar al contenido principal</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Barra de herramientas">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Hilo de Ariadna"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./04-diseno-experimento.html"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Diseño de los experimentos</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Buscar" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Sitio web">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Manual Metodológico de la Encuesta Economía Moral</a> 
+        <div class="sidebar-tools-main">
+    <a href="https://jus-mer.com/" title="Ejecutar el código" class="quarto-navigation-tool px-1" aria-label="Ejecutar el código"><i class="bi bi-git"></i></a>
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Alternar modo lector">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Buscar"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Presentación</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01-antecedentes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Antecedentes</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02-diseno-encuesta.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Diseño de Encuesta</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03-cuestionario.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Cuestionario</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04-diseno-experimento.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Diseño de los experimentos</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05-diseno-items.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Diseño del cuestionario: ítems</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06-implementacion-encuesta.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Implementación de la encuesta</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07-base-datos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Bases de datos</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08-etica.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Ética</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09-libro-codigos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Libro de códigos</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10-apendice.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Apéndice</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-notas-tecnicas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Ficha Técnica</span></span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Tabla de contenidos</h2>
+   
+  <ul>
+  <li><a href="#experimento-de-información" id="toc-experimento-de-información" class="nav-link active" data-scroll-target="#experimento-de-información"><span class="header-section-number">4.1</span> Experimento de información</a>
+  <ul class="collapse">
+  <li><a href="#objetivo" id="toc-objetivo" class="nav-link" data-scroll-target="#objetivo"><span class="header-section-number">4.1.1</span> Objetivo</a></li>
+  <li><a href="#condiciones" id="toc-condiciones" class="nav-link" data-scroll-target="#condiciones"><span class="header-section-number">4.1.2</span> Condiciones</a></li>
+  <li><a href="#aplicación-en-el-panel-2019-2020-estudio-3" id="toc-aplicación-en-el-panel-2019-2020-estudio-3" class="nav-link" data-scroll-target="#aplicación-en-el-panel-2019-2020-estudio-3"><span class="header-section-number">4.1.3</span> Aplicación en el panel 2019-2020 (Estudio 3)</a></li>
+  <li><a href="#aplicación-en-el-módulo-factorial-2020" id="toc-aplicación-en-el-módulo-factorial-2020" class="nav-link" data-scroll-target="#aplicación-en-el-módulo-factorial-2020"><span class="header-section-number">4.1.4</span> Aplicación en el módulo factorial 2020</a></li>
+  <li><a href="#diferencias-entre-ambas-aplicaciones" id="toc-diferencias-entre-ambas-aplicaciones" class="nav-link" data-scroll-target="#diferencias-entre-ambas-aplicaciones"><span class="header-section-number">4.1.5</span> Diferencias entre ambas aplicaciones</a></li>
+  </ul></li>
+  <li><a href="#sec-vinetas" id="toc-sec-vinetas" class="nav-link" data-scroll-target="#sec-vinetas"><span class="header-section-number">4.2</span> Experimento de viñetas (módulo factorial)</a>
+  <ul class="collapse">
+  <li><a href="#diseño" id="toc-diseño" class="nav-link" data-scroll-target="#diseño"><span class="header-section-number">4.2.1</span> Diseño</a></li>
+  <li><a href="#atributos" id="toc-atributos" class="nav-link" data-scroll-target="#atributos"><span class="header-section-number">4.2.2</span> Atributos</a></li>
+  <li><a href="#mazos-y-asignación" id="toc-mazos-y-asignación" class="nav-link" data-scroll-target="#mazos-y-asignación"><span class="header-section-number">4.2.3</span> Mazos y asignación</a></li>
+  <li><a href="#calidad-de-las-respuestas" id="toc-calidad-de-las-respuestas" class="nav-link" data-scroll-target="#calidad-de-las-respuestas"><span class="header-section-number">4.2.4</span> Calidad de las respuestas</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-experimentos" class="quarto-section-identifier"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Diseño de los experimentos</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="experimento-de-información" class="level2" data-number="4.1">
+<h2 data-number="4.1" class="anchored" data-anchor-id="experimento-de-información"><span class="header-section-number">4.1</span> Experimento de información</h2>
+<section id="objetivo" class="level3" data-number="4.1.1">
+<h3 data-number="4.1.1" class="anchored" data-anchor-id="objetivo"><span class="header-section-number">4.1.1</span> Objetivo</h3>
+<p>El experimento evalúa si recibir información objetiva sobre la evolución de la pobreza o sobre el nivel de desigualdad de ingresos en Chile cambia las creencias sobre qué factores permiten surgir en la vida, la meritocracia y la redistribución <span class="citation" data-cites="maldonado_does_2022">(<a href="#ref-maldonado_does_2022" role="doc-biblioref">Maldonado et&nbsp;al., 2022</a>)</span>. Una de sus hipótesis principales es que la información sobre la disminución de la pobreza fortalece la creencia en el esfuerzo individual. Los experimentos son de información: describen situaciones reales, no incluyen engaño y no manipulan comportamientos.</p>
+</section>
+<section id="condiciones" class="level3" data-number="4.1.2">
+<h3 data-number="4.1.2" class="anchored" data-anchor-id="condiciones"><span class="header-section-number">4.1.2</span> Condiciones</h3>
+<p>Cada participante fue asignado al azar por Qualtrics a una de tres condiciones. Cada condición presenta un texto introductorio y luego una o varias pantallas con cifras, seguido de una pregunta de verificación. Los textos completos están en <a href="10-apendice.html#sec-textos" class="quarto-xref"><span>Sección 10.1</span></a>.</p>
+<div id="tbl-condiciones" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-condiciones-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;4.1: Condiciones del experimento de información
+</figcaption>
+<div aria-describedby="tbl-condiciones-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Condición</th>
+<th>Contenido</th>
+<th>Fuente citada</th>
+<th>Pregunta de verificación</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Pobreza</strong></td>
+<td>La pobreza en Chile bajó de 68% (1990) a 36% (2000) y a 11,7% (2015)</td>
+<td>Estudio del PNUD de 2017</td>
+<td>“Entre el año 1990 y el año 2015, el porcentaje de pobres en Chile…”</td>
+</tr>
+<tr class="even">
+<td><strong>Desigualdad</strong></td>
+<td>Chile es el país más desigual de la OCDE después de México; razón 10/10 de 26,5</td>
+<td>OCDE</td>
+<td>“En comparación con los países de la OCDE, la desigualdad de ingresos en Chile…”</td>
+</tr>
+<tr class="odd">
+<td><strong>Control (placebo)</strong></td>
+<td>El consumo de cigarrillos bajó de 44% (2003) a 40% (2010) y a 33% (2017)</td>
+<td>Encuesta Nacional de Salud, Ministerio de Salud</td>
+<td>“Entre el año 2003 y el año 2017, el consumo de cigarrillo en Chile…”</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>El grupo control recibe información con la misma estructura (una tendencia a la baja con cifras oficiales), pero sobre un tema sin relación con la desigualdad. Así, la comparación aísla el contenido de la información y no el hecho de recibir un texto con cifras.</p>
+</section>
+<section id="aplicación-en-el-panel-2019-2020-estudio-3" class="level3" data-number="4.1.3">
+<h3 data-number="4.1.3" class="anchored" data-anchor-id="aplicación-en-el-panel-2019-2020-estudio-3"><span class="header-section-number">4.1.3</span> Aplicación en el panel 2019-2020 (Estudio 3)</h3>
+<p>En el Estudio 3 el experimento se aplicó en la <strong>ola 2</strong>, entre una línea base (ola 1) y un seguimiento (ola 3). La medición antes y después permite estimar el cambio dentro de cada persona, y la ola 3 permite evaluar si el efecto persiste unas dos semanas después.</p>
+<div id="tbl-grupos-e3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-grupos-e3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;4.2: Asignación de grupos en la ola 2 del Estudio 3
+</figcaption>
+<div aria-describedby="tbl-grupos-e3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Grupo</th>
+<th>Asignados (todos los registros)</th>
+<th>Casos completos</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Control (cigarrillos)</td>
+<td>602</td>
+<td>585</td>
+</tr>
+<tr class="even">
+<td>Pobreza</td>
+<td>602</td>
+<td>578</td>
+</tr>
+<tr class="odd">
+<td>Desigualdad</td>
+<td>603</td>
+<td>582</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Inmediatamente después del tratamiento se miden los factores para surgir en la vida (<code>get_ah_*</code>), un control de atención, la percepción de la pobreza (<code>Q175</code>), igualitarismo y la escala de meritocracia. Las variables <code>time_t1*</code> (pobreza), <code>time_t2*</code> (desigualdad) y <code>time_ctrl*</code> (control) registran el tiempo que cada persona pasó en cada pantalla del tratamiento.</p>
+</section>
+<section id="aplicación-en-el-módulo-factorial-2020" class="level3" data-number="4.1.4">
+<h3 data-number="4.1.4" class="anchored" data-anchor-id="aplicación-en-el-módulo-factorial-2020"><span class="header-section-number">4.1.4</span> Aplicación en el módulo factorial 2020</h3>
+<p>En la encuesta factorial el experimento se aplicó en la <strong>ola 1</strong>, en el primer contacto y sin línea base, justo después de las preguntas de cuotas. A continuación se miden los factores para surgir en la vida y luego comienzan las viñetas sobre impuestos.</p>
+<div id="tbl-grupos-fs" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-grupos-fs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;4.3: Asignación de grupos en la ola 1 de la encuesta factorial
+</figcaption>
+<div aria-describedby="tbl-grupos-fs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Grupo</th>
+<th>Casos completos</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Control (cigarrillos)</td>
+<td>587</td>
+</tr>
+<tr class="even">
+<td>Pobreza</td>
+<td>602</td>
+</tr>
+<tr class="odd">
+<td>Desigualdad</td>
+<td>585</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Este diseño replica el experimento en una muestra nueva y permite estudiar si la información sobre pobreza o desigualdad modifica la evaluación de los impuestos en las viñetas. La segunda interpretación se deduce del orden del cuestionario; no está documentada como objetivo en los archivos del proyecto.</p>
+</section>
+<section id="diferencias-entre-ambas-aplicaciones" class="level3" data-number="4.1.5">
+<h3 data-number="4.1.5" class="anchored" data-anchor-id="diferencias-entre-ambas-aplicaciones"><span class="header-section-number">4.1.5</span> Diferencias entre ambas aplicaciones</h3>
+<ul>
+<li><strong>Medición previa:</strong> el Estudio 3 tiene línea base; la factorial no.</li>
+<li><strong>Persistencia:</strong> el Estudio 3 vuelve a medir <code>get_ah_*</code> y la meritocracia en la ola 3; la ola 2 de la factorial no repite <code>get_ah_*</code>.</li>
+<li><strong>Pregunta de verificación del control:</strong> las alternativas son “Ha aumentado / No ha disminuido / Ha disminuido” en el Estudio 3 y “Ha aumentado / No ha cambiado / Ha disminuido” en la factorial.</li>
+<li><strong>Tercera pantalla del control:</strong> en el cuestionario impreso de la factorial, la pantalla con la cifra de 2017 (pregunta Q5830) aparece sin texto; probablemente se mostró como imagen.</li>
+</ul>
+</section>
+</section>
+<section id="sec-vinetas" class="level2" data-number="4.2">
+<h2 data-number="4.2" class="anchored" data-anchor-id="sec-vinetas"><span class="header-section-number">4.2</span> Experimento de viñetas (módulo factorial)</h2>
+<section id="diseño" class="level3" data-number="4.2.1">
+<h3 data-number="4.2.1" class="anchored" data-anchor-id="diseño"><span class="header-section-number">4.2.1</span> Diseño</h3>
+<p>La encuesta factorial presenta descripciones de personas hipotéticas que varían en ocho atributos, y pregunta por el impuesto a la renta que esas personas pagan y deberían pagar <span class="citation" data-cites="auspurg_factorial_2015">(<a href="#ref-auspurg_factorial_2015" role="doc-biblioref">Auspurg &amp; Hinz, 2015</a>)</span>. Antes de las viñetas, se explica que el impuesto a la renta es el que se descuenta del sueldo de quienes trabajan con contrato y que es distinto de los descuentos de AFP, salud o boletas de honorarios. Un ejemplo de viñeta:</p>
+<blockquote class="blockquote">
+<p>El señor Larraín tiene 45 años, estudió en un colegio municipal y completó la enseñanza básica. Tiene dos hijos y su madre completó estudios técnico-profesionales. Actualmente recibe un sueldo bruto mensual de $1.200.000 pesos.</p>
+</blockquote>
+<p>Después de cada viñeta se pregunta:</p>
+<ul>
+<li><code>p_a_*</code>: ¿Cuánto cree usted que la persona descrita <strong>paga actualmente</strong> en impuesto a la renta?</li>
+<li><code>p_b_*</code>: ¿Cuánto cree usted que la persona descrita <strong>debería pagar</strong> en impuesto a la renta?</li>
+</ul>
+<p>Ambas respuestas son abiertas, en pesos chilenos.</p>
+</section>
+<section id="atributos" class="level3" data-number="4.2.2">
+<h3 data-number="4.2.2" class="anchored" data-anchor-id="atributos"><span class="header-section-number">4.2.2</span> Atributos</h3>
+<div id="tbl-atributos" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-atributos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;4.4: Atributos de las viñetas
+</figcaption>
+<div aria-describedby="tbl-atributos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Atributo</th>
+<th>Niveles</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sexo</td>
+<td>Hombre (“El señor”), mujer (“La señora”)</td>
+</tr>
+<tr class="even">
+<td>Origen del apellido</td>
+<td>Indígena mapuche, europeo no hispano, vasco-castellano, español común</td>
+</tr>
+<tr class="odd">
+<td>Edad</td>
+<td>35, 45 o 55 años (cada una con ±2 años al azar)</td>
+</tr>
+<tr class="even">
+<td>Dependencia del colegio</td>
+<td>Municipal, subvencionado, privado</td>
+</tr>
+<tr class="odd">
+<td>Nivel educacional</td>
+<td>Básica, media, técnico-profesional, universitaria, postgrado</td>
+</tr>
+<tr class="even">
+<td>Número de hijos</td>
+<td>0, 1, 2, 5</td>
+</tr>
+<tr class="odd">
+<td>Educación de la madre</td>
+<td>Básica, media, técnico-profesional, universitaria, postgrado</td>
+</tr>
+<tr class="even">
+<td>Sueldo bruto mensual</td>
+<td>$321.000, $655.000, $1.200.000, $2.500.000, $4.300.000</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>El apellido se elige al azar dentro de listas de cuatro apellidos por origen (por ejemplo, Colipi o Lienlaf para el origen mapuche, Larraín o Undurraga para el vasco-castellano, Klein o Richards para el europeo no hispano, González o Pérez para el español común). El apellido y la edad mostrados a cada persona se guardan como datos incrustados (<code>Indigena1</code>… <code>Espanol4</code>, <code>A35a</code>… <code>A55d</code>).</p>
+</section>
+<section id="mazos-y-asignación" class="level3" data-number="4.2.3">
+<h3 data-number="4.2.3" class="anchored" data-anchor-id="mazos-y-asignación"><span class="header-section-number">4.2.3</span> Mazos y asignación</h3>
+<p>Se construyeron <strong>120 viñetas</strong>, organizadas en <strong>10 mazos de 12</strong>. Dentro del conjunto de viñetas, los niveles de cada atributo están balanceados: 60 hombres y 60 mujeres, 30 viñetas por origen del apellido y por número de hijos, 40 por tramo de edad, 24 por nivel educacional, educación de la madre y sueldo, y 39 a 41 por dependencia del colegio. Cada encuestado recibe un mazo al azar y responde sus 12 viñetas. Las variables se nombran <code>p_a_&lt;mazo&gt;&lt;posición&gt;</code>: <code>p_a_11</code> es la primera viñeta del mazo 1 y <code>p_a_1012</code> la última del mazo 10.</p>
+<div id="tbl-vinetas-n" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-vinetas-n-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;4.5: Viñetas respondidas
+</figcaption>
+<div aria-describedby="tbl-vinetas-n-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th></th>
+<th>Ola 1</th>
+<th>Ola 2</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Casos completos</td>
+<td>1.774</td>
+<td>1.234</td>
+</tr>
+<tr class="even">
+<td>Respondieron las 12 viñetas</td>
+<td>1.716</td>
+<td>1.217</td>
+</tr>
+<tr class="odd">
+<td>Viñetas evaluadas (base larga)</td>
+<td>20.969</td>
+<td>14.710</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>La ola 2 presenta <strong>las mismas 120 viñetas</strong>, pero el mazo se vuelve a sortear: solo 10,7% de quienes respondieron ambas olas recibió el mismo mazo, cifra coherente con una asignación al azar entre 10 mazos. La tabla completa de viñetas y atributos está en <code>input/factorial-vinetas-atributos.csv</code>.</p>
+</section>
+<section id="calidad-de-las-respuestas" class="level3" data-number="4.2.4">
+<h3 data-number="4.2.4" class="anchored" data-anchor-id="calidad-de-las-respuestas"><span class="header-section-number">4.2.4</span> Calidad de las respuestas</h3>
+<p>Las respuestas abiertas en pesos tienen valores extremos que no se han corregido en las bases procesadas. En la base larga hay 419 respuestas de impuesto percibido y 235 de impuesto justo iguales o mayores que el sueldo bruto de la viñeta, además de valores de hasta 10^20. La variable <code>check_sbruto</code> (comprensión de “salario bruto”) y la pregunta <code>Q5231</code> (comprensión de “impuesto a la renta”) pueden usarse para filtrar casos.</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-auspurg_factorial_2015" class="csl-entry" role="listitem">
+Auspurg, K., &amp; Hinz, T. (2015). <em>Factorial Survey Experiments</em>. Thousand Oaks, CA: SAGE.
+</div>
+<div id="ref-maldonado_does_2022" class="csl-entry" role="listitem">
+Maldonado, L., Castillo, J. C., Olivos, F., Iturra, J., &amp; Atria, J. (2022). <em>Does information about economic inequality affect opportunity beliefs? <span>Results</span> from survey experiments in post-authoritarian <span>Chile</span></em>.
+</div>
+</div>
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código desplazable","output":"Salida desplazable"};
+  </script>
+<nav class="page-navigation" aria-label="Página">
+  <div class="nav-page nav-page-previous">
+      <a href="./03-cuestionario.html" class="pagination-link" aria-label="Cuestionario">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Cuestionario</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./05-diseno-items.html" class="pagination-link" aria-label="Diseño del cuestionario: ítems">
+        <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Diseño del cuestionario: ítems</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Economía moral de la meritocracia y preferencias redistributivas (Fondecyt 1160921)</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>This book was built with <a href="https://quarto.org/">Quarto</a>.</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

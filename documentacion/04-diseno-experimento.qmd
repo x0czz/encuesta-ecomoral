@@ -1,0 +1,113 @@
+---
+format:
+  html:
+    toc: true
+    css: justify.css
+---
+
+# Diseño de los experimentos {#sec-experimentos}
+
+## Experimento de información
+
+### Objetivo
+
+El experimento evalúa si recibir información objetiva sobre la evolución de la pobreza o sobre el nivel de desigualdad de ingresos en Chile cambia las creencias sobre qué factores permiten surgir en la vida, la meritocracia y la redistribución [@maldonado_does_2022]. Una de sus hipótesis principales es que la información sobre la disminución de la pobreza fortalece la creencia en el esfuerzo individual. Los experimentos son de información: describen situaciones reales, no incluyen engaño y no manipulan comportamientos.
+
+### Condiciones
+
+Cada participante fue asignado al azar por Qualtrics a una de tres condiciones. Cada condición presenta un texto introductorio y luego una o varias pantallas con cifras, seguido de una pregunta de verificación. Los textos completos están en @sec-textos.
+
+| Condición | Contenido | Fuente citada | Pregunta de verificación |
+|---|---|---|---|
+| **Pobreza** | La pobreza en Chile bajó de 68% (1990) a 36% (2000) y a 11,7% (2015) | Estudio del PNUD de 2017 | "Entre el año 1990 y el año 2015, el porcentaje de pobres en Chile..." |
+| **Desigualdad** | Chile es el país más desigual de la OCDE después de México; razón 10/10 de 26,5 | OCDE | "En comparación con los países de la OCDE, la desigualdad de ingresos en Chile..." |
+| **Control (placebo)** | El consumo de cigarrillos bajó de 44% (2003) a 40% (2010) y a 33% (2017) | Encuesta Nacional de Salud, Ministerio de Salud | "Entre el año 2003 y el año 2017, el consumo de cigarrillo en Chile..." |
+
+: Condiciones del experimento de información {#tbl-condiciones}
+
+El grupo control recibe información con la misma estructura (una tendencia a la baja con cifras oficiales), pero sobre un tema sin relación con la desigualdad. Así, la comparación aísla el contenido de la información y no el hecho de recibir un texto con cifras.
+
+### Aplicación en el panel 2019-2020 (Estudio 3)
+
+En el Estudio 3 el experimento se aplicó en la **ola 2**, entre una línea base (ola 1) y un seguimiento (ola 3). La medición antes y después permite estimar el cambio dentro de cada persona, y la ola 3 permite evaluar si el efecto persiste unas dos semanas después.
+
+| Grupo | Asignados (todos los registros) | Casos completos |
+|---|---|---|
+| Control (cigarrillos) | 602 | 585 |
+| Pobreza | 602 | 578 |
+| Desigualdad | 603 | 582 |
+
+: Asignación de grupos en la ola 2 del Estudio 3 {#tbl-grupos-e3}
+
+Inmediatamente después del tratamiento se miden los factores para surgir en la vida (`get_ah_*`), un control de atención, la percepción de la pobreza (`Q175`), igualitarismo y la escala de meritocracia. Las variables `time_t1*` (pobreza), `time_t2*` (desigualdad) y `time_ctrl*` (control) registran el tiempo que cada persona pasó en cada pantalla del tratamiento.
+
+### Aplicación en el módulo factorial 2020
+
+En la encuesta factorial el experimento se aplicó en la **ola 1**, en el primer contacto y sin línea base, justo después de las preguntas de cuotas. A continuación se miden los factores para surgir en la vida y luego comienzan las viñetas sobre impuestos.
+
+| Grupo | Casos completos |
+|---|---|
+| Control (cigarrillos) | 587 |
+| Pobreza | 602 |
+| Desigualdad | 585 |
+
+: Asignación de grupos en la ola 1 de la encuesta factorial {#tbl-grupos-fs}
+
+Este diseño replica el experimento en una muestra nueva y permite estudiar si la información sobre pobreza o desigualdad modifica la evaluación de los impuestos en las viñetas. La segunda interpretación se deduce del orden del cuestionario; no está documentada como objetivo en los archivos del proyecto.
+
+### Diferencias entre ambas aplicaciones
+
+- **Medición previa:** el Estudio 3 tiene línea base; la factorial no.
+- **Persistencia:** el Estudio 3 vuelve a medir `get_ah_*` y la meritocracia en la ola 3; la ola 2 de la factorial no repite `get_ah_*`.
+- **Pregunta de verificación del control:** las alternativas son "Ha aumentado / No ha disminuido / Ha disminuido" en el Estudio 3 y "Ha aumentado / No ha cambiado / Ha disminuido" en la factorial.
+- **Tercera pantalla del control:** en el cuestionario impreso de la factorial, la pantalla con la cifra de 2017 (pregunta Q5830) aparece sin texto; probablemente se mostró como imagen.
+
+## Experimento de viñetas (módulo factorial) {#sec-vinetas}
+
+### Diseño
+
+La encuesta factorial presenta descripciones de personas hipotéticas que varían en ocho atributos, y pregunta por el impuesto a la renta que esas personas pagan y deberían pagar [@auspurg_factorial_2015]. Antes de las viñetas, se explica que el impuesto a la renta es el que se descuenta del sueldo de quienes trabajan con contrato y que es distinto de los descuentos de AFP, salud o boletas de honorarios. Un ejemplo de viñeta:
+
+> El señor Larraín tiene 45 años, estudió en un colegio municipal y completó la enseñanza básica. Tiene dos hijos y su madre completó estudios técnico-profesionales. Actualmente recibe un sueldo bruto mensual de $1.200.000 pesos.
+
+Después de cada viñeta se pregunta:
+
+- `p_a_*`: ¿Cuánto cree usted que la persona descrita **paga actualmente** en impuesto a la renta?
+- `p_b_*`: ¿Cuánto cree usted que la persona descrita **debería pagar** en impuesto a la renta?
+
+Ambas respuestas son abiertas, en pesos chilenos.
+
+### Atributos
+
+| Atributo | Niveles |
+|---|---|
+| Sexo | Hombre ("El señor"), mujer ("La señora") |
+| Origen del apellido | Indígena mapuche, europeo no hispano, vasco-castellano, español común |
+| Edad | 35, 45 o 55 años (cada una con ±2 años al azar) |
+| Dependencia del colegio | Municipal, subvencionado, privado |
+| Nivel educacional | Básica, media, técnico-profesional, universitaria, postgrado |
+| Número de hijos | 0, 1, 2, 5 |
+| Educación de la madre | Básica, media, técnico-profesional, universitaria, postgrado |
+| Sueldo bruto mensual | $321.000, $655.000, $1.200.000, $2.500.000, $4.300.000 |
+
+: Atributos de las viñetas {#tbl-atributos}
+
+El apellido se elige al azar dentro de listas de cuatro apellidos por origen (por ejemplo, Colipi o Lienlaf para el origen mapuche, Larraín o Undurraga para el vasco-castellano, Klein o Richards para el europeo no hispano, González o Pérez para el español común). El apellido y la edad mostrados a cada persona se guardan como datos incrustados (`Indigena1`... `Espanol4`, `A35a`... `A55d`).
+
+### Mazos y asignación
+
+Se construyeron **120 viñetas**, organizadas en **10 mazos de 12**. Dentro del conjunto de viñetas, los niveles de cada atributo están balanceados: 60 hombres y 60 mujeres, 30 viñetas por origen del apellido y por número de hijos, 40 por tramo de edad, 24 por nivel educacional, educación de la madre y sueldo, y 39 a 41 por dependencia del colegio. Cada encuestado recibe un mazo al azar y responde sus 12 viñetas. Las variables se nombran `p_a_<mazo><posición>`: `p_a_11` es la primera viñeta del mazo 1 y `p_a_1012` la última del mazo 10.
+
+| | Ola 1 | Ola 2 |
+|---|---|---|
+| Casos completos | 1.774 | 1.234 |
+| Respondieron las 12 viñetas | 1.716 | 1.217 |
+| Viñetas evaluadas (base larga) | 20.969 | 14.710 |
+
+: Viñetas respondidas {#tbl-vinetas-n}
+
+La ola 2 presenta **las mismas 120 viñetas**, pero el mazo se vuelve a sortear: solo 10,7% de quienes respondieron ambas olas recibió el mismo mazo, cifra coherente con una asignación al azar entre 10 mazos. La tabla completa de viñetas y atributos está en `input/factorial-vinetas-atributos.csv`.
+
+### Calidad de las respuestas
+
+Las respuestas abiertas en pesos tienen valores extremos que no se han corregido en las bases procesadas. En la base larga hay 419 respuestas de impuesto percibido y 235 de impuesto justo iguales o mayores que el sueldo bruto de la viñeta, además de valores de hasta 10^20. La variable `check_sbruto` (comprensión de "salario bruto") y la pregunta `Q5231` (comprensión de "impuesto a la renta") pueden usarse para filtrar casos.

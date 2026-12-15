@@ -1,0 +1,121 @@
+vig_id,mazo,posicion,sexo,apellido_origen,campo_apellido,edad_tramo,campo_edad,dependencia_colegio,educacion,hijos,educacion_madre,sueldo_bruto
+11,1,1,Hombre,Vasco-castellano,Vasco-Castellano1,45,45a,Municipal,Básica,2,Técnico-profesional,1200000
+12,1,2,Hombre,Español común,Espanol1,55,55a,Municipal,Universitaria,1,Básica,2500000
+13,1,3,Mujer,Vasco-castellano,Vasco-Castellano2,55,55b,Privado,Básica,0,Universitaria,655000
+14,1,4,Hombre,Europeo no hispano,Europeo1,55,55c,Privado,Postgrado,0,Postgrado,4300000
+15,1,5,Mujer,Indígena (mapuche),Indigena1,35,35a,Subvencionado,Postgrado,5,Básica,655000
+16,1,6,Hombre,Indígena (mapuche),Indigena2,45,45b,Subvencionado,Universitaria,2,Postgrado,1200000
+17,1,7,Mujer,Europeo no hispano,Europeo2,45,45c,Subvencionado,Media,1,Universitaria,2500000
+18,1,8,Mujer,Español común,Espanol2,45,45d,Municipal,Media,0,Postgrado,2500000
+19,1,9,Mujer,Europeo no hispano,Europeo3,35,35b,Municipal,Técnico-profesional,0,Técnico-profesional,321000
+110,1,10,Mujer,Vasco-castellano,Vasco-Castellano3,35,35c,Privado,Básica,5,Básica,655000
+111,1,11,Mujer,Indígena (mapuche),Indigena3,35,35d,Subvencionado,Universitaria,2,Media,4300000
+112,1,12,Hombre,Español común,Espanol3,55,55d,Privado,Técnico-profesional,1,Media,321000
+21,2,1,Mujer,Indígena (mapuche),Indigena1,45,45a,Privado,Técnico-profesional,0,Básica,4300000
+22,2,2,Hombre,Vasco-castellano,Vasco-Castellano1,55,55a,Privado,Universitaria,2,Básica,321000
+23,2,3,Hombre,Europeo no hispano,Europeo1,55,55b,Municipal,Básica,1,Postgrado,1200000
+24,2,4,Mujer,Español común,Espanol1,35,35a,Privado,Universitaria,0,Universitaria,2500000
+25,2,5,Mujer,Europeo no hispano,Europeo2,35,35b,Subvencionado,Postgrado,1,Técnico-profesional,1200000
+26,2,6,Hombre,Vasco-castellano,Vasco-Castellano2,45,45b,Subvencionado,Básica,1,Postgrado,321000
+27,2,7,Hombre,Español común,Espanol2,45,45c,Privado,Postgrado,5,Media,655000
+28,2,8,Hombre,Indígena (mapuche),Indigena2,55,55c,Municipal,Postgrado,2,Media,655000
+29,2,9,Hombre,Indígena (mapuche),Indigena3,45,45d,Municipal,Media,0,Universitaria,321000
+210,2,10,Mujer,Europeo no hispano,Europeo3,55,55d,Subvencionado,Básica,2,Media,4300000
+211,2,11,Mujer,Vasco-castellano,Vasco-Castellano3,35,35c,Municipal,Técnico-profesional,5,Básica,4300000
+212,2,12,Mujer,Indígena (mapuche),Indigena4,55,55b,Subvencionado,Media,5,Técnico-profesional,2500000
+31,3,1,Mujer,Vasco-castellano,Vasco-Castellano1,35,35a,Subvencionado,Universitaria,1,Postgrado,655000
+32,3,2,Hombre,Español común,Espanol1,45,45a,Subvencionado,Media,1,Básica,4300000
+33,3,3,Mujer,Indígena (mapuche),Indigena1,35,35b,Privado,Básica,2,Postgrado,1200000
+34,3,4,Mujer,Vasco-castellano,Vasco-Castellano2,45,45b,Subvencionado,Técnico-profesional,1,Universitaria,2500000
+35,3,5,Mujer,Indígena (mapuche),Indigena2,55,55a,Privado,Universitaria,0,Técnico-profesional,1200000
+36,3,6,Mujer,Europeo no hispano,Europeo1,45,45c,Privado,Básica,2,Media,4300000
+37,3,7,Hombre,Español común,Espanol2,55,55b,Municipal,Media,5,Técnico-profesional,321000
+38,3,8,Hombre,Vasco-castellano,Vasco-Castellano3,55,55c,Municipal,Postgrado,0,Media,1200000
+39,3,9,Hombre,Europeo no hispano,Europeo2,55,55d,Subvencionado,Técnico-profesional,5,Media,2500000
+310,3,10,Hombre,Indígena (mapuche),Indigena3,35,35c,Municipal,Técnico-profesional,5,Universitaria,321000
+311,3,11,Hombre,Español común,Espanol3,45,45d,Subvencionado,Postgrado,2,Técnico-profesional,655000
+312,3,12,Mujer,Europeo no hispano,Europeo3,35,35d,Privado,Universitaria,0,Básica,321000
+41,4,1,Mujer,Indígena (mapuche),Indigena1,45,45a,Privado,Técnico-profesional,1,Media,1200000
+42,4,2,Mujer,Vasco-castellano,Vasco-Castellano1,35,35a,Subvencionado,Postgrado,1,Universitaria,321000
+43,4,3,Hombre,Europeo no hispano,Europeo1,35,35b,Municipal,Universitaria,0,Media,655000
+44,4,4,Mujer,Europeo no hispano,Europeo2,55,55a,Privado,Universitaria,2,Media,2500000
+45,4,5,Mujer,Vasco-castellano,Vasco-Castellano2,35,35c,Municipal,Postgrado,0,Básica,1200000
+46,4,6,Hombre,Vasco-castellano,Vasco-Castellano3,45,45b,Municipal,Técnico-profesional,1,Básica,321000
+47,4,7,Hombre,Indígena (mapuche),Indigena2,45,45c,Privado,Postgrado,5,Postgrado,2500000
+48,4,8,Mujer,Español común,Espanol1,35,35d,Privado,Media,2,Técnico-profesional,4300000
+49,4,9,Hombre,Español común,Espanol2,45,45d,Subvencionado,Media,0,Básica,655000
+410,4,10,Hombre,Español común,Espanol3,55,55b,Subvencionado,Básica,2,Universitaria,4300000
+411,4,11,Hombre,Vasco-castellano,Vasco-Castellano4,55,55c,Municipal,Básica,5,Técnico-profesional,2500000
+412,4,12,Mujer,Europeo no hispano,Europeo3,55,55d,Subvencionado,Técnico-profesional,5,Postgrado,4300000
+51,5,1,Hombre,Vasco-castellano,Vasco-Castellano1,55,55a,Subvencionado,Técnico-profesional,1,Media,4300000
+52,5,2,Hombre,Europeo no hispano,Europeo1,35,35a,Privado,Media,5,Media,321000
+53,5,3,Hombre,Indígena (mapuche),Indigena1,45,45a,Subvencionado,Técnico-profesional,2,Técnico-profesional,321000
+54,5,4,Mujer,Español común,Espanol1,55,55b,Municipal,Postgrado,5,Postgrado,2500000
+55,5,5,Mujer,Indígena (mapuche),Indigena2,45,45b,Subvencionado,Básica,5,Universitaria,655000
+56,5,6,Hombre,Español común,Espanol2,35,35b,Privado,Técnico-profesional,2,Técnico-profesional,1200000
+57,5,7,Mujer,Vasco-castellano,Vasco-Castellano2,55,55c,Municipal,Media,2,Universitaria,655000
+58,5,8,Mujer,Indígena (mapuche),Indigena3,45,45c,Municipal,Universitaria,5,Postgrado,655000
+59,5,9,Mujer,Vasco-castellano,Vasco-Castellano3,35,35c,Subvencionado,Media,0,Técnico-profesional,1200000
+510,5,10,Hombre,Europeo no hispano,Europeo2,45,45d,Privado,Postgrado,1,Básica,1200000
+511,5,11,Hombre,Europeo no hispano,Europeo3,35,35d,Municipal,Universitaria,1,Universitaria,4300000
+512,5,12,Hombre,Español común,Espanol3,55,55d,Privado,Básica,0,Básica,2500000
+61,6,1,Hombre,Indígena (mapuche),Indigena1,35,35a,Municipal,Básica,1,Media,1200000
+62,6,2,Hombre,Europeo no hispano,Europeo1,35,35b,Municipal,Media,2,Postgrado,2500000
+63,6,3,Mujer,Europeo no hispano,Europeo2,45,45a,Subvencionado,Universitaria,0,Técnico-profesional,2500000
+64,6,4,Mujer,Español común,Espanol1,35,35c,Privado,Técnico-profesional,5,Universitaria,1200000
+65,6,5,Hombre,Español común,Espanol2,45,45b,Privado,Universitaria,5,Universitaria,4300000
+66,6,6,Mujer,Indígena (mapuche),Indigena2,55,55a,Municipal,Media,1,Técnico-profesional,321000
+67,6,7,Hombre,Europeo no hispano,Europeo3,45,45c,Privado,Técnico-profesional,0,Técnico-profesional,655000
+68,6,8,Mujer,Europeo no hispano,Europeo4,45,45d,Privado,Postgrado,2,Universitaria,321000
+69,6,9,Hombre,Vasco-castellano,Vasco-Castellano1,55,55b,Subvencionado,Postgrado,0,Postgrado,4300000
+610,6,10,Hombre,Vasco-castellano,Vasco-Castellano2,35,35d,Subvencionado,Media,5,Media,1200000
+611,6,11,Hombre,Español común,Espanol3,35,35a,Municipal,Básica,1,Básica,655000
+612,6,12,Mujer,Vasco-castellano,Vasco-Castellano3,55,55c,Subvencionado,Universitaria,2,Básica,321000
+71,7,1,Hombre,Europeo no hispano,Europeo1,45,45a,Subvencionado,Universitaria,5,Básica,1200000
+72,7,2,Hombre,Europeo no hispano,Europeo2,55,55a,Privado,Media,5,Básica,1200000
+73,7,3,Hombre,Español común,Espanol1,35,35a,Subvencionado,Postgrado,2,Técnico-profesional,4300000
+74,7,4,Mujer,Vasco-castellano,Vasco-Castellano1,45,45b,Municipal,Postgrado,0,Media,2500000
+75,7,5,Mujer,Español común,Espanol2,35,35b,Privado,Postgrado,1,Postgrado,655000
+76,7,6,Mujer,Vasco-castellano,Vasco-Castellano2,45,45c,Privado,Técnico-profesional,2,Postgrado,655000
+77,7,7,Mujer,Indígena (mapuche),Indigena1,45,45d,Municipal,Media,0,Media,4300000
+78,7,8,Mujer,Vasco-castellano,Vasco-Castellano3,55,55b,Privado,Básica,5,Técnico-profesional,321000
+79,7,9,Mujer,Español común,Espanol3,55,55c,Municipal,Universitaria,1,Universitaria,1200000
+710,7,10,Hombre,Indígena (mapuche),Indigena2,35,35c,Municipal,Técnico-profesional,2,Postgrado,2500000
+711,7,11,Mujer,Indígena (mapuche),Indigena3,35,35d,Privado,Básica,1,Universitaria,2500000
+712,7,12,Hombre,Europeo no hispano,Europeo3,55,55d,Subvencionado,Media,0,Universitaria,655000
+81,8,1,Mujer,Vasco-castellano,Vasco-Castellano1,55,55a,Municipal,Universitaria,5,Técnico-profesional,4300000
+82,8,2,Mujer,Español común,Espanol1,45,45a,Privado,Universitaria,1,Técnico-profesional,4300000
+83,8,3,Mujer,Español común,Espanol2,35,35a,Subvencionado,Postgrado,0,Media,321000
+84,8,4,Mujer,Europeo no hispano,Europeo1,55,55b,Municipal,Técnico-profesional,1,Postgrado,655000
+85,8,5,Hombre,Vasco-castellano,Vasco-Castellano2,35,35b,Privado,Media,2,Universitaria,655000
+86,8,6,Hombre,Indígena (mapuche),Indigena1,55,55c,Subvencionado,Técnico-profesional,0,Básica,2500000
+87,8,7,Hombre,Indígena (mapuche),Indigena2,35,35c,Privado,Media,1,Media,655000
+88,8,8,Hombre,Europeo no hispano,Europeo2,45,45b,Municipal,Postgrado,2,Universitaria,321000
+89,8,9,Mujer,Indígena (mapuche),Indigena3,55,55d,Subvencionado,Postgrado,5,Universitaria,1200000
+810,8,10,Hombre,Vasco-castellano,Vasco-Castellano3,45,45c,Privado,Media,5,Postgrado,4300000
+811,8,11,Hombre,Europeo no hispano,Europeo3,35,35d,Subvencionado,Básica,2,Básica,2500000
+812,8,12,Mujer,Español común,Espanol3,45,45d,Municipal,Básica,0,Media,1200000
+91,9,1,Hombre,Indígena (mapuche),Indigena1,35,35a,Privado,Básica,1,Técnico-profesional,4300000
+92,9,2,Mujer,Español común,Espanol1,45,45a,Subvencionado,Básica,0,Postgrado,321000
+93,9,3,Mujer,Indígena (mapuche),Indigena2,55,55a,Municipal,Postgrado,1,Básica,4300000
+94,9,4,Mujer,Vasco-castellano,Vasco-Castellano1,35,35b,Subvencionado,Media,1,Media,2500000
+95,9,5,Hombre,Español común,Espanol2,55,55b,Subvencionado,Técnico-profesional,0,Universitaria,1200000
+96,9,6,Hombre,Vasco-castellano,Vasco-Castellano2,45,45b,Privado,Universitaria,5,Media,2500000
+97,9,7,Hombre,Español común,Espanol3,35,35c,Subvencionado,Universitaria,5,Postgrado,321000
+98,9,8,Mujer,Indígena (mapuche),Indigena3,55,55c,Privado,Postgrado,2,Básica,321000
+99,9,9,Hombre,Vasco-castellano,Vasco-Castellano3,45,45c,Municipal,Universitaria,2,Universitaria,1200000
+910,9,10,Hombre,Europeo no hispano,Europeo1,35,35d,Municipal,Básica,0,Técnico-profesional,655000
+911,9,11,Mujer,Europeo no hispano,Europeo2,45,45d,Municipal,Técnico-profesional,5,Técnico-profesional,655000
+912,9,12,Mujer,Español común,Espanol4,55,55d,Privado,Media,2,Postgrado,1200000
+101,10,1,Mujer,Indígena (mapuche),Indigena1,45,45a,Municipal,Media,2,Básica,4300000
+102,10,2,Mujer,Español común,Espanol1,55,55a,Subvencionado,Técnico-profesional,2,Media,655000
+103,10,3,Mujer,Español común,Espanol2,45,45b,Municipal,Básica,5,Media,321000
+104,10,4,Hombre,Europeo no hispano,Europeo1,35,35a,Municipal,Postgrado,5,Universitaria,4300000
+105,10,5,Mujer,Europeo no hispano,Europeo2,55,55b,Privado,Media,1,Postgrado,321000
+106,10,6,Hombre,Vasco-castellano,Vasco-Castellano1,45,45c,Privado,Postgrado,1,Técnico-profesional,2500000
+107,10,7,Mujer,Español común,Espanol3,35,35b,Municipal,Técnico-profesional,2,Básica,2500000
+108,10,8,Hombre,Indígena (mapuche),Indigena2,55,55c,Privado,Básica,0,Universitaria,2500000
+109,10,9,Hombre,Indígena (mapuche),Indigena3,35,35c,Subvencionado,Universitaria,0,Postgrado,321000
+1010,10,10,Mujer,Europeo no hispano,Europeo3,45,45d,Subvencionado,Básica,5,Básica,1200000
+1011,10,11,Hombre,Vasco-castellano,Vasco-Castellano2,35,35d,Privado,Técnico-profesional,0,Postgrado,4300000
+1012,10,12,Hombre,Indígena (mapuche),Indigena4,55,55d,Subvencionado,Universitaria,1,Técnico-profesional,655000

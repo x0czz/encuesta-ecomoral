@@ -1,0 +1,18 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+
+/.quarto/
+**/.quarto/
+**/*.quarto_ipynb
+documentacion/*_files/
+documentacion/*_cache/
+
+# Bases originales de Qualtrics: contienen IP, ubicación e identificador de
+# Netquest, y las de la factorial superan el límite de 100 MB de GitHub
+input/data/original/
+
+# Tabla de correspondencia entre identificador de Netquest e id anónimo
+input/data/private/
