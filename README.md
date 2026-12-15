@@ -51,7 +51,7 @@ Paquetes de R: `haven`, `dplyr`, `tidyr`, `labelled`, `writexl`. Para el manual:
 Las bases originales de Qualtrics contienen la dirección IP, la latitud y longitud de cada encuestado y el identificador de panelista de Netquest (variable `ticket`). Por eso:
 
 - `input/data/original/` e `input/data/private/` están excluidas en `.gitignore`. Además, las bases originales de la factorial pesan más de 100 MB, el límite de GitHub.
-- Las bases de `output/data/` no tienen IP, ubicación, correo, ticket ni ResponseId. Sí conservan sexo, tramo de edad, educación, comuna e ingresos; antes de publicarlas, conviene confirmar con el equipo si se agregan restricciones de acceso.
+- Las bases de `output/data/` no tienen IP, ubicación, correo, ticket ni ResponseId. Sí conservan sexo, tramo de edad, educación, comuna e ingresos; antes de publicarlas.
 
 ## Descargas
 
