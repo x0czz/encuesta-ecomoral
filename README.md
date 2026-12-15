@@ -9,7 +9,7 @@ La encuesta es online (Qualtrics, panel de Netquest) y tiene dos levantamientos:
 
 **Cada levantamiento tiene una muestra distinta.** El módulo factorial no volvió a encuestar a los participantes del panel 2019-2020 (solo 93 personas respondieron ambos), y los pilotos previos también usaron muestras propias. Los experimentos deben analizarse con la muestra de su levantamiento.
 
-[Manual metodológico](documentacion/docs/index.html) (se genera con Quarto desde `documentacion/`)
+**[Manual metodológico](https://x0czz.github.io/encuesta-ecomoral/documentacion/docs/)** (se genera con Quarto desde `documentacion/`)
 
 ## Estructura
 
