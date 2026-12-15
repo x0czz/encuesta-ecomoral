@@ -1,0 +1,121 @@
+---
+format:
+  html:
+    toc: true
+    css: justify.css
+---
+
+# Instrumento {#sec-instrumento}
+
+El instrumento de la Encuesta Economía Moral es un cuestionario web autoaplicado, programado por el equipo del proyecto en Qualtrics. Todas las olas siguen la misma secuencia: consentimiento informado, preguntas de cuota (sexo, edad y educación), módulos temáticos y experimentos, y preguntas sociodemográficas. El cuestionario combina ítems diseñados por el equipo con baterías adaptadas de encuestas internacionales, y contiene dos experimentos: uno de información, aplicado en ambos levantamientos, y uno de viñetas, aplicado solo en el módulo factorial.
+
+## Consentimiento informado
+
+Cada ola comienza con un consentimiento informado en pantalla, salvo la ola 3 del panel 2019-2020. El texto informa:
+
+- el título y el objetivo del estudio, y su patrocinio por FONDECYT;
+- que la participación consiste en responder un cuestionario de como máximo 15 minutos;
+- que no hay riesgos importantes ni beneficios directos;
+- que la participación es voluntaria y puede interrumpirse en cualquier momento;
+- que las respuestas son confidenciales y se usarán de manera anónima, solo con fines académicos;
+- los datos de contacto del investigador responsable y del Comité de Ética de la Investigación de la Facultad de Ciencias Sociales de la Universidad de Chile.
+
+### Modo de aplicación
+
+El consentimiento se aplicó en línea, como la primera pantalla del cuestionario en Qualtrics, antes de cualquier pregunta. La persona lo leía en pantalla y no firmaba ningún documento: para continuar debía marcar "ACEPTO participar en este estudio". Si marcaba que no aceptaba, la encuesta terminaba y Qualtrics la redirigía a Netquest, que registraba que no había aceptado participar.
+
+La respuesta queda guardada en la base de cada ola, en la variable `Intro` del panel o `consen` del módulo factorial, y las bases procesadas conservan solo a quienes aceptaron. Como el consentimiento se pedía al inicio de cada ola, las personas volvían a aceptar cada vez que respondían, salvo en la ola 3 del panel.
+
+| Levantamiento | Ola | Consentimiento | Variable |
+| --- | --- | --- | --- |
+| Panel 2019-2020 | 1 | Sí | `Intro` |
+|  | 2 | Sí; avisa además que la persona será recontactada | `Intro` |
+|  | 3 | No; la ola comienza con un saludo y pasa directo a las preguntas | — |
+| Módulo factorial 2020 | 1 | Sí | `consen` |
+|  | 2 | Sí | `consen` |
+
+El saludo de la ola 3 anuncia "información general sobre el estudio", pero el cuestionario impreso no la incluye. Los archivos del proyecto no permiten saber si el bloque se borró después de la aplicación o si la ola se aplicó sin consentimiento.
+
+## Módulos de preguntas
+
+Las preguntas se agrupan en cinco módulos. La tabla indica en qué ola se aplicó cada batería.
+
+| Módulo | Batería | Panel ola 1 | Panel ola 2 | Panel ola 3 | Factorial ola 1 | Factorial ola 2 |
+| --- | --- | --- | --- | --- | --- | --- |
+| I. Meritocracia | Percepción y preferencia por la meritocracia | ✓ | ✓ | ✓ |  | ✓ |
+|  | Talento o esfuerzo | ✓ | ✓ | ✓ |  |  |
+|  | Factores para surgir en la vida | ✓ | ✓ | ✓ | ✓ |  |
+| II. Desigualdad y redistribución | Igualitarismo | ✓ | ✓ | ✓ |  |  |
+|  | Salarios percibidos y justos | ✓ |  | ✓ | ✓ | ✓ |
+|  | Estatus subjetivo | ✓ |  | ✓ | ✓ | ✓ |
+|  | Percepción de la pobreza | ✓ | ✓ |  |  |  |
+|  | Creencias neoliberales |  |  | ✓ |  |  |
+|  | Atribuciones de la pobreza y la riqueza |  |  |  |  | ✓ |
+|  | Redistribución y confianza en el uso de impuestos |  |  |  | ✓ |  |
+| III. Experimento de información | Texto de tratamiento y pregunta de verificación |  | ✓ |  | ✓ |  |
+| IV. Viñetas | Impuesto a la renta percibido y justo |  |  |  | ✓ | ✓ |
+| V. Sociodemográficas | Sexo, edad, educación, comuna | ✓ | ✓ | ✓ | ✓ | ✓ |
+|  | Actividad, ingresos del hogar, posición política | ✓ |  |  | ✓ |  |
+|  | Nacionalidad |  |  | ✓ |  |  |
+
+El módulo factorial agrega dos preguntas de comprensión: qué es el impuesto a la renta y qué es el salario bruto. Ambas sirven para evaluar si la persona entendió las viñetas.
+
+## Origen de los ítems y adaptaciones
+
+Las baterías de meritocracia son propias del proyecto. Las de desigualdad y redistribución provienen en su mayoría de encuestas internacionales y fueron traducidas y adaptadas al contexto chileno.
+
+| Batería | Origen | Adaptación |
+| --- | --- | --- |
+| Percepción y preferencia por la meritocracia | Escala desarrollada por el equipo del proyecto (Castillo et al., 2019) | Ocho ítems sobre esfuerzo, talento, padres ricos y contactos. En la ola 1 del panel se probaron tres formatos de presentación |
+| Talento o esfuerzo | Equipo del proyecto | Tres preguntas en escala de 1 (el talento) a 7 (el esfuerzo): qué importa para salir adelante, qué debería importar y a qué atribuye la persona sus logros |
+| Factores para surgir en la vida | ISSP 2009, en la versión usada por McCall et al. (2017) | Traducidos. La ola 1 usó un subconjunto (padres educados, ambición, contactos, contactos políticos, origen étnico, sexo); las olas 2 y 3 y la factorial usaron otro (familia rica, buena educación propia, trabajo duro) y agregaron dos ítems sobre educación |
+| Igualitarismo | Escala de igualitarismo de Feldman y Steenbergen (2001), de la encuesta ANES | Traducidos y referidos a Chile; se usan cuatro ítems |
+| Salarios percibidos y justos | ISSP | Ocupaciones del ISSP: gerente de una gran empresa nacional y obrero no calificado de una fábrica. La factorial pregunta por separado por hombres y mujeres |
+| Creencias neoliberales | Neoliberal Beliefs Inventory (Bay-Cheng et al., 2015) | Traducida y adaptada por el equipo; por ejemplo, los ítems sobre acción afirmativa se presentan con una introducción sobre "políticas de equidad". Se agrega un ítem sobre ganancias de los empresarios |
+| Redistribución | LAPOP | Texto del ítem de LAPOP: "El Estado chileno debe implementar políticas firmes para reducir la desigualdad de ingresos entre ricos y pobres" |
+| Estatus subjetivo, atribuciones de la pobreza y la riqueza, confianza en el uso de impuestos | Fuente no indicada en los archivos | — |
+| Educación e ingresos del hogar | Categorías de la Encuesta CEP | La educación tiene diez categorías y los ingresos, catorce tramos |
+| Preguntas de verificación y de comprensión | Equipo del proyecto | — |
+
+## Componentes experimentales
+
+### Experimento de información
+
+Cada participante lee uno de tres textos breves con cifras oficiales y luego responde una pregunta de verificación. Los textos entregan información real, sin engaño. El diseño se inspira en experimentos que exponen a las personas a información sobre desigualdad (McCall et al., 2017; Kuziemko et al., 2015).
+
+| Condición | Contenido | Pregunta de verificación |
+| --- | --- | --- |
+| Pobreza | La pobreza en Chile bajó de 68% (1990) a 36% (2000) y a 11,7% (2015), según un estudio del PNUD de 2017 | "Entre el año 1990 y el año 2015, el porcentaje de pobres en Chile..." |
+| Desigualdad | Chile es el país con mayor desigualdad de ingresos de la OCDE después de México; el 10% más rico gana 26,5 veces lo que el 10% más pobre | "En comparación con los países de la OCDE, la desigualdad de ingresos en Chile..." |
+| Control | El consumo de cigarrillos bajó de 44% (2003) a 40% (2010) y a 33% (2017), según la Encuesta Nacional de Salud | "Entre el año 2003 y el año 2017, el consumo de cigarrillo en Chile..." |
+
+El grupo control recibe un texto con la misma estructura, una tendencia a la baja con cifras oficiales, pero sobre un tema sin relación con la desigualdad. En el panel 2019-2020 el experimento se aplicó en la ola 2, después de una línea base y antes de un seguimiento; los casos completos se reparten en 585 (control), 578 (pobreza) y 582 (desigualdad). En el módulo factorial se aplicó en la ola 1, justo antes de las viñetas, con 587, 602 y 585 casos. Qualtrics registra el tiempo que cada persona pasó en cada pantalla del tratamiento.
+
+### Experimento de viñetas
+
+Una viñeta es una descripción breve de una persona ficticia. Por ejemplo: "La señora Lienlaf tiene 35 años, estudió en un colegio subvencionado y completó estudios de postgrado. Tiene cinco hijos y su madre completó la enseñanza básica. Actualmente recibe un sueldo bruto mensual de $2.500.000 pesos". Después de cada viñeta, el encuestado responde, en pesos, cuánto cree que esa persona paga en impuesto a la renta y cuánto debería pagar.
+
+| Característica | Niveles |
+| --- | --- |
+| Sexo | Hombre, mujer |
+| Origen del apellido | Mapuche, europeo no hispano, vasco-castellano, español común |
+| Edad | 35, 45 o 55 años (± 2 años al azar) |
+| Tipo de colegio | Municipal, subvencionado, privado |
+| Nivel educacional | Básica, media, técnico-profesional, universitaria, postgrado |
+| Número de hijos | 0, 1, 2, 5 |
+| Educación de la madre | Básica, media, técnico-profesional, universitaria, postgrado |
+| Sueldo bruto mensual | $321.000, $655.000, $1.200.000, $2.500.000, $4.300.000 |
+
+Con estas características se construyeron 120 viñetas, agrupadas en 10 mazos de 12. A cada persona se le asigna un mazo al azar, de modo que evalúa 12 viñetas y entre todos se cubren las 120. Las dos olas del módulo factorial usan las mismas 120 viñetas, pero el mazo se vuelve a sortear en la ola 2. Antes de las viñetas, el cuestionario explica qué es el impuesto a la renta y en qué se diferencia de otros descuentos del sueldo.
+
+### Formatos de la escala de meritocracia
+
+En la ola 1 del panel, la escala de meritocracia se presentó en tres formatos asignados al azar, con los mismos ocho ítems: 695, 701 y 691 casos completos, respectivamente. En uno de ellos, los ítems de percepción y de preferencia aparecen intercalados. Las olas 2 y 3 usaron un solo formato.
+
+### Orden de las preguntas de salarios
+
+En el módulo factorial, cada persona responde los salarios percibidos y justos de hombres y de mujeres en orden aleatorio.
+
+## Cierre del cuestionario
+
+Los cuestionarios terminan con las preguntas sociodemográficas y no incluyen una explicación posterior (*debriefing*). Al terminar, Qualtrics redirige a la persona a Netquest, que registra su participación. No se consideró necesario un *debriefing* porque los tratamientos entregan información real y no hay engaño.

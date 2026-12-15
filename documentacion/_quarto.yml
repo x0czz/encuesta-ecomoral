@@ -18,15 +18,14 @@ book:
     - index.qmd
     - 01-antecedentes.qmd
     - 02-diseno-encuesta.qmd
-    - 03-cuestionario.qmd
-    - 04-diseno-experimento.qmd
-    - 05-diseno-items.qmd
-    - 06-implementacion-encuesta.qmd
-    - 07-base-datos.qmd
-    - 08-etica.qmd
-    - 09-libro-codigos.qmd
-    - 10-apendice.qmd
-    - 11-notas-tecnicas.qmd
+    - 03-instrumento.qmd
+    - 04-diseno-items.qmd
+    - 05-implementacion-encuesta.qmd
+    - 06-base-datos.qmd
+    - 07-etica.qmd
+    - 08-libro-codigos.qmd
+    - 09-apendice.qmd
+    - 10-ficha-tecnica.qmd
 
   search:
     location: sidebar

@@ -31,4 +31,4 @@ El **Módulo factorial 2020** repitió el mismo diseño en una muestra aparte. A
 
 Ambos levantamientos comparten el experimento de información, pero cada uno tiene su propia muestra, por lo que sus datos se deben analizar por separado. Antes de ellos, el proyecto aplicó siete pilotos entre 2018 y 2020 para probar los cuestionarios y los experimentos.
 
-Este manual se organiza en los siguientes capítulos: antecedentes del proyecto, diseño de la encuesta, cuestionario, diseño de los experimentos, ítems, implementación, bases de datos, ética, libro de códigos, apéndice y ficha técnica.
+Este manual se organiza en los siguientes capítulos: antecedentes del proyecto, diseño de la encuesta, instrumento, ítems, implementación, bases de datos, ética, libro de códigos, apéndice y ficha técnica.

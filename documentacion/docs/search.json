@@ -14,7 +14,7 @@
     "href": "index.html#sobre-la-encuesta",
     "title": "Manual Metodológico de la Encuesta Economía Moral",
     "section": "Sobre la encuesta",
-    "text": "Sobre la encuesta\nEl proyecto se formuló para el Concurso Fondecyt Regular 2016 desde el Instituto de Sociología de la Pontificia Universidad Católica de Chile, y su protocolo fue aprobado por el Comité Ético Científico en Ciencias Sociales, Artes y Humanidades de esa universidad el 6 de abril de 2016. La formulación original contemplaba una encuesta sobre mérito y preferencias redistributivas en las grandes ciudades de Chile (N = 1.200), con dos olas panel y experimentos de encuesta. Durante la ejecución, el panel se amplió a tres olas para medir las actitudes antes y después del experimento de información: una línea base, una ola con el experimento y un seguimiento para evaluar si sus efectos persisten.\nLa Encuesta Economía Moral se compone de dos levantamientos online autoaplicados (CAWI), con muestras por cuotas de sexo, edad y nivel educacional en las principales ciudades del país: Gran Santiago, Valparaíso-Viña del Mar, Concepción y Antofagasta, a las que el módulo factorial sumó Rancagua.\nEl Panel 2019-2020 (Estudio 3) encuestó tres veces a las mismas personas. La ola 1, de línea base, se aplicó entre el 25 de noviembre de 2019 y el 8 de enero de 2020 y alcanzó 2.087 casos completos. La ola 2, entre el 20 de enero y el 2 de febrero de 2020, incluyó un experimento de información sobre pobreza y desigualdad y logró 1.745 casos. La ola 3, de seguimiento, se aplicó entre el 18 de febrero y el 3 de marzo de 2020 y logró 1.406 casos, de los cuales 1.403 completaron las tres olas. La duración mediana fue de entre 8 y 14 minutos por ola.\nEl Módulo factorial 2020 repitió el mismo diseño en una muestra aparte. Aplicó el mismo experimento de información del panel y le agregó un experimento de viñetas, en el que cada persona evaluó cuánto impuesto a la renta paga y debería pagar un conjunto de personas ficticias. Se aplicó en dos olas, en septiembre y octubre de 2020, con 1.774 casos en la ola 1 y 1.234 en la ola 2.\nAmbos levantamientos comparten el experimento de información, pero cada uno tiene su propia muestra, por lo que sus datos se deben analizar por separado. Antes de ellos, el proyecto aplicó siete pilotos entre 2018 y 2020 para probar los cuestionarios y los experimentos.\nEste manual se organiza en los siguientes capítulos: antecedentes del proyecto, diseño de la encuesta, cuestionario, diseño de los experimentos, ítems, implementación, bases de datos, ética, libro de códigos, apéndice y ficha técnica.",
+    "text": "Sobre la encuesta\nEl proyecto se formuló para el Concurso Fondecyt Regular 2016 desde el Instituto de Sociología de la Pontificia Universidad Católica de Chile, y su protocolo fue aprobado por el Comité Ético Científico en Ciencias Sociales, Artes y Humanidades de esa universidad el 6 de abril de 2016. La formulación original contemplaba una encuesta sobre mérito y preferencias redistributivas en las grandes ciudades de Chile (N = 1.200), con dos olas panel y experimentos de encuesta. Durante la ejecución, el panel se amplió a tres olas para medir las actitudes antes y después del experimento de información: una línea base, una ola con el experimento y un seguimiento para evaluar si sus efectos persisten.\nLa Encuesta Economía Moral se compone de dos levantamientos online autoaplicados (CAWI), con muestras por cuotas de sexo, edad y nivel educacional en las principales ciudades del país: Gran Santiago, Valparaíso-Viña del Mar, Concepción y Antofagasta, a las que el módulo factorial sumó Rancagua.\nEl Panel 2019-2020 (Estudio 3) encuestó tres veces a las mismas personas. La ola 1, de línea base, se aplicó entre el 25 de noviembre de 2019 y el 8 de enero de 2020 y alcanzó 2.087 casos completos. La ola 2, entre el 20 de enero y el 2 de febrero de 2020, incluyó un experimento de información sobre pobreza y desigualdad y logró 1.745 casos. La ola 3, de seguimiento, se aplicó entre el 18 de febrero y el 3 de marzo de 2020 y logró 1.406 casos, de los cuales 1.403 completaron las tres olas. La duración mediana fue de entre 8 y 14 minutos por ola.\nEl Módulo factorial 2020 repitió el mismo diseño en una muestra aparte. Aplicó el mismo experimento de información del panel y le agregó un experimento de viñetas, en el que cada persona evaluó cuánto impuesto a la renta paga y debería pagar un conjunto de personas ficticias. Se aplicó en dos olas, en septiembre y octubre de 2020, con 1.774 casos en la ola 1 y 1.234 en la ola 2.\nAmbos levantamientos comparten el experimento de información, pero cada uno tiene su propia muestra, por lo que sus datos se deben analizar por separado. Antes de ellos, el proyecto aplicó siete pilotos entre 2018 y 2020 para probar los cuestionarios y los experimentos.\nEste manual se organiza en los siguientes capítulos: antecedentes del proyecto, diseño de la encuesta, instrumento, ítems, implementación, bases de datos, ética, libro de códigos, apéndice y ficha técnica.",
     "crumbs": [
       "Presentación"
     ]
@@ -34,7 +34,7 @@
     "href": "01-antecedentes.html#cambio-de-una-encuesta-presencial-a-encuestas-online",
     "title": "1  Antecedentes",
     "section": "1.2 Cambio de una encuesta presencial a encuestas online",
-    "text": "1.2 Cambio de una encuesta presencial a encuestas online\nEl proyecto original proponía una encuesta de opinión pública cara a cara (N = 1.200). El 26 de noviembre de 2018, el investigador responsable solicitó a FONDECYT reemplazarla por encuestas online, por tres razones:\n\nLas encuestas online facilitan las manipulaciones experimentales manteniendo tamaños muestrales considerables.\nSu costo es menor, lo que permite incluir más participantes.\nSon el diseño habitual en la investigación internacional sobre preferencias redistributivas.\n\nLa carta indica que los pilotos se reclutarían mediante avisos en Facebook y los estudios principales con una empresa de paneles online (en ese momento se mencionaba a Survey Sampling International, SSI), y que los cuestionarios se programarían en Qualtrics. También precisa que los experimentos entregan información real, sin engaño, y que el cambio ya contaba con la aprobación del comité de ética (ver Capítulo 8). Finalmente, el proveedor de los estudios principales fue Netquest.",
+    "text": "1.2 Cambio de una encuesta presencial a encuestas online\nEl proyecto original proponía una encuesta de opinión pública cara a cara (N = 1.200). El 26 de noviembre de 2018, el investigador responsable solicitó a FONDECYT reemplazarla por encuestas online, por tres razones:\n\nLas encuestas online facilitan las manipulaciones experimentales manteniendo tamaños muestrales considerables.\nSu costo es menor, lo que permite incluir más participantes.\nSon el diseño habitual en la investigación internacional sobre preferencias redistributivas.\n\nLa carta indica que los pilotos se reclutarían mediante avisos en Facebook y los estudios principales con una empresa de paneles online (en ese momento se mencionaba a Survey Sampling International, SSI), y que los cuestionarios se programarían en Qualtrics. También precisa que los experimentos entregan información real, sin engaño, y que el cambio ya contaba con la aprobación del comité de ética (ver Capítulo 7). Finalmente, el proveedor de los estudios principales fue Netquest.",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Antecedentes</span>"
     ]
@@ -54,7 +54,7 @@
     "href": "01-antecedentes.html#levantamientos-y-muestras",
     "title": "1  Antecedentes",
     "section": "1.4 Levantamientos y muestras",
-    "text": "1.4 Levantamientos y muestras\nLa Encuesta Economía Moral reúne dos levantamientos: el panel 2019-2020 (Estudio 3) y el módulo factorial 2020. Ambos comparten el experimento de información (textos de pobreza, desigualdad y control), el proveedor y las cuotas de sexo, edad y educación.\nSin embargo, cada levantamiento y cada piloto tiene una muestra distinta. Netquest excluyó del panel 2019-2020 a quienes habían respondido los pilotos de 2019 (estudios I y II). El módulo factorial se cotizó en junio de 2020 como un estudio nuevo, sin volver a contactar a la muestra del panel: solo 93 personas completaron la primera ola de ambos levantamientos (ver Sección 2.2.5). Por eso los experimentos de cada levantamiento se analizan con su propia muestra, y el módulo factorial funciona como una réplica del experimento de información en otra muestra, más un diseño de viñetas.\n\n\n\n\nCastillo, J. C., Torres, A., Atria, J., & Maldonado, L. (2019). Meritocracia y desigualdad económica: Percepciones, preferencias e implicancias. Revista Internacional de Sociología, 77(1). https://doi.org/10.3989/ris.2019.77.1.17.114\n\n\nKuziemko, I., Norton, M. I., Saez, E., & Stantcheva, S. (2015). How elastic are preferences for redistribution? Evidence from randomized survey experiments. American Economic Review, 105(4), 1478-1508. https://doi.org/10.1257/aer.20130360\n\n\nMcCall, L., Burk, D., Laperrière, M., & Richeson, J. A. (2017). Exposure to rising inequality shapes Americans’ opportunity beliefs and policy support. Proceedings of the National Academy of Sciences, 114(36), 9593-9598. https://doi.org/10.1073/pnas.1706253114",
+    "text": "1.4 Levantamientos y muestras\nLa Encuesta Economía Moral reúne dos levantamientos: el panel 2019-2020 (Estudio 3) y el módulo factorial 2020. Ambos comparten el experimento de información (textos de pobreza, desigualdad y control), el proveedor y las cuotas de sexo, edad y educación.\nSin embargo, cada levantamiento y cada piloto tiene una muestra distinta. Netquest excluyó del panel 2019-2020 a quienes habían respondido los pilotos de 2019 (estudios I y II). El módulo factorial se cotizó en junio de 2020 como un estudio nuevo, sin volver a contactar a la muestra del panel: solo 93 personas completaron la primera ola de ambos levantamientos (ver Sección 2.7). Por eso los experimentos de cada levantamiento se analizan con su propia muestra, y el módulo factorial funciona como una réplica del experimento de información en otra muestra, más un diseño de viñetas.\n\n\n\n\nCastillo, J. C., Torres, A., Atria, J., & Maldonado, L. (2019). Meritocracia y desigualdad económica: Percepciones, preferencias e implicancias. Revista Internacional de Sociología, 77(1). https://doi.org/10.3989/ris.2019.77.1.17.114\n\n\nKuziemko, I., Norton, M. I., Saez, E., & Stantcheva, S. (2015). How elastic are preferences for redistribution? Evidence from randomized survey experiments. American Economic Review, 105(4), 1478-1508. https://doi.org/10.1257/aer.20130360\n\n\nMcCall, L., Burk, D., Laperrière, M., & Richeson, J. A. (2017). Exposure to rising inequality shapes Americans’ opportunity beliefs and policy support. Proceedings of the National Academy of Sciences, 114(36), 9593-9598. https://doi.org/10.1073/pnas.1706253114",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Antecedentes</span>"
     ]
@@ -62,491 +62,521 @@
   {
     "objectID": "02-diseno-encuesta.html",
     "href": "02-diseno-encuesta.html",
-    "title": "2  Diseño de Encuesta",
+    "title": "2  Diseño de encuesta",
     "section": "",
-    "text": "2.1 Diseño de cuestionario\nAmbos levantamientos son encuestas web autoaplicadas, programadas por el equipo del proyecto en Qualtrics. Netquest envió a sus panelistas el enlace de la encuesta y no participó en la programación del cuestionario. Los principales temas se organizan en los siguientes módulos (el detalle por ola está en Capítulo 3):",
+    "text": "2.1 Diseño de cuestionario\nLa Encuesta Economía Moral tiene un diseño longitudinal: en cada levantamiento, las mismas personas respondieron el cuestionario en varias olas, tres en el panel 2019-2020 y dos en el módulo factorial 2020. Los cuestionarios son web y autoaplicados, y el equipo del proyecto los programó en Qualtrics; Netquest invitó a sus panelistas a responder mediante un enlace y no participó en la programación. Ambos levantamientos comparten la estructura del cuestionario y el experimento de información, y el módulo factorial agrega un experimento de viñetas. Los temas se organizan en los siguientes módulos:",
     "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Diseño de Encuesta</span>"
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Diseño de encuesta</span>"
     ]
   },
   {
     "objectID": "02-diseno-encuesta.html#diseño-de-cuestionario",
     "href": "02-diseno-encuesta.html#diseño-de-cuestionario",
-    "title": "2  Diseño de Encuesta",
+    "title": "2  Diseño de encuesta",
     "section": "",
-    "text": "Módulo I: Meritocracia (percepciones y preferencias; factores para surgir en la vida)\nMódulo II: Desigualdad y redistribución (igualitarismo, salarios percibidos y justos, estatus subjetivo)\nMódulo III: Experimento de información (pobreza, desigualdad y control)\nMódulo IV: Viñetas sobre impuesto a la renta (solo encuesta factorial)\nMódulo V: Datos sociodemográficos",
+    "text": "Módulo I: Meritocracia (percepciones y preferencias; factores para surgir en la vida)\nMódulo II: Desigualdad y redistribución (igualitarismo, salarios percibidos y justos, estatus subjetivo)\nMódulo III: Experimento de información (pobreza, desigualdad y control)\nMódulo IV: Viñetas sobre impuesto a la renta (solo módulo factorial)\nMódulo V: Datos sociodemográficos",
     "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Diseño de Encuesta</span>"
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Diseño de encuesta</span>"
     ]
   },
   {
-    "objectID": "02-diseno-encuesta.html#panel-2019-2020-estudio-3",
-    "href": "02-diseno-encuesta.html#panel-2019-2020-estudio-3",
-    "title": "2  Diseño de Encuesta",
-    "section": "2.2 Panel 2019-2020 (Estudio 3)",
-    "text": "2.2 Panel 2019-2020 (Estudio 3)\n\n2.2.1 Población y marco muestral\nLa población objetivo son personas de 18 años o más que viven en las principales zonas urbanas de Chile. El marco muestral es el panel online de Netquest, por lo que la muestra se restringe a personas con acceso a internet que forman parte de ese panel. No es una muestra probabilística.\nLa lista de comunas de la ola 1 incluye las comunas del Gran Santiago, Antofagasta, Valparaíso, Viña del Mar, Concepción y Talcahuano. Alrededor de 85% de los casos completos de la ola 1 vive en comunas del Gran Santiago. Los términos de referencia enviados a Netquest en septiembre de 2019 pedían solo comunas del Gran Santiago, pero la cotización final (JITUCL_177705) incluye también Valparaíso-Viña del Mar, Concepción y Antofagasta.\n\n\n2.2.2 Cuotas y tamaño de la muestra\nEl objetivo era terminar con 1.200 casos en la última ola. Netquest estimó cuántos casos se necesitaban en la ola 1 para compensar la pérdida entre olas. Las cuotas fijadas para la última ola fueron:\n\n\n\nTabla 2.1: Cuotas del Estudio 3 según los términos de referencia (septiembre 2019)\n\n\n\n\n\nVariable\nCategoría\n%\nN\n\n\n\n\nSexo\nHombre\n50,5\n606\n\n\n\nMujer\n49,5\n594\n\n\nEdad\n18 a 24\n18,2\n218\n\n\n\n25 a 34\n17,5\n210\n\n\n\n35 a 44\n20,0\n240\n\n\n\n45 a 54\n19,2\n231\n\n\n\n55 o más\n25,1\n301\n\n\nEducación\nBásica o menos\n15,9\n191\n\n\n\nMedia\n37,0\n445\n\n\n\nTécnica o universitaria incompleta\n28,9\n347\n\n\n\nUniversitaria completa o postgrado\n18,1\n217\n\n\n\n\n\n\n\n\n2.2.3 Alcance del control de cuotas\nLas cuotas se controlaron en Qualtrics con las preguntas de sexo, edad y educación al inicio de la ola 1. La distribución lograda en los casos completos de la ola 1 es cercana a la meta en sexo (50,1% hombres) y edad, pero no en educación.\n\n\n2.2.4 Restricción de factibilidad conocida (educación básica)\nEl grupo de educación básica o menos quedó muy por debajo de la meta: 2,7% de los casos completos de la ola 1, frente a 15,9% esperado. La categoría media quedó sobrerrepresentada (42,8%). Netquest advirtió esta limitación en la cotización de la encuesta factorial, donde indica que la máxima viabilidad para la cuota de educación más baja es de 200 casos. Los análisis que requieran representar a personas de baja escolaridad deben tener en cuenta este sesgo.\n\n\n2.2.5 Diseño longitudinal\nLa característica principal del Estudio 3 es que las mismas personas responden en distintas olas. En la carta de enmienda ética de enero de 2019 se justifica así: un diseño de panel permite distinguir la etapa previa y posterior al tratamiento, evitar la endogeneidad de las actitudes y medir la persistencia de los efectos.\n\n\n\nTabla 2.2: Olas del Estudio 3\n\n\n\n\n\n\n\n\n\n\n\n\nOla\nFunción\nFechas (casos completos)\nCasos completos\nRetención\n\n\n\n\n1\nLínea base\n25 nov 2019 – 8 ene 2020\n2.087\n—\n\n\n2\nExperimento de información\n20 ene – 2 feb 2020\n1.745\n83,6% de la ola 1\n\n\n3\nSeguimiento\n18 feb – 3 mar 2020\n1.406\n80,6% de la ola 2\n\n\n\n\n\n\nTodas las personas que completaron la ola 2 habían completado la ola 1. De los 1.406 casos de la ola 3, 1.403 completaron las tres olas y 3 completaron las olas 1 y 3, pero no la 2. Los términos de referencia fijaban entre 7 y 9 días entre las olas 1 y 2; en la práctica el enlace de la ola 2 se abrió el 17 de enero de 2020, 9 días después del cierre de la ola 1, y el de la ola 3 el 18 de febrero, 16 días después del cierre de la ola 2. La ola 1 duró siete semanas, más de lo previsto (8 días hábiles); los archivos del proyecto no explican el motivo.",
+    "objectID": "02-diseno-encuesta.html#experimentos-de-encuesta",
+    "href": "02-diseno-encuesta.html#experimentos-de-encuesta",
+    "title": "2  Diseño de encuesta",
+    "section": "2.2 Experimentos de encuesta",
+    "text": "2.2 Experimentos de encuesta\nLa encuesta incluye dos experimentos. En ambos, Qualtrics asigna al azar qué versión ve cada persona, lo que permite comparar grupos equivalentes.\n\n2.2.1 Experimento de información\nCada participante lee uno de tres textos breves con cifras oficiales: la disminución de la pobreza en Chile, el nivel de desigualdad de ingresos de Chile frente a los países de la OCDE, o, como grupo de control, la disminución del consumo de cigarrillos. Luego responde preguntas sobre meritocracia y redistribución, para evaluar si la información recibida cambia sus respuestas. Este experimento se aplicó en ambos levantamientos.\n\n\n2.2.2 Viñetas y mazos\nEl módulo factorial incluye un experimento de viñetas. Una viñeta es una descripción breve de una persona ficticia, por ejemplo: “La señora Lienlaf tiene 35 años, estudió en un colegio subvencionado y completó estudios de postgrado. Tiene cinco hijos y su madre completó la enseñanza básica. Actualmente recibe un sueldo bruto mensual de $2.500.000 pesos”. Después de leerla, el encuestado indica cuánto cree que esa persona paga en impuesto a la renta y cuánto debería pagar.\nLas viñetas varían en ocho características: sexo, origen del apellido, edad, tipo de colegio, nivel educacional, número de hijos, educación de la madre y sueldo. Al combinarlas se construyeron 120 viñetas distintas. Como nadie puede responder 120, se agruparon en 10 mazos de 12 viñetas, y a cada persona se le asigna un mazo al azar. Así, cada encuestado evalúa 12 viñetas, y entre todos se cubren las 120. En la ola 2 el mazo se volvió a sortear, por lo que la mayoría evaluó viñetas distintas en cada ola.",
     "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Diseño de Encuesta</span>"
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Diseño de encuesta</span>"
     ]
   },
   {
-    "objectID": "02-diseno-encuesta.html#módulo-factorial-2020",
-    "href": "02-diseno-encuesta.html#módulo-factorial-2020",
-    "title": "2  Diseño de Encuesta",
-    "section": "2.3 Módulo factorial 2020",
-    "text": "2.3 Módulo factorial 2020\n\n2.3.1 Población y marco muestral\nLa población y el marco son los mismos del Estudio 3: personas de 18 años o más de las principales zonas urbanas, reclutadas en el panel online de Netquest. La cotización de junio de 2020 (JITUCL_198384) ofrecía dos alternativas de cobertura; según las comunas de las bases, se aplicó la alternativa A: comunas del Gran Santiago, Concepción, Valparaíso-Viña del Mar, Antofagasta y Rancagua.\n\n\n2.3.2 Cuotas y tamaño de la muestra\nNetquest cotizó tres opciones: un piloto de 200 casos, un estudio transversal de una ola o un “estudio panel de dos olas”, en el que “los mismos panelistas contestarán la encuesta 1 y 2”. Se aplicó la opción de panel, con metas de 1.800 casos en la ola 1 y 1.500 en la ola 2, o de 2.300 y 2.000. Las cuotas fueron de sexo, edad y educación:\n\n\n\nTabla 2.3: Cuotas de la encuesta factorial según la cotización de Netquest (junio 2020)\n\n\n\n\n\nVariable\nCategoría\n%\n\n\n\n\nSexo\nHombre\n49,2\n\n\n\nMujer\n50,8\n\n\nEdad\n18-24\n18,5\n\n\n\n25-34\n18,2\n\n\n\n35-44\n19,5\n\n\n\n45-54\n17,7\n\n\n\n55 o más\n26,0\n\n\nEducación\nBásica o menos\n14,8\n\n\n\nMedia\n38,9\n\n\n\nTécnica o universitaria incompleta\n29,1\n\n\n\nUniversitaria completa o postgrado\n17,2\n\n\n\n\n\n\nComo en el Estudio 3, la educación básica quedó subrepresentada (1,7% de los casos completos de la ola 1).\n\n\n2.3.3 Diseño longitudinal\n\n\n\nTabla 2.4: Olas de la encuesta factorial\n\n\n\n\n\n\n\n\n\n\n\n\nOla\nContenido\nFechas (casos completos)\nCasos completos\nRetención\n\n\n\n\n1\nExperimento de información + viñetas\n3 – 26 sep 2020\n1.774\n—\n\n\n2\nViñetas + meritocracia y atribuciones\n2 – 19 oct 2020\n1.234\n69,6% de la ola 1\n\n\n\n\n\n\nTodas las personas que completaron la ola 2 habían completado la ola 1.\n\n\n2.3.4 Superposición con el panel 2019-2020\nLa encuesta factorial no volvió a contactar a la muestra del Estudio 3, y la cotización no pidió excluir a sus participantes. Usando el identificador de panelista de Netquest, 93 personas completaron la ola 1 de ambos estudios (5,2% de la factorial). Esa coincidencia es esperable por azar, dado que ambas muestras se extrajeron del mismo panel. Las bases procesadas usan un identificador común (id), de modo que estos casos pueden identificarse.",
+    "objectID": "02-diseno-encuesta.html#población-y-marco-muestral",
+    "href": "02-diseno-encuesta.html#población-y-marco-muestral",
+    "title": "2  Diseño de encuesta",
+    "section": "2.3 Población y marco muestral",
+    "text": "2.3 Población y marco muestral\nLa población objetivo fueron personas de 18 años o más que viven en las principales ciudades de Chile. El marco muestral es el panel online de Netquest, por lo que la muestra incluye solo a personas suscritas al panel. Las muestras no son probabilísticas: se seleccionaron por cuotas.\n\n\n\n\n\n\n\n\n\nPanel 2019-2020 (Estudio 3)\nMódulo factorial 2020\n\n\n\n\nCobertura\nGran Santiago, Valparaíso-Viña del Mar, Concepción-Talcahuano y Antofagasta\nLas mismas ciudades, más Rancagua\n\n\nMuestra\nPanelistas de Netquest, excluyendo a quienes respondieron los pilotos de 2019\nMuestra nueva de panelistas de Netquest",
     "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Diseño de Encuesta</span>"
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Diseño de encuesta</span>"
     ]
   },
   {
-    "objectID": "02-diseno-encuesta.html#sec-weighting",
-    "href": "02-diseno-encuesta.html#sec-weighting",
-    "title": "2  Diseño de Encuesta",
-    "section": "2.4 Ponderación y calibración",
-    "text": "2.4 Ponderación y calibración\nNinguna de las bases incluye factores de expansión ni ponderadores. Las cuotas buscaron aproximar la distribución de sexo, edad y educación de la población urbana, pero los datos no deben interpretarse como representativos de la población chilena.",
+    "objectID": "02-diseno-encuesta.html#cuotas-y-tamaño-de-la-muestra",
+    "href": "02-diseno-encuesta.html#cuotas-y-tamaño-de-la-muestra",
+    "title": "2  Diseño de encuesta",
+    "section": "2.4 Cuotas y tamaño de la muestra",
+    "text": "2.4 Cuotas y tamaño de la muestra\nAmbos levantamientos usaron cuotas de sexo, edad y nivel educacional, definidas para aproximar la distribución de la población adulta urbana.\n\n\n\n\n\n\n\n\n\nVariable\nCategoría\nPanel 2019-2020 (%)\nMódulo factorial 2020 (%)\n\n\n\n\nSexo\nHombre\n50,5\n49,2\n\n\n\nMujer\n49,5\n50,8\n\n\nEdad\n18 a 24\n18,2\n18,5\n\n\n\n25 a 34\n17,5\n18,2\n\n\n\n35 a 44\n20,0\n19,5\n\n\n\n45 a 54\n19,2\n17,7\n\n\n\n55 o más\n25,1\n26,0\n\n\nEducación\nBásica o menos\n15,9\n14,8\n\n\n\nMedia\n37,0\n38,9\n\n\n\nTécnica o universitaria incompleta\n28,9\n29,1\n\n\n\nUniversitaria completa o postgrado\n18,1\n17,2\n\n\n\nTérminos de referencia enviados a Netquest (septiembre de 2019) y cotización de Netquest para el módulo factorial (junio de 2020).\nEl panel 2019-2020 buscaba terminar con 1.200 casos en la última ola, y Netquest sobredimensionó la primera ola para llegar a esa cifra. El módulo factorial se cotizó con metas de 1.800 casos en la ola 1 y 1.500 en la ola 2. En la práctica, el panel logró 2.087 casos en la ola 1 y 1.406 en la ola 3, y el módulo factorial, 1.774 en la ola 1 y 1.234 en la ola 2.",
     "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Diseño de Encuesta</span>"
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Diseño de encuesta</span>"
     ]
   },
   {
-    "objectID": "02-diseno-encuesta.html#sec-errors",
-    "href": "02-diseno-encuesta.html#sec-errors",
-    "title": "2  Diseño de Encuesta",
-    "section": "2.5 Precisión, incertidumbre y errores ajenos al muestreo",
-    "text": "2.5 Precisión, incertidumbre y errores ajenos al muestreo\nAl tratarse de muestras no probabilísticas de un panel online, no corresponde calcular márgenes de error muestral en sentido estricto. Las principales fuentes de error a considerar son:\n\nCobertura: solo personas con acceso a internet e inscritas en el panel de Netquest.\nComposición: subrepresentación de personas con educación básica o menos.\nAtrición: la pérdida de casos entre olas puede no ser aleatoria. Ver Sección 6.5 para la comparación entre quienes continúan y quienes abandonan.\nAprendizaje del panel: los mismos ítems se repiten entre olas con pocas semanas de diferencia.\n\nLa validez interna de los experimentos descansa en la asignación aleatoria de los tratamientos y de los mazos de viñetas, no en la representatividad de la muestra.",
+    "objectID": "02-diseno-encuesta.html#alcance-del-control-de-cuotas",
+    "href": "02-diseno-encuesta.html#alcance-del-control-de-cuotas",
+    "title": "2  Diseño de encuesta",
+    "section": "2.5 Alcance del control de cuotas",
+    "text": "2.5 Alcance del control de cuotas\nLas cuotas se programaron en Qualtrics con las preguntas de sexo, edad y educación al inicio del cuestionario. Cuando una cuota se completaba, la encuesta terminaba para las personas de esa categoría. En ambos levantamientos, la distribución lograda se acercó a la meta en sexo y edad, pero no en educación: el grupo con educación básica o menos quedó muy por debajo de lo esperado.",
     "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Diseño de Encuesta</span>"
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Diseño de encuesta</span>"
     ]
   },
   {
-    "objectID": "03-cuestionario.html",
-    "href": "03-cuestionario.html",
-    "title": "3  Cuestionario",
+    "objectID": "02-diseno-encuesta.html#restricción-de-factibilidad-conocida-educación-básica",
+    "href": "02-diseno-encuesta.html#restricción-de-factibilidad-conocida-educación-básica",
+    "title": "2  Diseño de encuesta",
+    "section": "2.6 Restricción de factibilidad conocida (educación básica)",
+    "text": "2.6 Restricción de factibilidad conocida (educación básica)\nEl grupo con educación básica o menos quedó bajo la meta en ambos levantamientos: 2,7% de los casos de la ola 1 del panel y 1,7% de la ola 1 del módulo factorial, frente a cerca de 15% esperado.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Diseño de encuesta</span>"
+    ]
+  },
+  {
+    "objectID": "02-diseno-encuesta.html#sec-longitudinal",
+    "href": "02-diseno-encuesta.html#sec-longitudinal",
+    "title": "2  Diseño de encuesta",
+    "section": "2.7 Diseño longitudinal",
+    "text": "2.7 Diseño longitudinal\nAmbos levantamientos son paneles: las mismas personas responden en distintas olas. El panel 2019-2020 tiene tres olas organizadas en torno al experimento de información: una línea base, una ola con el experimento y un seguimiento para evaluar si sus efectos persisten. El módulo factorial aplicó el mismo experimento en una muestra aparte, en dos olas.\n\n\n\n\n\n\n\n\n\n\nLevantamiento\nOla\nContenido\nFechas\nCasos completos\n\n\n\n\nPanel 2019-2020\n1\nLínea base\n25 nov 2019 – 8 ene 2020\n2.087\n\n\n\n2\nExperimento de información\n20 ene – 2 feb 2020\n1.745\n\n\n\n3\nSeguimiento\n18 feb – 3 mar 2020\n1.406\n\n\nMódulo factorial 2020\n1\nExperimento de información y viñetas\n3 – 26 sep 2020\n1.774\n\n\n\n2\nViñetas, meritocracia y atribuciones\n2 – 19 oct 2020\n1.234\n\n\n\nLas muestras de los dos levantamientos son independientes: el módulo factorial no volvió a encuestar a los participantes del panel.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Diseño de encuesta</span>"
+    ]
+  },
+  {
+    "objectID": "02-diseno-encuesta.html#ponderación-y-calibración",
+    "href": "02-diseno-encuesta.html#ponderación-y-calibración",
+    "title": "2  Diseño de encuesta",
+    "section": "2.8 Ponderación y calibración",
+    "text": "2.8 Ponderación y calibración\nNinguna de las bases incluye factores de expansión ni ponderadores. Las cuotas buscaron aproximar la distribución de sexo, edad y educación de la población urbana, pero los datos deben interpretarse con cautela con respecto a representación de la población chilena.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Diseño de encuesta</span>"
+    ]
+  },
+  {
+    "objectID": "02-diseno-encuesta.html#precisión-incertidumbre-y-errores-ajenos-al-muestreo",
+    "href": "02-diseno-encuesta.html#precisión-incertidumbre-y-errores-ajenos-al-muestreo",
+    "title": "2  Diseño de encuesta",
+    "section": "2.9 Precisión, incertidumbre y errores ajenos al muestreo",
+    "text": "2.9 Precisión, incertidumbre y errores ajenos al muestreo\nAl tratarse de muestras no probabilísticas de un panel online, no corresponde calcular márgenes de error muestral. Las principales fuentes de error son:\n\nCobertura: solo incluye a personas con acceso a internet inscritas en el panel de Netquest.\nComposición: las personas con educación básica o menos están subrepresentadas (2,7% en la ola 1 del panel y 1,7% en la ola 1 del módulo factorial, frente a cerca de 15% en las cuotas).\nAprendizaje del panel: los mismos ítems se repiten entre olas con pocas semanas de diferencia.\n\nLa validez interna de los experimentos descansa en la asignación aleatoria de los tratamientos y de los mazos de viñetas, no en la representatividad de la muestra.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Diseño de encuesta</span>"
+    ]
+  },
+  {
+    "objectID": "02-diseno-encuesta.html#aspectos-éticos",
+    "href": "02-diseno-encuesta.html#aspectos-éticos",
+    "title": "2  Diseño de encuesta",
+    "section": "2.10 Aspectos éticos",
+    "text": "2.10 Aspectos éticos\nEl proyecto Fondecyt 1160921 fue aprobado por el Comité Ético Científico en Ciencias Sociales, Artes y Humanidades de la Pontificia Universidad Católica de Chile el 6 de abril de 2016 (sesión n.º 5, protocolo 150811008). En mayo de 2018 el mismo comité aprobó una enmienda para aplicar encuestas online, y en enero de 2019 se le solicitó otra para el diseño de panel. Los consentimientos de los levantamientos de 2019 y 2020 remiten al Comité de Ética de la Investigación de la Facultad de Ciencias Sociales de la Universidad de Chile, cuya acta no está en los archivos del proyecto.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Diseño de encuesta</span>"
+    ]
+  },
+  {
+    "objectID": "03-instrumento.html",
+    "href": "03-instrumento.html",
+    "title": "3  Instrumento",
     "section": "",
-    "text": "3.1 Presentación\nTodos los cuestionarios comienzan con un consentimiento informado (ver Capítulo 8) y terminan con preguntas sociodemográficas. Las versiones impresas desde Qualtrics están en input/cuestionarios/:",
+    "text": "3.1 Consentimiento informado\nEl instrumento de la Encuesta Economía Moral es un cuestionario web autoaplicado, programado por el equipo del proyecto en Qualtrics. Todas las olas siguen la misma secuencia: consentimiento informado, preguntas de cuota (sexo, edad y educación), módulos temáticos y experimentos, y preguntas sociodemográficas. El cuestionario combina ítems diseñados por el equipo con baterías adaptadas de encuestas internacionales, y contiene dos experimentos: uno de información, aplicado en ambos levantamientos, y uno de viñetas, aplicado solo en el módulo factorial.\nCada ola comienza con un consentimiento informado en pantalla, salvo la ola 3 del panel 2019-2020. El texto informa:",
     "crumbs": [
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Cuestionario</span>"
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Instrumento</span>"
     ]
   },
   {
-    "objectID": "03-cuestionario.html#presentación",
-    "href": "03-cuestionario.html#presentación",
-    "title": "3  Cuestionario",
+    "objectID": "03-instrumento.html#consentimiento-informado",
+    "href": "03-instrumento.html#consentimiento-informado",
+    "title": "3  Instrumento",
     "section": "",
-    "text": "Estudio 3: estudio3/estudio3_cuestionario_ola1.pdf, ola2.pdf, ola3.pdf\nEncuesta factorial: factorial/cuestionario_factorial_ola1.pdf y ola2.pdf (también en Word)",
+    "text": "el título y el objetivo del estudio, y su patrocinio por FONDECYT;\nque la participación consiste en responder un cuestionario de como máximo 15 minutos;\nque no hay riesgos importantes ni beneficios directos;\nque la participación es voluntaria y puede interrumpirse en cualquier momento;\nque las respuestas son confidenciales y se usarán de manera anónima, solo con fines académicos;\nlos datos de contacto del investigador responsable y del Comité de Ética de la Investigación de la Facultad de Ciencias Sociales de la Universidad de Chile.\n\n\n3.1.1 Modo de aplicación\nEl consentimiento se aplicó en línea, como la primera pantalla del cuestionario en Qualtrics, antes de cualquier pregunta. La persona lo leía en pantalla y no firmaba ningún documento: para continuar debía marcar “ACEPTO participar en este estudio”. Si marcaba que no aceptaba, la encuesta terminaba y Qualtrics la redirigía a Netquest, que registraba que no había aceptado participar.\nLa respuesta queda guardada en la base de cada ola, en la variable Intro del panel o consen del módulo factorial, y las bases procesadas conservan solo a quienes aceptaron. Como el consentimiento se pedía al inicio de cada ola, las personas volvían a aceptar cada vez que respondían, salvo en la ola 3 del panel.\n\n\n\n\n\n\n\n\n\nLevantamiento\nOla\nConsentimiento\nVariable\n\n\n\n\nPanel 2019-2020\n1\nSí\nIntro\n\n\n\n2\nSí; avisa además que la persona será recontactada\nIntro\n\n\n\n3\nNo; la ola comienza con un saludo y pasa directo a las preguntas\n—\n\n\nMódulo factorial 2020\n1\nSí\nconsen\n\n\n\n2\nSí\nconsen\n\n\n\nEl saludo de la ola 3 anuncia “información general sobre el estudio”, pero el cuestionario impreso no la incluye. Los archivos del proyecto no permiten saber si el bloque se borró después de la aplicación o si la ola se aplicó sin consentimiento.",
     "crumbs": [
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Cuestionario</span>"
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Instrumento</span>"
     ]
   },
   {
-    "objectID": "03-cuestionario.html#panel-2019-2020-estudio-3",
-    "href": "03-cuestionario.html#panel-2019-2020-estudio-3",
-    "title": "3  Cuestionario",
-    "section": "3.2 Panel 2019-2020 (Estudio 3)",
-    "text": "3.2 Panel 2019-2020 (Estudio 3)\n\n\n\nTabla 3.1: Módulos del Estudio 3 por ola\n\n\n\n\n\n\n\n\n\n\n\n\nMódulo\nVariables\nOla 1\nOla 2\nOla 3\n\n\n\n\nConsentimiento\nconsentimiento\n✓\n✓\n\n\n\nCuotas: sexo, edad, educación\nsexo, edad, educat / edcep\n✓\n✓\n✓\n\n\nPercepción de la pobreza\npercep_pov (ola 1), Q175 (ola 2)\n✓\n✓\n\n\n\nExperimento de información\ntratamiento, mani_*, time_*\n\n✓\n\n\n\nFactores para surgir en la vida (ISSP 2009)\nget_ah_*\n✓\n✓\n✓\n\n\nControl de atención\natencion\n\n✓\n\n\n\nIgualitarismo\negal_1, egal_2, egal_5, egal_6\n✓\n✓\n✓\n\n\nEscala de meritocracia (percepción y preferencia)\nmeritv0*_perc_*, meritv0*_pref_*\n✓ (3 versiones)\n✓\n✓\n\n\nTalento vs. esfuerzo\nmerit_perc_scale*, Q3_1/Q179_1, Q4_1/Q180_1\n✓\n✓\n✓\n\n\nSalarios percibidos y justos\nsal_perc_*, sal_just_* / Q190_*\n✓\n\n✓\n\n\nEstatus subjetivo (propio, de origen, de los hijos)\ness01_1, ess02_1, ess03_1\n✓\n\n✓\n\n\nPosición política\npospol_1\n✓\n\n\n\n\nCreencias neoliberales\nnb_syst_*, nb_comp_*, nb_merit_*, nb_gvint_*, benefit\n\n\n✓\n\n\nComuna, ingresos, actividad\ncomuna, ingresos, estlab\n✓\ncomuna\ncomuna\n\n\nNacionalidad\nnacion, nac_otra\n\n\n✓\n\n\n\n\n\n\nLa duración mediana fue de 10,4 minutos en la ola 1, 8,5 en la ola 2 y 13,5 en la ola 3 (casos completos).",
+    "objectID": "03-instrumento.html#módulos-de-preguntas",
+    "href": "03-instrumento.html#módulos-de-preguntas",
+    "title": "3  Instrumento",
+    "section": "3.2 Módulos de preguntas",
+    "text": "3.2 Módulos de preguntas\nLas preguntas se agrupan en cinco módulos. La tabla indica en qué ola se aplicó cada batería.\n\n\n\n\n\n\n\n\n\n\n\n\nMódulo\nBatería\nPanel ola 1\nPanel ola 2\nPanel ola 3\nFactorial ola 1\nFactorial ola 2\n\n\n\n\nI. Meritocracia\nPercepción y preferencia por la meritocracia\n✓\n✓\n✓\n\n✓\n\n\n\nTalento o esfuerzo\n✓\n✓\n✓\n\n\n\n\n\nFactores para surgir en la vida\n✓\n✓\n✓\n✓\n\n\n\nII. Desigualdad y redistribución\nIgualitarismo\n✓\n✓\n✓\n\n\n\n\n\nSalarios percibidos y justos\n✓\n\n✓\n✓\n✓\n\n\n\nEstatus subjetivo\n✓\n\n✓\n✓\n✓\n\n\n\nPercepción de la pobreza\n✓\n✓\n\n\n\n\n\n\nCreencias neoliberales\n\n\n✓\n\n\n\n\n\nAtribuciones de la pobreza y la riqueza\n\n\n\n\n✓\n\n\n\nRedistribución y confianza en el uso de impuestos\n\n\n\n✓\n\n\n\nIII. Experimento de información\nTexto de tratamiento y pregunta de verificación\n\n✓\n\n✓\n\n\n\nIV. Viñetas\nImpuesto a la renta percibido y justo\n\n\n\n✓\n✓\n\n\nV. Sociodemográficas\nSexo, edad, educación, comuna\n✓\n✓\n✓\n✓\n✓\n\n\n\nActividad, ingresos del hogar, posición política\n✓\n\n\n✓\n\n\n\n\nNacionalidad\n\n\n✓\n\n\n\n\n\nEl módulo factorial agrega dos preguntas de comprensión: qué es el impuesto a la renta y qué es el salario bruto. Ambas sirven para evaluar si la persona entendió las viñetas.",
     "crumbs": [
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Cuestionario</span>"
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Instrumento</span>"
     ]
   },
   {
-    "objectID": "03-cuestionario.html#módulo-factorial-2020",
-    "href": "03-cuestionario.html#módulo-factorial-2020",
-    "title": "3  Cuestionario",
-    "section": "3.3 Módulo factorial 2020",
-    "text": "3.3 Módulo factorial 2020\n\n\n\nTabla 3.2: Módulos de la encuesta factorial por ola\n\n\n\n\n\n\n\n\n\n\n\nMódulo\nVariables\nOla 1\nOla 2\n\n\n\n\nConsentimiento\nconsentimiento\n✓\n✓\n\n\nCuotas: sexo, edad, educación\nsexo, edad, educ\n✓\n✓\n\n\nExperimento de información\ntratamiento, preg_control, preg_t_pob, preg_t_desig\n✓\n\n\n\nFactores para surgir en la vida (ISSP 2009)\nget_ah_*\n✓\n\n\n\nComprensión del impuesto a la renta\nQ5231\n✓\n✓\n\n\nViñetas de impuesto a la renta (12 por persona)\np_a_* (percibido), p_b_* (justo), mazo\n✓\n✓\n\n\nComprensión de salario bruto\ncheck_sbruto\n✓\n✓\n\n\nEscala de meritocracia\nmerit_perc_*, merit_pref_*\n\n✓\n\n\nEstatus subjetivo (propio, origen, hijos, pasado, futuro, sociedad)\ness_ind, familiar, hijos, ind_past, ind_futu, soc_*\n✓\n✓\n\n\nSalarios percibidos y justos (gerente y obrero, hombre y mujer)\nsal_perc_*, sal_just_*\n✓\n✓\n\n\nAtribuciones de la pobreza y la riqueza\natrib_pob_*, atrib_riq_*\n\n✓\n\n\nRedistribución y confianza en el uso de impuestos\nredist, conf_imp1, conf_imp2, gendsal\n✓\n\n\n\nPosición política\npos_pol\n✓\n\n\n\nComuna, actividad, hogar, ingresos\ncomuna, act_prin, cant_hogar, ingresos\n✓\n✓\n\n\n\n\n\n\nLa duración mediana fue de 19,5 minutos en la ola 1 y 15,9 en la ola 2 (casos completos). Las variables Indigena*, Europeo*, Vasco_Castellano*, Espanol* y A35a a A55d son datos incrustados de Qualtrics: guardan el apellido y la edad que se mostraron en cada viñeta (ver Sección 4.2).",
+    "objectID": "03-instrumento.html#origen-de-los-ítems-y-adaptaciones",
+    "href": "03-instrumento.html#origen-de-los-ítems-y-adaptaciones",
+    "title": "3  Instrumento",
+    "section": "3.3 Origen de los ítems y adaptaciones",
+    "text": "3.3 Origen de los ítems y adaptaciones\nLas baterías de meritocracia son propias del proyecto. Las de desigualdad y redistribución provienen en su mayoría de encuestas internacionales y fueron traducidas y adaptadas al contexto chileno.\n\n\n\n\n\n\n\n\nBatería\nOrigen\nAdaptación\n\n\n\n\nPercepción y preferencia por la meritocracia\nEscala desarrollada por el equipo del proyecto (Castillo et al., 2019)\nOcho ítems sobre esfuerzo, talento, padres ricos y contactos. En la ola 1 del panel se probaron tres formatos de presentación\n\n\nTalento o esfuerzo\nEquipo del proyecto\nTres preguntas en escala de 1 (el talento) a 7 (el esfuerzo): qué importa para salir adelante, qué debería importar y a qué atribuye la persona sus logros\n\n\nFactores para surgir en la vida\nISSP 2009, en la versión usada por McCall et al. (2017)\nTraducidos. La ola 1 usó un subconjunto (padres educados, ambición, contactos, contactos políticos, origen étnico, sexo); las olas 2 y 3 y la factorial usaron otro (familia rica, buena educación propia, trabajo duro) y agregaron dos ítems sobre educación\n\n\nIgualitarismo\nEscala de igualitarismo de Feldman y Steenbergen (2001), de la encuesta ANES\nTraducidos y referidos a Chile; se usan cuatro ítems\n\n\nSalarios percibidos y justos\nISSP\nOcupaciones del ISSP: gerente de una gran empresa nacional y obrero no calificado de una fábrica. La factorial pregunta por separado por hombres y mujeres\n\n\nCreencias neoliberales\nNeoliberal Beliefs Inventory (Bay-Cheng et al., 2015)\nTraducida y adaptada por el equipo; por ejemplo, los ítems sobre acción afirmativa se presentan con una introducción sobre “políticas de equidad”. Se agrega un ítem sobre ganancias de los empresarios\n\n\nRedistribución\nLAPOP\nTexto del ítem de LAPOP: “El Estado chileno debe implementar políticas firmes para reducir la desigualdad de ingresos entre ricos y pobres”\n\n\nEstatus subjetivo, atribuciones de la pobreza y la riqueza, confianza en el uso de impuestos\nFuente no indicada en los archivos\n—\n\n\nEducación e ingresos del hogar\nCategorías de la Encuesta CEP\nLa educación tiene diez categorías y los ingresos, catorce tramos\n\n\nPreguntas de verificación y de comprensión\nEquipo del proyecto\n—",
     "crumbs": [
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Cuestionario</span>"
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Instrumento</span>"
     ]
   },
   {
-    "objectID": "04-diseno-experimento.html",
-    "href": "04-diseno-experimento.html",
-    "title": "4  Diseño de los experimentos",
+    "objectID": "03-instrumento.html#componentes-experimentales",
+    "href": "03-instrumento.html#componentes-experimentales",
+    "title": "3  Instrumento",
+    "section": "3.4 Componentes experimentales",
+    "text": "3.4 Componentes experimentales\n\n3.4.1 Experimento de información\nCada participante lee uno de tres textos breves con cifras oficiales y luego responde una pregunta de verificación. Los textos entregan información real, sin engaño. El diseño se inspira en experimentos que exponen a las personas a información sobre desigualdad (McCall et al., 2017; Kuziemko et al., 2015).\n\n\n\n\n\n\n\n\nCondición\nContenido\nPregunta de verificación\n\n\n\n\nPobreza\nLa pobreza en Chile bajó de 68% (1990) a 36% (2000) y a 11,7% (2015), según un estudio del PNUD de 2017\n“Entre el año 1990 y el año 2015, el porcentaje de pobres en Chile…”\n\n\nDesigualdad\nChile es el país con mayor desigualdad de ingresos de la OCDE después de México; el 10% más rico gana 26,5 veces lo que el 10% más pobre\n“En comparación con los países de la OCDE, la desigualdad de ingresos en Chile…”\n\n\nControl\nEl consumo de cigarrillos bajó de 44% (2003) a 40% (2010) y a 33% (2017), según la Encuesta Nacional de Salud\n“Entre el año 2003 y el año 2017, el consumo de cigarrillo en Chile…”\n\n\n\nEl grupo control recibe un texto con la misma estructura, una tendencia a la baja con cifras oficiales, pero sobre un tema sin relación con la desigualdad. En el panel 2019-2020 el experimento se aplicó en la ola 2, después de una línea base y antes de un seguimiento; los casos completos se reparten en 585 (control), 578 (pobreza) y 582 (desigualdad). En el módulo factorial se aplicó en la ola 1, justo antes de las viñetas, con 587, 602 y 585 casos. Qualtrics registra el tiempo que cada persona pasó en cada pantalla del tratamiento.\n\n\n3.4.2 Experimento de viñetas\nUna viñeta es una descripción breve de una persona ficticia. Por ejemplo: “La señora Lienlaf tiene 35 años, estudió en un colegio subvencionado y completó estudios de postgrado. Tiene cinco hijos y su madre completó la enseñanza básica. Actualmente recibe un sueldo bruto mensual de $2.500.000 pesos”. Después de cada viñeta, el encuestado responde, en pesos, cuánto cree que esa persona paga en impuesto a la renta y cuánto debería pagar.\n\n\n\n\n\n\n\nCaracterística\nNiveles\n\n\n\n\nSexo\nHombre, mujer\n\n\nOrigen del apellido\nMapuche, europeo no hispano, vasco-castellano, español común\n\n\nEdad\n35, 45 o 55 años (± 2 años al azar)\n\n\nTipo de colegio\nMunicipal, subvencionado, privado\n\n\nNivel educacional\nBásica, media, técnico-profesional, universitaria, postgrado\n\n\nNúmero de hijos\n0, 1, 2, 5\n\n\nEducación de la madre\nBásica, media, técnico-profesional, universitaria, postgrado\n\n\nSueldo bruto mensual\n$321.000, $655.000, $1.200.000, $2.500.000, $4.300.000\n\n\n\nCon estas características se construyeron 120 viñetas, agrupadas en 10 mazos de 12. A cada persona se le asigna un mazo al azar, de modo que evalúa 12 viñetas y entre todos se cubren las 120. Las dos olas del módulo factorial usan las mismas 120 viñetas, pero el mazo se vuelve a sortear en la ola 2. Antes de las viñetas, el cuestionario explica qué es el impuesto a la renta y en qué se diferencia de otros descuentos del sueldo.\n\n\n3.4.3 Formatos de la escala de meritocracia\nEn la ola 1 del panel, la escala de meritocracia se presentó en tres formatos asignados al azar, con los mismos ocho ítems: 695, 701 y 691 casos completos, respectivamente. En uno de ellos, los ítems de percepción y de preferencia aparecen intercalados. Las olas 2 y 3 usaron un solo formato.\n\n\n3.4.4 Orden de las preguntas de salarios\nEn el módulo factorial, cada persona responde los salarios percibidos y justos de hombres y de mujeres en orden aleatorio.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Instrumento</span>"
+    ]
+  },
+  {
+    "objectID": "03-instrumento.html#cierre-del-cuestionario",
+    "href": "03-instrumento.html#cierre-del-cuestionario",
+    "title": "3  Instrumento",
+    "section": "3.5 Cierre del cuestionario",
+    "text": "3.5 Cierre del cuestionario\nLos cuestionarios terminan con las preguntas sociodemográficas y no incluyen una explicación posterior (debriefing). Al terminar, Qualtrics redirige a la persona a Netquest, que registra su participación. No se consideró necesario un debriefing porque los tratamientos entregan información real y no hay engaño.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Instrumento</span>"
+    ]
+  },
+  {
+    "objectID": "04-diseno-items.html",
+    "href": "04-diseno-items.html",
+    "title": "4  Diseño del cuestionario: ítems",
     "section": "",
-    "text": "4.1 Experimento de información",
+    "text": "4.1 Escala de percepción y preferencia por la meritocracia\nEste capítulo describe las baterías de preguntas y su origen. Los nombres de variables corresponden a las bases procesadas.\nEscala de ocho ítems desarrollada por el equipo del proyecto (Castillo et al., 2019). Cuatro ítems miden la percepción de que la sociedad chilena recompensa el esfuerzo, el talento, tener padres ricos y tener buenos contactos (*_perc_effort, *_perc_talent, *_perc_wpart, *_perc_netw). Otros cuatro miden la preferencia por que así sea (*_pref_*). Escala de 1 (Totalmente en desacuerdo) a 5 (Totalmente de acuerdo).\nJunto a la escala se pregunta, en una escala de 1 (el talento) a 7 (el esfuerzo), qué es más importante para salir adelante en Chile (merit_perc_scale), qué debería serlo (Q3_1, Q205_1, Q209_1 en la ola 1 según versión; Q179_1 en las olas 2 y 3) y a qué atribuye la persona sus propios logros (Q4_1, Q206_1, Q210_1; Q180_1).",
     "crumbs": [
-      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Diseño de los experimentos</span>"
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Diseño del cuestionario: ítems</span>"
     ]
   },
   {
-    "objectID": "04-diseno-experimento.html#experimento-de-información",
-    "href": "04-diseno-experimento.html#experimento-de-información",
-    "title": "4  Diseño de los experimentos",
-    "section": "",
-    "text": "4.1.1 Objetivo\nEl experimento evalúa si recibir información objetiva sobre la evolución de la pobreza o sobre el nivel de desigualdad de ingresos en Chile cambia las creencias sobre qué factores permiten surgir en la vida, la meritocracia y la redistribución (Maldonado et al., 2022). Una de sus hipótesis principales es que la información sobre la disminución de la pobreza fortalece la creencia en el esfuerzo individual. Los experimentos son de información: describen situaciones reales, no incluyen engaño y no manipulan comportamientos.\n\n\n4.1.2 Condiciones\nCada participante fue asignado al azar por Qualtrics a una de tres condiciones. Cada condición presenta un texto introductorio y luego una o varias pantallas con cifras, seguido de una pregunta de verificación. Los textos completos están en Sección 10.1.\n\n\n\nTabla 4.1: Condiciones del experimento de información\n\n\n\n\n\n\n\n\n\n\n\nCondición\nContenido\nFuente citada\nPregunta de verificación\n\n\n\n\nPobreza\nLa pobreza en Chile bajó de 68% (1990) a 36% (2000) y a 11,7% (2015)\nEstudio del PNUD de 2017\n“Entre el año 1990 y el año 2015, el porcentaje de pobres en Chile…”\n\n\nDesigualdad\nChile es el país más desigual de la OCDE después de México; razón 10/10 de 26,5\nOCDE\n“En comparación con los países de la OCDE, la desigualdad de ingresos en Chile…”\n\n\nControl (placebo)\nEl consumo de cigarrillos bajó de 44% (2003) a 40% (2010) y a 33% (2017)\nEncuesta Nacional de Salud, Ministerio de Salud\n“Entre el año 2003 y el año 2017, el consumo de cigarrillo en Chile…”\n\n\n\n\n\n\nEl grupo control recibe información con la misma estructura (una tendencia a la baja con cifras oficiales), pero sobre un tema sin relación con la desigualdad. Así, la comparación aísla el contenido de la información y no el hecho de recibir un texto con cifras.\n\n\n4.1.3 Aplicación en el panel 2019-2020 (Estudio 3)\nEn el Estudio 3 el experimento se aplicó en la ola 2, entre una línea base (ola 1) y un seguimiento (ola 3). La medición antes y después permite estimar el cambio dentro de cada persona, y la ola 3 permite evaluar si el efecto persiste unas dos semanas después.\n\n\n\nTabla 4.2: Asignación de grupos en la ola 2 del Estudio 3\n\n\n\n\n\nGrupo\nAsignados (todos los registros)\nCasos completos\n\n\n\n\nControl (cigarrillos)\n602\n585\n\n\nPobreza\n602\n578\n\n\nDesigualdad\n603\n582\n\n\n\n\n\n\nInmediatamente después del tratamiento se miden los factores para surgir en la vida (get_ah_*), un control de atención, la percepción de la pobreza (Q175), igualitarismo y la escala de meritocracia. Las variables time_t1* (pobreza), time_t2* (desigualdad) y time_ctrl* (control) registran el tiempo que cada persona pasó en cada pantalla del tratamiento.\n\n\n4.1.4 Aplicación en el módulo factorial 2020\nEn la encuesta factorial el experimento se aplicó en la ola 1, en el primer contacto y sin línea base, justo después de las preguntas de cuotas. A continuación se miden los factores para surgir en la vida y luego comienzan las viñetas sobre impuestos.\n\n\n\nTabla 4.3: Asignación de grupos en la ola 1 de la encuesta factorial\n\n\n\n\n\nGrupo\nCasos completos\n\n\n\n\nControl (cigarrillos)\n587\n\n\nPobreza\n602\n\n\nDesigualdad\n585\n\n\n\n\n\n\nEste diseño replica el experimento en una muestra nueva y permite estudiar si la información sobre pobreza o desigualdad modifica la evaluación de los impuestos en las viñetas. La segunda interpretación se deduce del orden del cuestionario; no está documentada como objetivo en los archivos del proyecto.\n\n\n4.1.5 Diferencias entre ambas aplicaciones\n\nMedición previa: el Estudio 3 tiene línea base; la factorial no.\nPersistencia: el Estudio 3 vuelve a medir get_ah_* y la meritocracia en la ola 3; la ola 2 de la factorial no repite get_ah_*.\nPregunta de verificación del control: las alternativas son “Ha aumentado / No ha disminuido / Ha disminuido” en el Estudio 3 y “Ha aumentado / No ha cambiado / Ha disminuido” en la factorial.\nTercera pantalla del control: en el cuestionario impreso de la factorial, la pantalla con la cifra de 2017 (pregunta Q5830) aparece sin texto; probablemente se mostró como imagen.",
-    "crumbs": [
-      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Diseño de los experimentos</span>"
-    ]
-  },
-  {
-    "objectID": "04-diseno-experimento.html#sec-vinetas",
-    "href": "04-diseno-experimento.html#sec-vinetas",
-    "title": "4  Diseño de los experimentos",
-    "section": "4.2 Experimento de viñetas (módulo factorial)",
-    "text": "4.2 Experimento de viñetas (módulo factorial)\n\n4.2.1 Diseño\nLa encuesta factorial presenta descripciones de personas hipotéticas que varían en ocho atributos, y pregunta por el impuesto a la renta que esas personas pagan y deberían pagar (Auspurg & Hinz, 2015). Antes de las viñetas, se explica que el impuesto a la renta es el que se descuenta del sueldo de quienes trabajan con contrato y que es distinto de los descuentos de AFP, salud o boletas de honorarios. Un ejemplo de viñeta:\n\nEl señor Larraín tiene 45 años, estudió en un colegio municipal y completó la enseñanza básica. Tiene dos hijos y su madre completó estudios técnico-profesionales. Actualmente recibe un sueldo bruto mensual de $1.200.000 pesos.\n\nDespués de cada viñeta se pregunta:\n\np_a_*: ¿Cuánto cree usted que la persona descrita paga actualmente en impuesto a la renta?\np_b_*: ¿Cuánto cree usted que la persona descrita debería pagar en impuesto a la renta?\n\nAmbas respuestas son abiertas, en pesos chilenos.\n\n\n4.2.2 Atributos\n\n\n\nTabla 4.4: Atributos de las viñetas\n\n\n\n\n\n\n\n\n\nAtributo\nNiveles\n\n\n\n\nSexo\nHombre (“El señor”), mujer (“La señora”)\n\n\nOrigen del apellido\nIndígena mapuche, europeo no hispano, vasco-castellano, español común\n\n\nEdad\n35, 45 o 55 años (cada una con ±2 años al azar)\n\n\nDependencia del colegio\nMunicipal, subvencionado, privado\n\n\nNivel educacional\nBásica, media, técnico-profesional, universitaria, postgrado\n\n\nNúmero de hijos\n0, 1, 2, 5\n\n\nEducación de la madre\nBásica, media, técnico-profesional, universitaria, postgrado\n\n\nSueldo bruto mensual\n$321.000, $655.000, $1.200.000, $2.500.000, $4.300.000\n\n\n\n\n\n\nEl apellido se elige al azar dentro de listas de cuatro apellidos por origen (por ejemplo, Colipi o Lienlaf para el origen mapuche, Larraín o Undurraga para el vasco-castellano, Klein o Richards para el europeo no hispano, González o Pérez para el español común). El apellido y la edad mostrados a cada persona se guardan como datos incrustados (Indigena1… Espanol4, A35a… A55d).\n\n\n4.2.3 Mazos y asignación\nSe construyeron 120 viñetas, organizadas en 10 mazos de 12. Dentro del conjunto de viñetas, los niveles de cada atributo están balanceados: 60 hombres y 60 mujeres, 30 viñetas por origen del apellido y por número de hijos, 40 por tramo de edad, 24 por nivel educacional, educación de la madre y sueldo, y 39 a 41 por dependencia del colegio. Cada encuestado recibe un mazo al azar y responde sus 12 viñetas. Las variables se nombran p_a_&lt;mazo&gt;&lt;posición&gt;: p_a_11 es la primera viñeta del mazo 1 y p_a_1012 la última del mazo 10.\n\n\n\nTabla 4.5: Viñetas respondidas\n\n\n\n\n\n\nOla 1\nOla 2\n\n\n\n\nCasos completos\n1.774\n1.234\n\n\nRespondieron las 12 viñetas\n1.716\n1.217\n\n\nViñetas evaluadas (base larga)\n20.969\n14.710\n\n\n\n\n\n\nLa ola 2 presenta las mismas 120 viñetas, pero el mazo se vuelve a sortear: solo 10,7% de quienes respondieron ambas olas recibió el mismo mazo, cifra coherente con una asignación al azar entre 10 mazos. La tabla completa de viñetas y atributos está en input/factorial-vinetas-atributos.csv.\n\n\n4.2.4 Calidad de las respuestas\nLas respuestas abiertas en pesos tienen valores extremos que no se han corregido en las bases procesadas. En la base larga hay 419 respuestas de impuesto percibido y 235 de impuesto justo iguales o mayores que el sueldo bruto de la viñeta, además de valores de hasta 10^20. La variable check_sbruto (comprensión de “salario bruto”) y la pregunta Q5231 (comprensión de “impuesto a la renta”) pueden usarse para filtrar casos.\n\n\n\n\nAuspurg, K., & Hinz, T. (2015). Factorial Survey Experiments. Thousand Oaks, CA: SAGE.\n\n\nMaldonado, L., Castillo, J. C., Olivos, F., Iturra, J., & Atria, J. (2022). Does information about economic inequality affect opportunity beliefs? Results from survey experiments in post-authoritarian Chile.",
-    "crumbs": [
-      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Diseño de los experimentos</span>"
-    ]
-  },
-  {
-    "objectID": "05-diseno-items.html",
-    "href": "05-diseno-items.html",
-    "title": "5  Diseño del cuestionario: ítems",
-    "section": "",
-    "text": "5.1 Escala de percepción y preferencia por la meritocracia\nEste capítulo describe las baterías de preguntas y su origen. Los nombres de variables corresponden a las bases procesadas.\nEscala de ocho ítems desarrollada por el equipo del proyecto (Castillo et al., 2019). Cuatro ítems miden la percepción de que la sociedad chilena recompensa el esfuerzo, el talento, tener padres ricos y tener buenos contactos (*_perc_effort, *_perc_talent, *_perc_wpart, *_perc_netw). Otros cuatro miden la preferencia por que así sea (*_pref_*). Escala de 1 (Totalmente en desacuerdo) a 5 (Totalmente de acuerdo).\nJunto a la escala se pregunta, en una escala de 1 (el talento) a 7 (el esfuerzo), qué es más importante para salir adelante en Chile (merit_perc_scale), qué debería serlo (Q3_1, Q205_1, Q209_1 en la ola 1 según versión; Q179_1 en las olas 2 y 3) y a qué atribuye la persona sus propios logros (Q4_1, Q206_1, Q210_1; Q180_1).",
-    "crumbs": [
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Diseño del cuestionario: ítems</span>"
-    ]
-  },
-  {
-    "objectID": "05-diseno-items.html#escala-de-percepción-y-preferencia-por-la-meritocracia",
-    "href": "05-diseno-items.html#escala-de-percepción-y-preferencia-por-la-meritocracia",
-    "title": "5  Diseño del cuestionario: ítems",
+    "objectID": "04-diseno-items.html#escala-de-percepción-y-preferencia-por-la-meritocracia",
+    "href": "04-diseno-items.html#escala-de-percepción-y-preferencia-por-la-meritocracia",
+    "title": "4  Diseño del cuestionario: ítems",
     "section": "",
     "text": "Estudio 3, ola 1: la escala se aplicó en tres versiones de presentación asignadas al azar (meritv01_*, meritv02_*, meritv03_*; 695, 701 y 691 casos completos). Las versiones tienen los mismos ítems. La versión 2 intercala ítems de percepción y preferencia. La variable version_merit indica la versión recibida.\nEstudio 3, olas 2 y 3: todos recibieron la versión 3 (meritv03_*).\nFactorial, ola 2: merit_perc_* y merit_pref_*.",
     "crumbs": [
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Diseño del cuestionario: ítems</span>"
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Diseño del cuestionario: ítems</span>"
     ]
   },
   {
-    "objectID": "05-diseno-items.html#factores-para-surgir-en-la-vida",
-    "href": "05-diseno-items.html#factores-para-surgir-en-la-vida",
-    "title": "5  Diseño del cuestionario: ítems",
-    "section": "5.2 Factores para surgir en la vida",
-    "text": "5.2 Factores para surgir en la vida\nBatería adaptada del ISSP 2009 (ISSP Research Group, 2017): “Para surgir en la vida, ¿cuán importante cree usted que es…?”, de 1 (No es importante) a 5 (Esencial).\n\n\n\nTabla 5.1: Ítems de factores para surgir en la vida\n\n\n\n\n\n\n\n\n\n\nVariable\nEstudio 3, ola 1\nEstudio 3, olas 2 y 3; factorial ola 1\n\n\n\n\nget_ah_estr\n—\nHaber accedido a una educación de calidad\n\n\nget_ah_1\nTener padres con altos niveles de educación\nProvenir de una familia rica o con muchos recursos\n\n\nget_ah_2\nTener ambición\n—\n\n\nget_ah_3\nConocer a las personas adecuadas\nQue usted tenga un buen nivel de educación\n\n\nget_ah_4\nTener contactos políticos\n—\n\n\nget_ah_5\nLa raza u origen étnico de las personas\nEl trabajo duro\n\n\nget_ah_6\nEl sexo de las personas\n—\n\n\nget_ah_indv\n—\nHaber alcanzado un buen nivel de educación\n\n\n\n\n\n\n\n\n\n\n\n\nAdvertencia\n\n\n\nget_ah_1, get_ah_3 y get_ah_5 tienen el mismo nombre pero distinto ítem en la ola 1 y en las olas siguientes. En las bases ancha y larga del panel, los ítems de la ola 1 se renombran como get_ah_w1_* para evitar comparaciones erróneas.",
+    "objectID": "04-diseno-items.html#factores-para-surgir-en-la-vida",
+    "href": "04-diseno-items.html#factores-para-surgir-en-la-vida",
+    "title": "4  Diseño del cuestionario: ítems",
+    "section": "4.2 Factores para surgir en la vida",
+    "text": "4.2 Factores para surgir en la vida\nBatería adaptada del ISSP 2009 (ISSP Research Group, 2017): “Para surgir en la vida, ¿cuán importante cree usted que es…?”, de 1 (No es importante) a 5 (Esencial).\n\n\n\nTabla 4.1: Ítems de factores para surgir en la vida\n\n\n\n\n\n\n\n\n\n\nVariable\nEstudio 3, ola 1\nEstudio 3, olas 2 y 3; factorial ola 1\n\n\n\n\nget_ah_estr\n—\nHaber accedido a una educación de calidad\n\n\nget_ah_1\nTener padres con altos niveles de educación\nProvenir de una familia rica o con muchos recursos\n\n\nget_ah_2\nTener ambición\n—\n\n\nget_ah_3\nConocer a las personas adecuadas\nQue usted tenga un buen nivel de educación\n\n\nget_ah_4\nTener contactos políticos\n—\n\n\nget_ah_5\nLa raza u origen étnico de las personas\nEl trabajo duro\n\n\nget_ah_6\nEl sexo de las personas\n—\n\n\nget_ah_indv\n—\nHaber alcanzado un buen nivel de educación\n\n\n\n\n\n\n\n\n\n\n\n\nAdvertencia\n\n\n\nget_ah_1, get_ah_3 y get_ah_5 tienen el mismo nombre pero distinto ítem en la ola 1 y en las olas siguientes. En las bases ancha y larga del panel, los ítems de la ola 1 se renombran como get_ah_w1_* para evitar comparaciones erróneas.",
     "crumbs": [
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Diseño del cuestionario: ítems</span>"
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Diseño del cuestionario: ítems</span>"
     ]
   },
   {
-    "objectID": "05-diseno-items.html#igualitarismo",
-    "href": "05-diseno-items.html#igualitarismo",
-    "title": "5  Diseño del cuestionario: ítems",
-    "section": "5.3 Igualitarismo",
-    "text": "5.3 Igualitarismo\nCuatro ítems de acuerdo, de 1 (Muy en desacuerdo) a 5 (Muy de acuerdo), iguales en las tres olas del Estudio 3:\n\negal_1: Uno de los mayores problemas que tiene Chile es que no le damos a todas las personas las mismas oportunidades.\negal_2: Si en Chile hubiera más igualdad, tendríamos muchos menos problemas.\negal_5: Una mayor igualdad de ingresos le permitiría a la mayoría de las personas vivir mejor.\negal_6: Los ingresos deberían hacerse más iguales porque las necesidades de cada familia, como salud y educación, son las mismas.",
+    "objectID": "04-diseno-items.html#igualitarismo",
+    "href": "04-diseno-items.html#igualitarismo",
+    "title": "4  Diseño del cuestionario: ítems",
+    "section": "4.3 Igualitarismo",
+    "text": "4.3 Igualitarismo\nCuatro ítems de acuerdo, de 1 (Muy en desacuerdo) a 5 (Muy de acuerdo), iguales en las tres olas del Estudio 3:\n\negal_1: Uno de los mayores problemas que tiene Chile es que no le damos a todas las personas las mismas oportunidades.\negal_2: Si en Chile hubiera más igualdad, tendríamos muchos menos problemas.\negal_5: Una mayor igualdad de ingresos le permitiría a la mayoría de las personas vivir mejor.\negal_6: Los ingresos deberían hacerse más iguales porque las necesidades de cada familia, como salud y educación, son las mismas.",
     "crumbs": [
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Diseño del cuestionario: ítems</span>"
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Diseño del cuestionario: ítems</span>"
     ]
   },
   {
-    "objectID": "05-diseno-items.html#salarios-percibidos-y-justos",
-    "href": "05-diseno-items.html#salarios-percibidos-y-justos",
-    "title": "5  Diseño del cuestionario: ítems",
-    "section": "5.4 Salarios percibidos y justos",
-    "text": "5.4 Salarios percibidos y justos\nPreguntas abiertas, en pesos, sobre cuánto cree la persona que gana al mes un gerente y un trabajador de baja calificación, y cuánto deberían ganar (formato ISSP). En el Estudio 3 (olas 1 y 3) las ocupaciones son “el gerente de una gran empresa nacional” (sal_perc_1, sal_just_1) y “un obrero no calificado de una fábrica” (sal_perc_2, sal_just_2). En la factorial cada persona responde, en orden aleatorio, para el gerente y el trabajador hombres (*_h) y para la gerenta y la trabajadora mujeres (*_m). En la ola 3 del Estudio 3 el salario justo se llama Q190_1 y Q190_3; en la base ancha y larga se renombra sal_just_1 y sal_just_2.",
+    "objectID": "04-diseno-items.html#salarios-percibidos-y-justos",
+    "href": "04-diseno-items.html#salarios-percibidos-y-justos",
+    "title": "4  Diseño del cuestionario: ítems",
+    "section": "4.4 Salarios percibidos y justos",
+    "text": "4.4 Salarios percibidos y justos\nPreguntas abiertas, en pesos, sobre cuánto cree la persona que gana al mes un gerente y un trabajador de baja calificación, y cuánto deberían ganar (formato ISSP). En el Estudio 3 (olas 1 y 3) las ocupaciones son “el gerente de una gran empresa nacional” (sal_perc_1, sal_just_1) y “un obrero no calificado de una fábrica” (sal_perc_2, sal_just_2). En la factorial cada persona responde, en orden aleatorio, para el gerente y el trabajador hombres (*_h) y para la gerenta y la trabajadora mujeres (*_m). En la ola 3 del Estudio 3 el salario justo se llama Q190_1 y Q190_3; en la base ancha y larga se renombra sal_just_1 y sal_just_2.",
     "crumbs": [
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Diseño del cuestionario: ítems</span>"
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Diseño del cuestionario: ítems</span>"
     ]
   },
   {
-    "objectID": "05-diseno-items.html#estatus-subjetivo",
-    "href": "05-diseno-items.html#estatus-subjetivo",
-    "title": "5  Diseño del cuestionario: ítems",
-    "section": "5.5 Estatus subjetivo",
-    "text": "5.5 Estatus subjetivo\nEscala de 0 (nivel más bajo) a 10 (nivel más alto) sobre la posición en la sociedad chilena: propia (ess01_1 / ess_ind), de la familia de origen (ess02_1 / familiar) y de los hijos (ess03_1 / hijos). La factorial agrega la posición propia en el pasado (año 2000) y en el futuro, y la ubicación de la mayoría de los chilenos en la sociedad presente, pasada y futura (soc_pres, soc_past, soc_futu). La etiqueta de ind_futu dice 2040 en la ola 1 y 2035 en la ola 2.",
+    "objectID": "04-diseno-items.html#estatus-subjetivo",
+    "href": "04-diseno-items.html#estatus-subjetivo",
+    "title": "4  Diseño del cuestionario: ítems",
+    "section": "4.5 Estatus subjetivo",
+    "text": "4.5 Estatus subjetivo\nEscala de 0 (nivel más bajo) a 10 (nivel más alto) sobre la posición en la sociedad chilena: propia (ess01_1 / ess_ind), de la familia de origen (ess02_1 / familiar) y de los hijos (ess03_1 / hijos). La factorial agrega la posición propia en el pasado (año 2000) y en el futuro, y la ubicación de la mayoría de los chilenos en la sociedad presente, pasada y futura (soc_pres, soc_past, soc_futu). La etiqueta de ind_futu dice 2040 en la ola 1 y 2035 en la ola 2.",
     "crumbs": [
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Diseño del cuestionario: ítems</span>"
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Diseño del cuestionario: ítems</span>"
     ]
   },
   {
-    "objectID": "05-diseno-items.html#creencias-neoliberales-estudio-3-ola-3",
-    "href": "05-diseno-items.html#creencias-neoliberales-estudio-3-ola-3",
-    "title": "5  Diseño del cuestionario: ítems",
-    "section": "5.6 Creencias neoliberales (Estudio 3, ola 3)",
-    "text": "5.6 Creencias neoliberales (Estudio 3, ola 3)\n24 ítems de acuerdo adaptados del Neoliberal Beliefs Inventory (Bay-Cheng et al., 2015), en cuatro subescalas:\n\nnb_syst_1 a nb_syst_7: la desigualdad y la discriminación como problemas del pasado.\nnb_comp_1 a nb_comp_5: valoración de la competencia.\nnb_merit_1 a nb_merit_8: capacidad personal para salir adelante.\nnb_gvint_1 a nb_gvint_5: rechazo a la intervención del Estado.\n\nSe agrega benefit: “Está bien si los empresarios obtienen buenas ganancias porque todos nos beneficiamos al final”. La atribución de esta batería al Neoliberal Beliefs Inventory se basa en el contenido de los ítems; los archivos del proyecto no indican su fuente.",
+    "objectID": "04-diseno-items.html#creencias-neoliberales-estudio-3-ola-3",
+    "href": "04-diseno-items.html#creencias-neoliberales-estudio-3-ola-3",
+    "title": "4  Diseño del cuestionario: ítems",
+    "section": "4.6 Creencias neoliberales (Estudio 3, ola 3)",
+    "text": "4.6 Creencias neoliberales (Estudio 3, ola 3)\n24 ítems de acuerdo adaptados del Neoliberal Beliefs Inventory (Bay-Cheng et al., 2015), en cuatro subescalas:\n\nnb_syst_1 a nb_syst_7: la desigualdad y la discriminación como problemas del pasado.\nnb_comp_1 a nb_comp_5: valoración de la competencia.\nnb_merit_1 a nb_merit_8: capacidad personal para salir adelante.\nnb_gvint_1 a nb_gvint_5: rechazo a la intervención del Estado.\n\nSe agrega benefit: “Está bien si los empresarios obtienen buenas ganancias porque todos nos beneficiamos al final”. La atribución de esta batería al Neoliberal Beliefs Inventory se basa en el contenido de los ítems; los archivos del proyecto no indican su fuente.",
     "crumbs": [
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Diseño del cuestionario: ítems</span>"
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Diseño del cuestionario: ítems</span>"
     ]
   },
   {
-    "objectID": "05-diseno-items.html#atribuciones-de-la-pobreza-y-la-riqueza-factorial-ola-2",
-    "href": "05-diseno-items.html#atribuciones-de-la-pobreza-y-la-riqueza-factorial-ola-2",
-    "title": "5  Diseño del cuestionario: ítems",
-    "section": "5.7 Atribuciones de la pobreza y la riqueza (factorial, ola 2)",
-    "text": "5.7 Atribuciones de la pobreza y la riqueza (factorial, ola 2)\n“En su opinión, ¿con qué frecuencia las siguientes razones podrían ser la causa de la pobreza (riqueza) en Chile?”, de “Siempre” a “Nunca”. Las razones para la pobreza (atrib_pob_1 a atrib_pob_5) son falta de habilidad, mala suerte, falta de esfuerzo, el sistema económico y el sistema educativo; las de la riqueza (atrib_riq_1 a atrib_riq_5) son talento, suerte, trabajo duro, el sistema económico y el sistema educativo.",
+    "objectID": "04-diseno-items.html#atribuciones-de-la-pobreza-y-la-riqueza-factorial-ola-2",
+    "href": "04-diseno-items.html#atribuciones-de-la-pobreza-y-la-riqueza-factorial-ola-2",
+    "title": "4  Diseño del cuestionario: ítems",
+    "section": "4.7 Atribuciones de la pobreza y la riqueza (factorial, ola 2)",
+    "text": "4.7 Atribuciones de la pobreza y la riqueza (factorial, ola 2)\n“En su opinión, ¿con qué frecuencia las siguientes razones podrían ser la causa de la pobreza (riqueza) en Chile?”, de “Siempre” a “Nunca”. Las razones para la pobreza (atrib_pob_1 a atrib_pob_5) son falta de habilidad, mala suerte, falta de esfuerzo, el sistema económico y el sistema educativo; las de la riqueza (atrib_riq_1 a atrib_riq_5) son talento, suerte, trabajo duro, el sistema económico y el sistema educativo.",
     "crumbs": [
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Diseño del cuestionario: ítems</span>"
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Diseño del cuestionario: ítems</span>"
     ]
   },
   {
-    "objectID": "05-diseno-items.html#redistribución-e-impuestos-factorial-ola-1",
-    "href": "05-diseno-items.html#redistribución-e-impuestos-factorial-ola-1",
-    "title": "5  Diseño del cuestionario: ítems",
-    "section": "5.8 Redistribución e impuestos (factorial, ola 1)",
-    "text": "5.8 Redistribución e impuestos (factorial, ola 1)\n\nredist: “El Estado chileno debe implementar políticas firmes para reducir la desigualdad de ingresos entre ricos y pobres”, de 1 (Muy en desacuerdo) a 7 (Muy de acuerdo).\nconf_imp1, conf_imp2: con qué frecuencia se puede confiar en que el gobierno hace lo correcto al gastar (conf_imp1) y al recaudar (conf_imp2) el dinero de los impuestos, de “Casi siempre” a “Nunca”.\ngendsal: acuerdo con un impuesto a los hombres para financiar un salario por trabajo doméstico de las mujeres, de 1 a 7.",
+    "objectID": "04-diseno-items.html#redistribución-e-impuestos-factorial-ola-1",
+    "href": "04-diseno-items.html#redistribución-e-impuestos-factorial-ola-1",
+    "title": "4  Diseño del cuestionario: ítems",
+    "section": "4.8 Redistribución e impuestos (factorial, ola 1)",
+    "text": "4.8 Redistribución e impuestos (factorial, ola 1)\n\nredist: “El Estado chileno debe implementar políticas firmes para reducir la desigualdad de ingresos entre ricos y pobres”, de 1 (Muy en desacuerdo) a 7 (Muy de acuerdo).\nconf_imp1, conf_imp2: con qué frecuencia se puede confiar en que el gobierno hace lo correcto al gastar (conf_imp1) y al recaudar (conf_imp2) el dinero de los impuestos, de “Casi siempre” a “Nunca”.\ngendsal: acuerdo con un impuesto a los hombres para financiar un salario por trabajo doméstico de las mujeres, de 1 a 7.",
     "crumbs": [
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Diseño del cuestionario: ítems</span>"
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Diseño del cuestionario: ítems</span>"
     ]
   },
   {
-    "objectID": "05-diseno-items.html#variables-sociodemográficas",
-    "href": "05-diseno-items.html#variables-sociodemográficas",
-    "title": "5  Diseño del cuestionario: ítems",
-    "section": "5.9 Variables sociodemográficas",
-    "text": "5.9 Variables sociodemográficas\nSexo, tramo de edad y nivel educacional (variables de cuota), comuna de residencia, actividad principal, número de personas en el hogar (factorial), tramo de ingresos del hogar, posición política y nacionalidad (Estudio 3, ola 3). La edad se registró solo en tramos: cinco en el Estudio 3 (18-24 a 55 o más) y seis en la factorial (18-24 a 65 o más).\n\n\n\n\nBay-Cheng, L. Y., Fitz, C. C., Alizaga, N. M., & Zucker, A. N. (2015). Tracking homo oeconomicus: Development of the Neoliberal Beliefs Inventory. Journal of Social and Political Psychology, 3(1), 71-88. https://doi.org/10.5964/jspp.v3i1.366\n\n\nCastillo, J. C., Torres, A., Atria, J., & Maldonado, L. (2019). Meritocracia y desigualdad económica: Percepciones, preferencias e implicancias. Revista Internacional de Sociología, 77(1). https://doi.org/10.3989/ris.2019.77.1.17.114\n\n\nISSP Research Group. (2017). International Social Survey Programme: Social Inequality IV - ISSP 2009 (ZA5400). GESIS Data Archive.",
+    "objectID": "04-diseno-items.html#variables-sociodemográficas",
+    "href": "04-diseno-items.html#variables-sociodemográficas",
+    "title": "4  Diseño del cuestionario: ítems",
+    "section": "4.9 Variables sociodemográficas",
+    "text": "4.9 Variables sociodemográficas\nSexo, tramo de edad y nivel educacional (variables de cuota), comuna de residencia, actividad principal, número de personas en el hogar (factorial), tramo de ingresos del hogar, posición política y nacionalidad (Estudio 3, ola 3). La edad se registró solo en tramos: cinco en el Estudio 3 (18-24 a 55 o más) y seis en la factorial (18-24 a 65 o más).\n\n\n\n\nBay-Cheng, L. Y., Fitz, C. C., Alizaga, N. M., & Zucker, A. N. (2015). Tracking homo oeconomicus: Development of the Neoliberal Beliefs Inventory. Journal of Social and Political Psychology, 3(1), 71-88. https://doi.org/10.5964/jspp.v3i1.366\n\n\nCastillo, J. C., Torres, A., Atria, J., & Maldonado, L. (2019). Meritocracia y desigualdad económica: Percepciones, preferencias e implicancias. Revista Internacional de Sociología, 77(1). https://doi.org/10.3989/ris.2019.77.1.17.114\n\n\nISSP Research Group. (2017). International Social Survey Programme: Social Inequality IV - ISSP 2009 (ZA5400). GESIS Data Archive.",
     "crumbs": [
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Diseño del cuestionario: ítems</span>"
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Diseño del cuestionario: ítems</span>"
     ]
   },
   {
-    "objectID": "06-implementacion-encuesta.html",
-    "href": "06-implementacion-encuesta.html",
-    "title": "6  Implementación de la encuesta",
+    "objectID": "05-implementacion-encuesta.html",
+    "href": "05-implementacion-encuesta.html",
+    "title": "5  Implementación de la encuesta",
     "section": "",
-    "text": "6.1 Técnica y métodos de recolección de datos\nAmbos levantamientos se aplicaron en modalidad CAWI (Computer-Assisted Web Interviewing). El equipo del proyecto programó los cuestionarios en Qualtrics, incluyendo la aleatorización de los tratamientos, de las versiones de la escala de meritocracia y de los mazos de viñetas. Netquest seleccionó a los panelistas según las cuotas, les envió el enlace de la encuesta y gestionó los incentivos propios de su panel.",
+    "text": "5.1 Técnica y métodos de recolección de datos\nLa Encuesta Economía Moral se aplicó en línea, sin encuestadores en terreno. El equipo del proyecto programó los cuestionarios en Qualtrics y la empresa Netquest invitó a responder a personas de su panel online. El panel 2019-2020 se levantó entre noviembre de 2019 y marzo de 2020, y el módulo factorial en septiembre y octubre de 2020.",
     "crumbs": [
-      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Implementación de la encuesta</span>"
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Implementación de la encuesta</span>"
     ]
   },
   {
-    "objectID": "06-implementacion-encuesta.html#técnica-y-métodos-de-recolección-de-datos",
-    "href": "06-implementacion-encuesta.html#técnica-y-métodos-de-recolección-de-datos",
-    "title": "6  Implementación de la encuesta",
+    "objectID": "05-implementacion-encuesta.html#técnica-y-métodos-de-recolección-de-datos",
+    "href": "05-implementacion-encuesta.html#técnica-y-métodos-de-recolección-de-datos",
+    "title": "5  Implementación de la encuesta",
     "section": "",
-    "text": "6.1.1 Contacto e identificación de los panelistas\nCada panelista llega a Qualtrics con una variable ticket en el enlace, que Netquest usa para registrar su participación. El primer bloque del ticket es el identificador del panelista y se mantiene entre encuestas, lo que permite unir las olas de cada estudio. En las bases procesadas ese identificador se reemplaza por un id anónimo (ver Capítulo 7).\nAl terminar la encuesta, o al rechazar el consentimiento, Qualtrics redirige a la persona a una dirección de Netquest con su ticket, de modo que Netquest registre si completó la encuesta, si quedó fuera por cuota llena o si no aceptó participar. El equipo documentó este procedimiento en una nota interna sobre cuotas en Qualtrics (carpeta “Estudios online”).\n\n\n6.1.2 Control de cuotas\nLas cuotas de sexo, edad y educación se programaron en Qualtrics. Cuando una cuota se llenaba, la encuesta terminaba para las personas de esa categoría. Para el Estudio 3, el equipo pidió a Netquest excluir a quienes habían respondido los estudios I y II, usando el identificador de Netquest. La cotización de la encuesta factorial no incluye una exclusión equivalente.\n\n\n6.1.3 Seguimiento entre olas\nEn las olas siguientes, Netquest volvió a invitar solo a quienes habían respondido la ola anterior. En el Estudio 3, la ola 3 se lanzó en dos tandas: del 18 al 24 de febrero de 2020 y del 24 de febrero al 3 de marzo. En la ola 1 de la factorial, a la tanda principal (3 al 25 de septiembre de 2020) se sumó una segunda tanda del 22 al 26 de septiembre, posiblemente para completar cuotas. Los archivos del proyecto no explican estas segundas tandas.",
+    "text": "5.1.1 Proveedor de la muestra\nAmbos levantamientos se contrataron con Netquest, una empresa que mantiene un panel de personas que aceptan responder encuestas online a cambio de incentivos. En 2019 el proyecto cotizó también con Offerwise, y en 2020 con Ipsos, Offerwise y OpinandoOnline. Netquest está certificada con la norma ISO 26362 para paneles de acceso online, y su departamento de calidad revisa cada encuesta antes de enviarla a los panelistas.\n\n\n5.1.2 Contacto e invitación\nNetquest seleccionó a los panelistas según las cuotas de sexo, edad y educación, y les envió una invitación con un enlace personal a la encuesta. Ese enlace incluye un identificador del panelista, que se mantiene entre encuestas y permite unir las respuestas de una misma persona en distintas olas. Los incentivos fueron los del sistema propio de Netquest; el proyecto no entregó incentivos adicionales.\nEn las olas siguientes a la primera, Netquest invitó solo a quienes habían respondido la ola anterior. Para el panel 2019-2020 se excluyó además a quienes habían participado en los pilotos de 2019, para que nadie viera el experimento dos veces. El módulo factorial se reclutó como una muestra nueva, sin esa exclusión.\n\n\n5.1.3 Aplicación de los cuestionarios\nCada persona respondió sola, en su computador o teléfono, en el momento que eligió. Al comenzar, el cuestionario preguntaba sexo, edad y educación, y Qualtrics comparaba esas respuestas con las cuotas: si la cuota de esa categoría ya estaba completa, la encuesta terminaba. Al terminar, al quedar fuera por cuota o al no aceptar el consentimiento, Qualtrics enviaba a la persona de vuelta a Netquest, que registraba el resultado de su participación.",
     "crumbs": [
-      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Implementación de la encuesta</span>"
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Implementación de la encuesta</span>"
     ]
   },
   {
-    "objectID": "06-implementacion-encuesta.html#diseño-del-instrumento-de-captura-de-la-información",
-    "href": "06-implementacion-encuesta.html#diseño-del-instrumento-de-captura-de-la-información",
-    "title": "6  Implementación de la encuesta",
-    "section": "6.2 Diseño del instrumento de captura de la información",
-    "text": "6.2 Diseño del instrumento de captura de la información\n\n\n\nTabla 6.1: Características del instrumento\n\n\n\n\n\n\n\n\n\n\n\nEstudio 3\nEncuesta factorial\n\n\n\n\nSoftware\nQualtrics\nQualtrics\n\n\nProgramación\nEquipo del proyecto\nEquipo del proyecto\n\n\nDuración prevista\n15 minutos\n15 minutos\n\n\nDuración mediana (casos completos)\n10,4 / 8,5 / 13,5 min\n19,5 / 15,9 min\n\n\nControles de calidad\nPregunta de atención (ola 2); tiempos por pantalla del tratamiento\nPreguntas de comprensión de “impuesto a la renta” y “salario bruto”; tiempos por pantalla",
+    "objectID": "05-implementacion-encuesta.html#diseño-del-instrumento-de-captura-de-la-información",
+    "href": "05-implementacion-encuesta.html#diseño-del-instrumento-de-captura-de-la-información",
+    "title": "5  Implementación de la encuesta",
+    "section": "5.2 Diseño del instrumento de captura de la información",
+    "text": "5.2 Diseño del instrumento de captura de la información\nLos cuestionarios se programaron en Qualtrics, que también realizó las asignaciones aleatorias: el grupo del experimento de información, el mazo de viñetas, el formato de la escala de meritocracia y el orden de las preguntas de salarios. La duración prevista era de 15 minutos por ola.\n\n\n\nLevantamiento\nOla\nDuración mediana (minutos)\n\n\n\n\nPanel 2019-2020\n1\n10,4\n\n\n\n2\n8,5\n\n\n\n3\n13,5\n\n\nMódulo factorial 2020\n1\n19,5\n\n\n\n2\n15,9\n\n\n\nLas olas del módulo factorial duran más porque incluyen las 12 viñetas.",
     "crumbs": [
-      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Implementación de la encuesta</span>"
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Implementación de la encuesta</span>"
     ]
   },
   {
-    "objectID": "06-implementacion-encuesta.html#pretest",
-    "href": "06-implementacion-encuesta.html#pretest",
-    "title": "6  Implementación de la encuesta",
-    "section": "6.3 Pretest",
-    "text": "6.3 Pretest\nAmbos levantamientos se probaron con pilotos previos (ver Tabla 1.1). Para el Estudio 3, el Estudio I (Netquest, junio-julio 2019) probó el cuestionario y el Estudio II (septiembre 2019, 100 casos) verificó el control de cuotas, que había fallado en el Estudio I. Para la encuesta factorial, se aplicó un piloto con reclutamiento por Facebook entre el 3 y el 8 de junio de 2020.",
+    "objectID": "05-implementacion-encuesta.html#pretest",
+    "href": "05-implementacion-encuesta.html#pretest",
+    "title": "5  Implementación de la encuesta",
+    "section": "5.3 Pretest",
+    "text": "5.3 Pretest\nAntes de cada levantamiento se aplicaron pilotos con muestras propias:\n\n\n\n\n\n\n\n\n\nPiloto\nFecha\nMuestra\nPropósito\n\n\n\n\nEstudio I\nJunio-julio 2019\nNetquest, unas 1.500 personas\nProbar el cuestionario y el funcionamiento con el panel de Netquest\n\n\nEstudio II\nSeptiembre 2019\nNetquest, unas 120 personas\nVerificar el control de cuotas en Qualtrics, que había fallado en el Estudio I\n\n\nPiloto factorial\nJunio 2020\nFacebook, 166 personas\nProbar las viñetas sobre impuestos\n\n\n\nEntre 2018 y mayo de 2019 se aplicaron además cuatro pilotos con avisos en Facebook para definir el experimento de información.",
     "crumbs": [
-      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Implementación de la encuesta</span>"
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Implementación de la encuesta</span>"
     ]
   },
   {
-    "objectID": "06-implementacion-encuesta.html#resultados-del-trabajo-de-campo",
-    "href": "06-implementacion-encuesta.html#resultados-del-trabajo-de-campo",
-    "title": "6  Implementación de la encuesta",
-    "section": "6.4 Resultados del trabajo de campo",
-    "text": "6.4 Resultados del trabajo de campo\n\n6.4.1 Panel 2019-2020 (Estudio 3)\n\n\n\nTabla 6.2: Casos del Estudio 3\n\n\n\n\n\n\nOla 1\nOla 2\nOla 3\n\n\n\n\nRegistros en Qualtrics\n2.457\n1.882\n1.489\n\n\nAceptan participar\n2.236\n1.809\n—\n\n\nEncuestas completas\n2.100\n1.765\n1.422\n\n\nCasos completos únicos (bases procesadas)\n2.087\n1.745\n1.406\n\n\n\n\n\n\nLa ola 3 no tiene pregunta de consentimiento. La diferencia entre encuestas completas y casos únicos se debe a panelistas que respondieron más de una vez (se conserva su primera respuesta completa) y a un registro de prueba por ola.\n\n\n6.4.2 Módulo factorial 2020\n\n\n\nTabla 6.3: Casos de la encuesta factorial\n\n\n\n\n\n\nOla 1\nOla 2\n\n\n\n\nRegistros en Qualtrics\n2.334\n1.470\n\n\nAceptan participar\n2.089\n1.400\n\n\nEncuestas completas\n1.800\n1.239\n\n\nCasos completos únicos (bases procesadas)\n1.774\n1.234\n\n\n\n\n\n\nSe considera completa una encuesta que aceptó el consentimiento, llegó al final del cuestionario y respondió la última pregunta sociodemográfica (edcep en la ola 1 del Estudio 3, comuna en la ola 2, nacion en la ola 3 e ingresos en la factorial).",
+    "objectID": "05-implementacion-encuesta.html#control-de-calidad",
+    "href": "05-implementacion-encuesta.html#control-de-calidad",
+    "title": "5  Implementación de la encuesta",
+    "section": "5.4 Control de calidad",
+    "text": "5.4 Control de calidad\nAl no haber encuestadores, la calidad se controló con preguntas dentro del cuestionario y con la revisión de las bases:\n\nPregunta de atención (panel, ola 2): pide marcar el valor 5. La respondió correctamente el 98,2% de los casos completos.\nPreguntas de comprensión (módulo factorial, ola 1): el 86,1% identificó correctamente qué es el salario bruto y el 70,9% qué es el impuesto a la renta.\nTiempos por pantalla: Qualtrics registró cuánto tiempo pasó cada persona en cada pantalla del tratamiento y de las viñetas.\nRespuestas repetidas: algunas personas respondieron más de una vez la misma ola (entre 5 y 26 casos por ola). Se conservó su primera respuesta completa. Además, cada ola tiene un registro de prueba, que se eliminó.\nRespuestas extremas en las viñetas: algunas respuestas sobre el impuesto son iguales o mayores que el sueldo de la persona descrita, o tienen valores imposibles. Se dejaron en las bases sin corregir.",
     "crumbs": [
-      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Implementación de la encuesta</span>"
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Implementación de la encuesta</span>"
     ]
   },
   {
-    "objectID": "06-implementacion-encuesta.html#sec-attrition",
-    "href": "06-implementacion-encuesta.html#sec-attrition",
-    "title": "6  Implementación de la encuesta",
-    "section": "6.5 Atrición",
-    "text": "6.5 Atrición\nLa tabla compara las características medidas en la primera ola entre quienes completaron todas las olas y quienes abandonaron en algún momento.\n\n\n\nCaracterísticas en la primera ola según permanencia en el panel\n\n\n\n\n\n\n\n\n\n\nEstudio\ngrupo\nN\n% mujeres\n% 55 años o más\n% educación universitaria completa o más\n\n\n\n\nEstudio 3\nAbandona\n684\n55.4\n18.1\n18.6\n\n\nEstudio 3\nCompleta las 3 olas\n1403\n47.2\n29.4\n23.0\n\n\nFactorial\nAbandona\n540\n55.6\n23.3\n13.0\n\n\nFactorial\nCompleta las 2 olas\n1234\n48.9\n23.4\n19.4\n\n\n\n\n\nLa atrición no es aleatoria. En ambos levantamientos, quienes permanecen en el panel son con más frecuencia hombres y tienen más educación universitaria que quienes abandonan. En el Estudio 3, además, son mayores: el porcentaje de 55 años o más es de 29,4% entre quienes completan las tres olas y de 18,1% entre quienes abandonan. Esto debe considerarse al comparar resultados entre olas sin restringir el análisis al panel balanceado.",
+    "objectID": "05-implementacion-encuesta.html#resultados-del-trabajo-de-campo",
+    "href": "05-implementacion-encuesta.html#resultados-del-trabajo-de-campo",
+    "title": "5  Implementación de la encuesta",
+    "section": "5.5 Resultados del trabajo de campo",
+    "text": "5.5 Resultados del trabajo de campo\n\n\n\n\n\n\n\n\n\n\n\n\nPanel ola 1\nPanel ola 2\nPanel ola 3\nFactorial ola 1\nFactorial ola 2\n\n\n\n\nFechas\n20 nov 2019 – 8 ene 2020\n17 ene – 2 feb 2020\n18 feb – 3 mar 2020\n2 – 26 sep 2020\n1 – 19 oct 2020\n\n\nRegistros en Qualtrics\n2.457\n1.882\n1.489\n2.334\n1.470\n\n\nAceptan participar\n2.236\n1.809\n—\n2.089\n1.400\n\n\nEncuestas completas\n2.100\n1.765\n1.422\n1.800\n1.239\n\n\nCasos válidos\n2.087\n1.745\n1.406\n1.774\n1.234\n\n\n\nSe considera completa una encuesta que aceptó el consentimiento y respondió hasta la última pregunta. Los casos válidos descuentan las respuestas repetidas y los registros de prueba. La ola 3 del panel no tiene pregunta de consentimiento.\nLa ola 1 del panel duró siete semanas, más de lo previsto. La ola 3 del panel se lanzó en dos tandas (18 al 24 de febrero y 24 de febrero al 3 de marzo de 2020), y la ola 1 del módulo factorial sumó una segunda tanda entre el 22 y el 26 de septiembre de 2020. Los archivos del proyecto no explican estos cambios.",
     "crumbs": [
-      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Implementación de la encuesta</span>"
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Implementación de la encuesta</span>"
     ]
   },
   {
-    "objectID": "07-base-datos.html",
-    "href": "07-base-datos.html",
-    "title": "7  Bases de datos",
+    "objectID": "05-implementacion-encuesta.html#atrición",
+    "href": "05-implementacion-encuesta.html#atrición",
+    "title": "5  Implementación de la encuesta",
+    "section": "5.6 Atrición",
+    "text": "5.6 Atrición\nEn cada levantamiento, parte de quienes respondieron la primera ola no respondió las siguientes.\n\n\n\n\n\n\n\n\n\nLevantamiento\nOla\nCasos válidos\nRetención respecto de la ola anterior\n\n\n\n\nPanel 2019-2020\n1\n2.087\n—\n\n\n\n2\n1.745\n83,6%\n\n\n\n3\n1.406\n80,6%\n\n\nMódulo factorial 2020\n1\n1.774\n—\n\n\n\n2\n1.234\n69,6%\n\n\n\nEn el panel, 1.403 personas completaron las tres olas y 3 respondieron las olas 1 y 3, pero no la 2. En el módulo factorial, todas las personas de la ola 2 habían respondido la ola 1.\nLa atrición no fue aleatoria. Quienes permanecieron hasta la última ola son con más frecuencia hombres y tienen más educación universitaria que quienes abandonaron; en el panel, además, son mayores.\n\n\n\n\n\n\n\n\n\n\n\nLevantamiento\nGrupo\nN\n% mujeres\n% 55 años o más\n% universitaria completa o más\n\n\n\n\nPanel 2019-2020\nCompleta las 3 olas\n1.403\n47,2\n29,4\n23,0\n\n\n\nAbandona\n684\n55,4\n18,1\n18,6\n\n\nMódulo factorial 2020\nCompleta las 2 olas\n1.234\n48,9\n23,4\n19,4\n\n\n\nAbandona\n540\n55,6\n23,3\n13,0\n\n\n\nCaracterísticas medidas en la primera ola. Los análisis que comparen olas deben considerar estas diferencias, por ejemplo restringiéndose a quienes respondieron todas las olas.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Implementación de la encuesta</span>"
+    ]
+  },
+  {
+    "objectID": "05-implementacion-encuesta.html#superposición-entre-levantamientos",
+    "href": "05-implementacion-encuesta.html#superposición-entre-levantamientos",
+    "title": "5  Implementación de la encuesta",
+    "section": "5.7 Superposición entre levantamientos",
+    "text": "5.7 Superposición entre levantamientos\nComo ambos levantamientos se reclutaron en el mismo panel, algunas personas respondieron los dos: 93 personas completaron la primera ola del panel y la del módulo factorial (5,2% de esta última). La coincidencia es esperable por azar. Las bases procesadas usan un identificador anónimo común, de modo que estos casos pueden identificarse.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Implementación de la encuesta</span>"
+    ]
+  },
+  {
+    "objectID": "06-base-datos.html",
+    "href": "06-base-datos.html",
+    "title": "6  Bases de datos",
     "section": "",
-    "text": "7.1 Fuentes de datos (insumos)\nEste capítulo documenta la procedencia, el procesamiento y la clasificación de las bases de datos de ambos levantamientos. Su propósito es asegurar la trazabilidad entre los archivos exportados desde Qualtrics, los scripts de procesamiento y las bases finales.\nLas bases originales son exportaciones de Qualtrics en formato SPSS. Se guardan en input/data/original/, carpeta excluida de git porque contienen datos personales (ver más abajo) y porque las de la encuesta factorial superan el límite de 100 MB de GitHub.\nEn la carpeta compartida del proyecto, las bases del Estudio 3 están en data-experimentos2018/datos/Ola 1, Ola 2 y Ola 3, junto a un libro de códigos HTML por ola (codebook_w01.html, etc.); las de la factorial están en Factorial Survey/datos/. Los scripts antiguos del proyecto leen las bases desde una carpeta input/data/original que no está en la carpeta compartida.\nAdemás, input/factorial-vinetas-atributos.csv contiene los atributos de las 120 viñetas, extraídos del cuestionario de la factorial.",
+    "text": "6.1 Acceso\nEste capítulo describe las bases de datos de la Encuesta Economía Moral: qué bases existen, qué contienen, dónde se encuentran y de qué levantamiento proviene cada una. Incluye las bases procesadas de los dos levantamientos principales y un registro de todas las bases originales del proyecto, pilotos incluidos.\nLas bases procesadas se encuentran en el repositorio encuesta-ecomoral, en la carpeta output/data/. Cada base está disponible en tres formatos: .dta (Stata), .RData (R) y .sav (SPSS). Su publicación con DOI, por ejemplo en Zenodo, está pendiente.\nEl repositorio contiene solo las bases procesadas y anonimizadas. Las bases originales exportadas desde Qualtrics no se publican, porque contienen la dirección IP, la ubicación aproximada y el identificador de Netquest de cada persona. Las bases procesadas eliminan esos datos y reemplazan el identificador de Netquest por un número anónimo (id), común a ambos levantamientos.",
     "crumbs": [
-      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Bases de datos</span>"
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Bases de datos</span>"
     ]
   },
   {
-    "objectID": "07-base-datos.html#fuentes-de-datos-insumos",
-    "href": "07-base-datos.html#fuentes-de-datos-insumos",
-    "title": "7  Bases de datos",
+    "objectID": "06-base-datos.html#registro-de-bases-de-datos-encuesta-economía-moral",
+    "href": "06-base-datos.html#registro-de-bases-de-datos-encuesta-economía-moral",
+    "title": "6  Bases de datos",
+    "section": "6.2 Registro de bases de datos Encuesta Economía Moral",
+    "text": "6.2 Registro de bases de datos Encuesta Economía Moral\nLa Encuesta Economía Moral tiene ocho bases procesadas: cinco por ola y tres que combinan olas.\n\n\n\n\n\n\n\n\n\n\n\nN.º\nBase (archivo)\nLevantamiento\nOla\nFilas\nVariables\n\n\n\n\n1\ndb_proc_e3_w01\nPanel 2019-2020\n1\n2.087\n77\n\n\n2\ndb_proc_e3_w02\nPanel 2019-2020\n2\n1.745\n94\n\n\n3\ndb_proc_e3_w03\nPanel 2019-2020\n3\n1.406\n65\n\n\n4\necomoral_e3_wide\nPanel 2019-2020\n1, 2 y 3 (formato ancho)\n2.087\n260\n\n\n5\necomoral_e3_long\nPanel 2019-2020\n1, 2 y 3 (formato largo)\n5.238\n30\n\n\n6\ndb_proc_fs_w01\nMódulo factorial 2020\n1\n1.774\n847\n\n\n7\ndb_proc_fs_w02\nMódulo factorial 2020\n2\n1.234\n822\n\n\n8\necomoral_fs_vignettes_long\nMódulo factorial 2020\n1 y 2 (viñetas)\n35.679\n16\n\n\n\nBases procesadas de la Encuesta Economía Moral.\n\nBases 1 a 3, 6 y 7: una fila por persona que aceptó participar y completó la ola.\nBase 4: una fila por persona que completó la ola 1 del panel, con las variables de cada ola identificadas por los sufijos _w01, _w02 y _w03. Las variables participa_w02 y participa_w03 indican si la persona completó esas olas: 1.745 completaron la ola 2 y 1.406 la ola 3.\nBase 5: una fila por persona y ola, solo con las variables medidas de la misma forma en más de una ola (2.087 + 1.745 + 1.406 filas).\nBase 8: una fila por persona, ola y viñeta respondida, con los atributos de la viñeta y las dos respuestas sobre impuestos (20.969 filas de la ola 1 y 14.710 de la ola 2).\nLas bases del módulo factorial tienen muchas variables porque cada una de las 120 viñetas tiene sus propias columnas de respuesta y de tiempo.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Bases de datos</span>"
+    ]
+  },
+  {
+    "objectID": "06-base-datos.html#registro-de-levantamientos-del-proyecto",
+    "href": "06-base-datos.html#registro-de-levantamientos-del-proyecto",
+    "title": "6  Bases de datos",
+    "section": "6.3 Registro de levantamientos del proyecto",
+    "text": "6.3 Registro de levantamientos del proyecto\nEl proyecto realizó 13 levantamientos: siete pilotos, las tres olas del panel 2019-2020, las dos olas del módulo factorial y una encuesta de 2014 que se reutilizó. Todos tienen muestras distintas, salvo las olas de un mismo panel. La tabla registra la base original de cada uno, tal como está en la carpeta del proyecto.\n\n\n\n\n\n\n\n\n\n\n\n\n\nN.º\nLevantamiento\nFechas\nReclutamiento\nBase original (archivo)\nRegistros\nCompletas\nVariables\n\n\n\n\n1\nEncuesta ISUC “Creencias políticas y sociales”\nNov-dic 2014\nDatavoz, cara a cara\nBBDD FINAL ISUC PONDERADA.sav\n732\n732\n359\n\n\n2\nPiloto 1a: desigualdad\n5-6 jul 2018\nFacebook\nexp_desigualdad.sav\n126\n101\n78\n\n\n3\nPiloto 1b: ingreso real\n5-6 jul 2018\nFacebook\nexp_ingreso-real.sav\n123\n103\n78\n\n\n4\nPiloto 2: pobreza, imágenes vs. video\nAgo-oct 2018\nFacebook\nBase1octubre18.sav\n737\n507\n67\n\n\n5\nPiloto 3: pobreza, desigualdad y control\n5-6 nov 2018\nFacebook\nBaseNovember18.sav\n510\n390\n101\n\n\n6\nPiloto 4: pobreza, desigualdad y control\n17 may 2019\nFacebook\nexp_pob03.sav\n798\n552\n125\n\n\n7\nPiloto 5: Estudio I\n26 jun-26 jul 2019\nNetquest\npob_05netquest.sav\n1.580\n1.486\n156\n\n\n8\nPiloto 6: Estudio II\n16 sep-1 oct 2019\nNetquest\npilot-estudio2.sav\n128\n123\n94\n\n\n9\nPanel 2019-2020, ola 1\n20 nov 2019-8 ene 2020\nNetquest\nEstudio_3_ola1.sav\n2.457\n2.100\n91\n\n\n10\nPanel 2019-2020, ola 2\n17 ene-2 feb 2020\nNetquest\nEstudio_3_ola2.sav\n1.882\n1.765\n108\n\n\n11\nPanel 2019-2020, ola 3\n18 feb-3 mar 2020\nNetquest\nEstudio_3_ola3.sav\n1.489\n1.422\n77\n\n\n12\nPiloto 7: módulo factorial\n3-8 jun 2020\nFacebook\nfactorial_mod-v01_June.sav\n166\n166\n775\n\n\n13\nMódulo factorial 2020, ola 1\n2-26 sep 2020\nNetquest\nfactorial_ola1.sav\n2.334\n1.800\n1.330\n\n\n14\nMódulo factorial 2020, ola 2\n1-19 oct 2020\nNetquest\nfactorial_ola2.sav\n1.470\n1.239\n1.303\n\n\n\nLevantamientos del proyecto Fondecyt 1160921 y sus bases originales.\n\n“Registros” es el número de filas de la base original, que incluye a quienes no aceptaron participar, quedaron fuera por cuota o no terminaron. “Completas” corresponde a las encuestas terminadas según Qualtrics; en la ISUC, a los casos de la base final.\nLos pilotos 1a y 1b fueron dos experimentos aplicados en paralelo, por eso se cuentan como un solo piloto.\nLas fechas del piloto 2 comienzan a fines de agosto de 2018 porque la base incluye respuestas de prueba.\nLa ISUC 2014 no fue levantada por el proyecto: es anterior al Fondecyt y se reutilizó en algunos análisis.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Bases de datos</span>"
+    ]
+  },
+  {
+    "objectID": "07-etica.html",
+    "href": "07-etica.html",
+    "title": "7  Ética",
     "section": "",
-    "text": "Tabla 7.1: Bases originales\n\n\n\n\n\nEstudio\nOla\nArchivo\nRegistros\nVariables\n\n\n\n\nEstudio 3\n1\nestudio3/Estudio_3_ola1.sav\n2.457\n91\n\n\nEstudio 3\n2\nestudio3/Estudio_3_ola2.sav\n1.882\n108\n\n\nEstudio 3\n3\nestudio3/Estudio_3_ola3.sav\n1.489\n77\n\n\nFactorial\n1\nfactorial/factorial_ola1.sav\n2.334\n1.330\n\n\nFactorial\n2\nfactorial/factorial_ola2.sav\n1.470\n1.303\n\n\n\n\n\n\n\n\n\n7.1.1 Datos personales en las bases originales\nLas exportaciones de Qualtrics contienen:\n\nIPAddress, LocationLatitude y LocationLongitude (dirección IP y ubicación aproximada de cada respuesta);\nticket, que incluye el identificador del panelista en Netquest;\nResponseId y campos de destinatario de Qualtrics.\n\nEstas variables se eliminan en el procesamiento.",
+    "text": "7.1 Aprobación Comité de Ética\nEl proyecto “Economía moral de la meritocracia y preferencias distributivas” fue aprobado por el Comité Ético Científico en Ciencias Sociales, Artes y Humanidades de la Pontificia Universidad Católica de Chile el 6 de abril de 2016, en la sesión n.º 5 del Comité (ID de protocolo 150811008). En ese momento el investigador responsable era profesor de la Facultad de Ciencias Sociales de esa universidad. El acta revisó el protocolo, la invitación a participar, los consentimientos informados y el compromiso del investigador, y estableció que la aprobación debía renovarse cada año.\nLa fase cuantitativa requirió dos enmiendas:\nLa solicitud de enero de 2019 justifica el panel por la necesidad de distinguir entre las etapas previa y posterior al tratamiento, evitar la endogeneidad de las actitudes y medir la persistencia de los efectos. Propone una muestra estratificada por zona de residencia, sexo, edad y nivel educacional.\nLos consentimientos aplicados en las encuestas indican que el investigador responsable pertenece a la Facultad de Ciencias Sociales de la Universidad de Chile, y remiten al Comité de Ética de la Investigación de esa facultad como el comité que aprobó el estudio. El Estudio 3 nombra como presidenta a la Prof. Dra. Marcela Ferrer-Lues y la encuesta factorial al Prof. Dr. Uwe Kramp Denegri. La carpeta del proyecto no contiene el acta de aprobación de ese comité.",
     "crumbs": [
-      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Bases de datos</span>"
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Ética</span>"
     ]
   },
   {
-    "objectID": "07-base-datos.html#procedimiento-de-procesamiento",
-    "href": "07-base-datos.html#procedimiento-de-procesamiento",
-    "title": "7  Bases de datos",
-    "section": "7.2 Procedimiento de procesamiento",
-    "text": "7.2 Procedimiento de procesamiento\nLos scripts están en processing/ y se corren en orden desde la raíz del proyecto (encuesta-ecomoral.Rproj).\n1. Identificador anónimo (00-ids.R). Extrae el identificador de panelista del ticket en las cinco bases y le asigna un número correlativo (id), ordenado por la fecha de la primera participación. El mismo id se usa en ambos levantamientos, de modo que las 93 personas que respondieron los dos pueden identificarse. La tabla de correspondencia se guarda en input/data/private/, también excluida de git.\n2. Procesamiento del Estudio 3 (e3-01-proc-data.R). Para cada ola: conserva a quienes aceptaron participar y completaron la encuesta; si una persona respondió más de una vez, conserva su primera respuesta completa; elimina datos personales y variables de flujo y cuotas de Qualtrics; crea version_merit (ola 1) y tratamiento (ola 2); y exporta cada ola.\n3. Panel del Estudio 3 (e3-02-panel-data.R). Une las tres olas en formato ancho (sufijos _w01, _w02, _w03) y en formato largo con las variables armonizadas.\n4. Procesamiento de la factorial (fs-01-proc-data.R). Igual que el paso 2, y además convierte las respuestas a las viñetas a números (quita el signo “$” y los puntos de miles), crea tratamiento (ola 1), mazo y n_vinetas.\n5. Viñetas en formato largo (fs-02-vignettes-long.R). Una fila por encuestado, ola y viñeta, con los atributos de la viñeta y las dos respuestas.\n6. Libro de códigos (99-codebook.R). Genera Libro_de_codigos_Encuesta_Economia_Moral.xlsx en la raíz del repositorio, con una pestaña por base.",
-    "crumbs": [
-      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Bases de datos</span>"
-    ]
-  },
-  {
-    "objectID": "07-base-datos.html#armonización-entre-olas",
-    "href": "07-base-datos.html#armonización-entre-olas",
-    "title": "7  Bases de datos",
-    "section": "7.3 Armonización entre olas",
-    "text": "7.3 Armonización entre olas\nAl unir las olas del Estudio 3 se resolvieron estas diferencias:\n\nFactores para surgir en la vida: get_ah_1, get_ah_3 y get_ah_5 son ítems distintos en la ola 1 y en las olas 2 y 3. En la base ancha y larga, los de la ola 1 pasan a llamarse get_ah_w1_*.\nEscala de meritocracia: las tres versiones de la ola 1 se combinan en merit_perc_* y merit_pref_*, igual que la versión única de las olas 2 y 3.\nComuna: la ola 1 usa una lista acotada de comunas con códigos desde 1065; las olas 2 y 3 usan la lista nacional con códigos 1 a 346. En la base larga la comuna se guarda como texto.\nSalario justo: Q190_1 y Q190_3 de la ola 3 se renombran sal_just_1 y sal_just_2.\nNombres con punto: Qualtrics repitió merit_perc_scale en las tres versiones de la ola 1 (merit_perc_scale.0, .1); se renombran merit_perc_scale_v01 a _v03. Stata no admite puntos en los nombres, así que cualquier otro punto se reemplaza por “_“.",
-    "crumbs": [
-      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Bases de datos</span>"
-    ]
-  },
-  {
-    "objectID": "07-base-datos.html#convenciones-de-nomenclatura",
-    "href": "07-base-datos.html#convenciones-de-nomenclatura",
-    "title": "7  Bases de datos",
-    "section": "7.4 Convenciones de nomenclatura",
-    "text": "7.4 Convenciones de nomenclatura\n\nBases procesadas por ola: db_proc_&lt;estudio&gt;_w&lt;ola&gt;, donde e3 es el Estudio 3 y fs la encuesta factorial (factorial survey).\nBases combinadas: ecomoral_e3_wide, ecomoral_e3_long y ecomoral_fs_vignettes_long.\nFormatos: cada base se exporta en .RData, .dta y .sav.",
-    "crumbs": [
-      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Bases de datos</span>"
-    ]
-  },
-  {
-    "objectID": "07-base-datos.html#clasificación-de-las-bases-de-datos",
-    "href": "07-base-datos.html#clasificación-de-las-bases-de-datos",
-    "title": "7  Bases de datos",
-    "section": "7.5 Clasificación de las bases de datos",
-    "text": "7.5 Clasificación de las bases de datos\n\n\n\nTabla 7.2: Bases procesadas en output/data/\n\n\n\n\n\n\n\n\n\n\n\nBase\nUnidad\nFilas\nContenido\n\n\n\n\ndb_proc_e3_w01\nPersona\n2.087\nEstudio 3, ola 1 (línea base)\n\n\ndb_proc_e3_w02\nPersona\n1.745\nEstudio 3, ola 2 (experimento)\n\n\ndb_proc_e3_w03\nPersona\n1.406\nEstudio 3, ola 3 (seguimiento)\n\n\necomoral_e3_wide\nPersona\n2.087\nLas 3 olas en formato ancho; participa_w02 y participa_w03 indican permanencia\n\n\necomoral_e3_long\nPersona x ola\n5.238\nVariables armonizadas de las 3 olas\n\n\ndb_proc_fs_w01\nPersona\n1.774\nFactorial, ola 1 (experimento + viñetas)\n\n\ndb_proc_fs_w02\nPersona\n1.234\nFactorial, ola 2\n\n\necomoral_fs_vignettes_long\nPersona x ola x viñeta\n35.679\nRespuestas a viñetas con sus atributos\n\n\n\n\n\n\nLas bases procesadas no tienen IP, ubicación, ticket ni ResponseId. Sí conservan sexo, tramo de edad, educación, comuna e ingresos del hogar en tramos. Antes de publicarlas conviene evaluar si esa combinación permite reidentificar a personas en comunas pequeñas.",
-    "crumbs": [
-      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Bases de datos</span>"
-    ]
-  },
-  {
-    "objectID": "08-etica.html",
-    "href": "08-etica.html",
-    "title": "8  Ética",
+    "objectID": "07-etica.html#aprobación-comité-de-ética",
+    "href": "07-etica.html#aprobación-comité-de-ética",
+    "title": "7  Ética",
     "section": "",
-    "text": "8.1 Aprobación Comité de Ética\nEl proyecto “Economía moral de la meritocracia y preferencias distributivas” fue aprobado por el Comité Ético Científico en Ciencias Sociales, Artes y Humanidades de la Pontificia Universidad Católica de Chile el 6 de abril de 2016, en la sesión n.º 5 del Comité (ID de protocolo 150811008). En ese momento el investigador responsable era profesor de la Facultad de Ciencias Sociales de esa universidad. El acta revisó el protocolo, la invitación a participar, los consentimientos informados y el compromiso del investigador, y estableció que la aprobación debía renovarse cada año.\nLa fase cuantitativa requirió dos enmiendas:\nLa solicitud de enero de 2019 justifica el panel por la necesidad de distinguir entre las etapas previa y posterior al tratamiento, evitar la endogeneidad de las actitudes y medir la persistencia de los efectos. Propone una muestra estratificada por zona de residencia, sexo, edad y nivel educacional.\nLos consentimientos aplicados en las encuestas indican que el investigador responsable pertenece a la Facultad de Ciencias Sociales de la Universidad de Chile, y remiten al Comité de Ética de la Investigación de esa facultad como el comité que aprobó el estudio. El Estudio 3 nombra como presidenta a la Prof. Dra. Marcela Ferrer-Lues y la encuesta factorial al Prof. Dr. Uwe Kramp Denegri. La carpeta del proyecto no contiene el acta de aprobación de ese comité.",
+    "text": "Tabla 7.1: Enmiendas éticas\n\n\n\n\n\n\n\n\n\n\nFecha\nEnmienda\nEstado según los archivos\n\n\n\n\n17 de mayo de 2018\nUso de encuestas online (8 encuestas de 1.000 a 1.500 personas), con nuevos cuestionarios y tratamientos\nAprobada\n\n\n2 de enero de 2019\nDiseño de panel fijo (la misma muestra encuestada tres veces) y sorteo de gift cards como incentivo; nuevo consentimiento informado\nSolicitada; la resolución no está en la carpeta",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Ética</span>"
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Ética</span>"
     ]
   },
   {
-    "objectID": "08-etica.html#aprobación-comité-de-ética",
-    "href": "08-etica.html#aprobación-comité-de-ética",
-    "title": "8  Ética",
+    "objectID": "07-etica.html#consentimientos-informados",
+    "href": "07-etica.html#consentimientos-informados",
+    "title": "7  Ética",
+    "section": "7.2 Consentimientos informados",
+    "text": "7.2 Consentimientos informados\nCada ola comienza con un consentimiento informado en pantalla, salvo la ola 3 del Estudio 3, que no tiene esa pregunta. El texto informa:\n\nel título, el objetivo y el patrocinio de FONDECYT;\nque la participación consiste en responder un cuestionario de como máximo 15 minutos;\nque no hay riesgos importantes ni beneficios directos;\nque la participación es voluntaria y puede interrumpirse en cualquier momento;\nque las respuestas son confidenciales y se usarán de manera anónima, solo con fines académicos;\nlos datos de contacto del investigador responsable y del comité de ética.\n\nEn la ola 2 del Estudio 3 se agrega que la persona será recontactada en los próximos meses para responder un cuestionario similar. Para continuar, la persona debe seleccionar “ACEPTO participar en este estudio”; quienes no aceptan son redirigidos fuera de la encuesta.\nEl consentimiento propuesto en la enmienda de 2019 mencionaba un sorteo de gift cards. Los consentimientos aplicados, en cambio, dicen que el participante “no recibirá ningún beneficio directo, ni recompensa alguna”. Los incentivos fueron los del panel de Netquest.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Ética</span>"
+    ]
+  },
+  {
+    "objectID": "07-etica.html#protección-de-datos",
+    "href": "07-etica.html#protección-de-datos",
+    "title": "7  Ética",
+    "section": "7.3 Protección de datos",
+    "text": "7.3 Protección de datos\nLos consentimientos prometen confidencialidad y anonimato. Las bases originales de Qualtrics contienen dirección IP, ubicación y el identificador de Netquest, por lo que no deben publicarse. El procesamiento descrito en Capítulo 6 elimina esos datos y reemplaza el identificador de Netquest por un número correlativo.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Ética</span>"
+    ]
+  },
+  {
+    "objectID": "08-libro-codigos.html",
+    "href": "08-libro-codigos.html",
+    "title": "8  Libro de códigos",
     "section": "",
-    "text": "Tabla 8.1: Enmiendas éticas\n\n\n\n\n\n\n\n\n\n\nFecha\nEnmienda\nEstado según los archivos\n\n\n\n\n17 de mayo de 2018\nUso de encuestas online (8 encuestas de 1.000 a 1.500 personas), con nuevos cuestionarios y tratamientos\nAprobada\n\n\n2 de enero de 2019\nDiseño de panel fijo (la misma muestra encuestada tres veces) y sorteo de gift cards como incentivo; nuevo consentimiento informado\nSolicitada; la resolución no está en la carpeta",
+    "text": "8.1 Introducción\nEl libro de códigos describe cada variable de las bases procesadas de la Encuesta Economía Moral. Para cada variable indica su nombre, su etiqueta (el texto de la pregunta), su tipo, sus categorías de respuesta, el número de casos válidos y el porcentaje de casos perdidos.\nEl libro completo está disponible en Excel, en la raíz del repositorio: Libro_de_codigos_Encuesta_Economia_Moral.xlsx. Tiene una pestaña de índice, una pestaña por base y una pestaña con los atributos de las 120 viñetas del módulo factorial.",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Ética</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Libro de códigos</span>"
     ]
   },
   {
-    "objectID": "08-etica.html#consentimientos-informados",
-    "href": "08-etica.html#consentimientos-informados",
-    "title": "8  Ética",
-    "section": "8.2 Consentimientos informados",
-    "text": "8.2 Consentimientos informados\nCada ola comienza con un consentimiento informado en pantalla, salvo la ola 3 del Estudio 3, que no tiene esa pregunta. El texto informa:\n\nel título, el objetivo y el patrocinio de FONDECYT;\nque la participación consiste en responder un cuestionario de como máximo 15 minutos;\nque no hay riesgos importantes ni beneficios directos;\nque la participación es voluntaria y puede interrumpirse en cualquier momento;\nque las respuestas son confidenciales y se usarán de manera anónima, solo con fines académicos;\nlos datos de contacto del investigador responsable y del comité de ética.\n\nEn la ola 2 del Estudio 3 se agrega que la persona será recontactada en los próximos meses para responder un cuestionario similar. Para continuar, la persona debe seleccionar “ACEPTO participar en este estudio”; quienes no aceptan son redirigidos fuera de la encuesta.\nEl consentimiento propuesto en la enmienda de 2019 mencionaba un sorteo de gift cards. Los consentimientos aplicados, en cambio, dicen que el participante “no recibirá ningún beneficio directo, ni recompensa alguna”. Los incentivos fueron los del panel de Netquest.",
+    "objectID": "08-libro-codigos.html#instrucciones",
+    "href": "08-libro-codigos.html#instrucciones",
+    "title": "8  Libro de códigos",
+    "section": "8.2 Instrucciones",
+    "text": "8.2 Instrucciones\nCada pestaña de abajo corresponde a una base. Las tablas permiten buscar por nombre de variable o por texto de la pregunta, y ordenar por cualquier columna.\nEl porcentaje de casos perdidos incluye a quienes no vieron la pregunta por el flujo del cuestionario. Por ejemplo, las variables de tiempo de cada tratamiento solo tienen datos para el grupo asignado a ese tratamiento, y cada pregunta de viñeta solo para quienes recibieron ese mazo.",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Ética</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Libro de códigos</span>"
     ]
   },
   {
-    "objectID": "08-etica.html#protección-de-datos",
-    "href": "08-etica.html#protección-de-datos",
-    "title": "8  Ética",
-    "section": "8.3 Protección de datos",
-    "text": "8.3 Protección de datos\nLos consentimientos prometen confidencialidad y anonimato. Las bases originales de Qualtrics contienen dirección IP, ubicación y el identificador de Netquest, por lo que no deben publicarse. El procesamiento descrito en Capítulo 7 elimina esos datos y reemplaza el identificador de Netquest por un número correlativo.",
+    "objectID": "08-libro-codigos.html#bases-de-datos",
+    "href": "08-libro-codigos.html#bases-de-datos",
+    "title": "8  Libro de códigos",
+    "section": "8.3 Bases de datos",
+    "text": "8.3 Bases de datos\n\nPanel ola 1Panel ola 2Panel ola 3Panel anchoPanel largoFactorial ola 1Factorial ola 2Viñetas\n\n\ndb_proc_e3_w01: línea base del panel 2019-2020 (2.087 personas).\n\n\n\n\n\n\n\n\ndb_proc_e3_w02: experimento de información del panel 2019-2020 (1.745 personas).\n\n\n\n\n\n\n\n\ndb_proc_e3_w03: seguimiento del panel 2019-2020 (1.406 personas).\n\n\n\n\n\n\n\n\necomoral_e3_wide: las tres olas del panel en formato ancho, una fila por persona (2.087 filas). Las variables de cada ola llevan el sufijo _w01, _w02 o _w03.\n\n\n\n\n\n\n\n\necomoral_e3_long: las tres olas del panel en formato largo, una fila por persona y ola (5.238 filas), con las variables medidas de la misma forma en más de una ola.\n\n\n\n\n\n\n\n\ndb_proc_fs_w01: experimento de información y viñetas del módulo factorial 2020 (1.774 personas).\n\n\n\n\n\n\n\n\ndb_proc_fs_w02: segunda ola del módulo factorial 2020 (1.234 personas).\n\n\n\n\n\n\n\n\necomoral_fs_vignettes_long: una fila por persona, ola y viñeta respondida (35.679 filas), con los atributos de la viñeta y las dos respuestas sobre impuestos.",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Ética</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Libro de códigos</span>"
     ]
   },
   {
-    "objectID": "09-libro-codigos.html",
-    "href": "09-libro-codigos.html",
-    "title": "9  Libro de códigos",
+    "objectID": "09-apendice.html",
+    "href": "09-apendice.html",
+    "title": "9  Apéndice",
     "section": "",
-    "text": "9.1 Introducción\nEl libro de códigos describe cada variable de las bases procesadas de la Encuesta Economía Moral. Para cada variable indica su nombre, su etiqueta (el texto de la pregunta), su tipo, sus categorías de respuesta, el número de casos válidos y el porcentaje de casos perdidos.\nEl libro completo está disponible en Excel, en la raíz del repositorio: Libro_de_codigos_Encuesta_Economia_Moral.xlsx. Tiene una pestaña de índice, una pestaña por base y una pestaña con los atributos de las 120 viñetas del módulo factorial.",
+    "text": "9.1 Textos de los tratamientos\nLos textos son los mismos en la ola 2 del Estudio 3 y en la ola 1 de la encuesta factorial. Cada bloque se mostró en varias pantallas, acompañadas de imágenes o gráficos.",
     "crumbs": [
-      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Libro de códigos</span>"
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Apéndice</span>"
     ]
   },
   {
-    "objectID": "09-libro-codigos.html#instrucciones",
-    "href": "09-libro-codigos.html#instrucciones",
-    "title": "9  Libro de códigos",
-    "section": "9.2 Instrucciones",
-    "text": "9.2 Instrucciones\nCada pestaña de abajo corresponde a una base. Las tablas permiten buscar por nombre de variable o por texto de la pregunta, y ordenar por cualquier columna.\nEl porcentaje de casos perdidos incluye a quienes no vieron la pregunta por el flujo del cuestionario. Por ejemplo, las variables de tiempo de cada tratamiento solo tienen datos para el grupo asignado a ese tratamiento, y cada pregunta de viñeta solo para quienes recibieron ese mazo.",
-    "crumbs": [
-      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Libro de códigos</span>"
-    ]
-  },
-  {
-    "objectID": "09-libro-codigos.html#bases-de-datos",
-    "href": "09-libro-codigos.html#bases-de-datos",
-    "title": "9  Libro de códigos",
-    "section": "9.3 Bases de datos",
-    "text": "9.3 Bases de datos\n\nPanel ola 1Panel ola 2Panel ola 3Panel anchoPanel largoFactorial ola 1Factorial ola 2Viñetas\n\n\ndb_proc_e3_w01: línea base del panel 2019-2020 (2.087 personas).\n\n\n\n\n\n\n\n\ndb_proc_e3_w02: experimento de información del panel 2019-2020 (1.745 personas).\n\n\n\n\n\n\n\n\ndb_proc_e3_w03: seguimiento del panel 2019-2020 (1.406 personas).\n\n\n\n\n\n\n\n\necomoral_e3_wide: las tres olas del panel en formato ancho, una fila por persona (2.087 filas). Las variables de cada ola llevan el sufijo _w01, _w02 o _w03.\n\n\n\n\n\n\n\n\necomoral_e3_long: las tres olas del panel en formato largo, una fila por persona y ola (5.238 filas), con las variables medidas de la misma forma en más de una ola.\n\n\n\n\n\n\n\n\ndb_proc_fs_w01: experimento de información y viñetas del módulo factorial 2020 (1.774 personas).\n\n\n\n\n\n\n\n\ndb_proc_fs_w02: segunda ola del módulo factorial 2020 (1.234 personas).\n\n\n\n\n\n\n\n\necomoral_fs_vignettes_long: una fila por persona, ola y viñeta respondida (35.679 filas), con los atributos de la viñeta y las dos respuestas sobre impuestos.",
-    "crumbs": [
-      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Libro de códigos</span>"
-    ]
-  },
-  {
-    "objectID": "10-apendice.html",
-    "href": "10-apendice.html",
-    "title": "10  Apéndice",
+    "objectID": "09-apendice.html#sec-textos",
+    "href": "09-apendice.html#sec-textos",
+    "title": "9  Apéndice",
     "section": "",
-    "text": "10.1 Textos de los tratamientos\nLos textos son los mismos en la ola 2 del Estudio 3 y en la ola 1 de la encuesta factorial. Cada bloque se mostró en varias pantallas, acompañadas de imágenes o gráficos.",
+    "text": "9.1.1 Pobreza\n\nEn los últimos años, una serie de estudios muestran la disminución de la pobreza en Chile durante las recientes décadas. Según un estudio del año 2017 del Programa de las Naciones Unidas Para el Desarrollo (PNUD), junto a un crecimiento económico relativamente acelerado y siempre positivo, en Chile se ha incrementado el ingreso de las familias y se ha ampliado su acceso a bienes, signos evidentes de una transformación de las condiciones de vida. A continuación, le mostraremos unas imágenes que resumen los principales resultados del estudio respecto del tema de la pobreza en Chile.\nEn el año 1990, el porcentaje de pobres en Chile fue de 68%. En otras palabras, de 100 personas, 68 eran pobres en 1990.\nLuego de 10 años, el porcentaje de pobres en Chile disminuyó al 36%. En otras palabras, de 100 personas, 36 eran pobres en el año 2000.\nLas estimaciones más recientes indican que la pobreza ha seguido disminuyendo. En el año 2015, el porcentaje de pobres en Chile cayó al 11,7%. En otras palabras, de 100 personas, alrededor de 12 eran pobres en el año 2015.\n\nVerificación: “Entre el año 1990 y el año 2015, el porcentaje de pobres en Chile…” (Ha aumentado / No ha cambiado / Ha disminuido).\n\n\n9.1.2 Desigualdad\n\nEn los últimos años, una serie de estudios especializados han mostrado que Chile presenta un nivel de desigualdad económica muy alta. Usando datos de varios países, la Organización para la Cooperación y el Desarrollo Económico (OCDE) muestra, que después de México, Chile presenta el nivel de desigualdad de ingresos más alto entre los países analizados.\nEl gráfico que se presenta a continuación muestra la situación de los países OCDE con uno de los indicadores más utilizados para medir desigualdad de ingresos, el indicador 10/10. Este indicador compara los ingresos de los hogares que pertenecen al 10% más rico, con los ingresos de los hogares del 10% más pobre. La cifra del indicador 10/10 indica cuantas veces más altos son los ingresos del 10% más rico respecto del 10% más pobre de los hogares de un país. Por eso mientras más alto el número, mayor desigualdad de ingresos entre los hogares.\nEn el gráfico que observa, Chile aparece en color rojo. El país posee un indicador 10/10 de 26,5, es decir, que el 10% de los hogares más ricos del país poseen en promedio ingresos 26,5 veces más altos que el 10% de los hogares más pobres. Esto significa que, en promedio, por cada $100.000 que tiene un hogar del 10% más pobre, un hogar del 10% más rico tiene $2.650.000.\n\nVerificación: “En comparación con los países de la OCDE, la desigualdad de ingresos en Chile…” (Es de las más bajas / Es parecida al resto de los países / Es de las más altas).\n\n\n9.1.3 Control (consumo de cigarrillos)\n\nEn los últimos años, expertos han producido una serie de estudios que muestran la disminución del consumo de cigarros en Chile durante las recientes décadas. Uno de los estudios más utilizados sobre este tema por el Ministerio de Salud de Chile es la Encuesta Nacional de Salud, la cual ha entregado información sobre el consumo de cigarros en Chile. A continuación, le mostraremos unas imágenes que resumen los principales resultados del estudio respecto del tema del consumo de cigarros en Chile durante las últimas décadas.\nEn el año 2003, el porcentaje de consumo de cigarrillos en Chile fue de 44%. En otras palabras, de 100 personas, 44 eran fumadores en el año 2003.\nLuego de 7 años, el porcentaje de consumo de cigarrillos en Chile disminuyó al 40%. En otras palabras, de 100 personas, 40 eran fumadores en el año 2010.\nLas estimaciones más recientes indican que el consumo de cigarrillo ha seguido disminuyendo. En el año 2017, el porcentaje de consumo de cigarrillo en Chile cayó al 33%. En otras palabras, de 100 personas, 33 eran fumadores en el año 2017.\n\nVerificación: “Entre el año 2003 y el año 2017, el consumo de cigarrillo en Chile…” (Ha aumentado / No ha disminuido [Estudio 3] o No ha cambiado [factorial] / Ha disminuido).",
     "crumbs": [
-      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Apéndice</span>"
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Apéndice</span>"
     ]
   },
   {
-    "objectID": "10-apendice.html#sec-textos",
-    "href": "10-apendice.html#sec-textos",
-    "title": "10  Apéndice",
+    "objectID": "09-apendice.html#sec-tabla-vinetas",
+    "href": "09-apendice.html#sec-tabla-vinetas",
+    "title": "9  Apéndice",
+    "section": "9.2 Viñetas del módulo factorial",
+    "text": "9.2 Viñetas del módulo factorial\nAtributos de las 120 viñetas (input/factorial-vinetas-atributos.csv). La columna vig_id corresponde al sufijo de las variables p_a_* y p_b_*.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Apéndice</span>"
+    ]
+  },
+  {
+    "objectID": "10-ficha-tecnica.html",
+    "href": "10-ficha-tecnica.html",
+    "title": "10  Ficha técnica",
     "section": "",
-    "text": "10.1.1 Pobreza\n\nEn los últimos años, una serie de estudios muestran la disminución de la pobreza en Chile durante las recientes décadas. Según un estudio del año 2017 del Programa de las Naciones Unidas Para el Desarrollo (PNUD), junto a un crecimiento económico relativamente acelerado y siempre positivo, en Chile se ha incrementado el ingreso de las familias y se ha ampliado su acceso a bienes, signos evidentes de una transformación de las condiciones de vida. A continuación, le mostraremos unas imágenes que resumen los principales resultados del estudio respecto del tema de la pobreza en Chile.\nEn el año 1990, el porcentaje de pobres en Chile fue de 68%. En otras palabras, de 100 personas, 68 eran pobres en 1990.\nLuego de 10 años, el porcentaje de pobres en Chile disminuyó al 36%. En otras palabras, de 100 personas, 36 eran pobres en el año 2000.\nLas estimaciones más recientes indican que la pobreza ha seguido disminuyendo. En el año 2015, el porcentaje de pobres en Chile cayó al 11,7%. En otras palabras, de 100 personas, alrededor de 12 eran pobres en el año 2015.\n\nVerificación: “Entre el año 1990 y el año 2015, el porcentaje de pobres en Chile…” (Ha aumentado / No ha cambiado / Ha disminuido).\n\n\n10.1.2 Desigualdad\n\nEn los últimos años, una serie de estudios especializados han mostrado que Chile presenta un nivel de desigualdad económica muy alta. Usando datos de varios países, la Organización para la Cooperación y el Desarrollo Económico (OCDE) muestra, que después de México, Chile presenta el nivel de desigualdad de ingresos más alto entre los países analizados.\nEl gráfico que se presenta a continuación muestra la situación de los países OCDE con uno de los indicadores más utilizados para medir desigualdad de ingresos, el indicador 10/10. Este indicador compara los ingresos de los hogares que pertenecen al 10% más rico, con los ingresos de los hogares del 10% más pobre. La cifra del indicador 10/10 indica cuantas veces más altos son los ingresos del 10% más rico respecto del 10% más pobre de los hogares de un país. Por eso mientras más alto el número, mayor desigualdad de ingresos entre los hogares.\nEn el gráfico que observa, Chile aparece en color rojo. El país posee un indicador 10/10 de 26,5, es decir, que el 10% de los hogares más ricos del país poseen en promedio ingresos 26,5 veces más altos que el 10% de los hogares más pobres. Esto significa que, en promedio, por cada $100.000 que tiene un hogar del 10% más pobre, un hogar del 10% más rico tiene $2.650.000.\n\nVerificación: “En comparación con los países de la OCDE, la desigualdad de ingresos en Chile…” (Es de las más bajas / Es parecida al resto de los países / Es de las más altas).\n\n\n10.1.3 Control (consumo de cigarrillos)\n\nEn los últimos años, expertos han producido una serie de estudios que muestran la disminución del consumo de cigarros en Chile durante las recientes décadas. Uno de los estudios más utilizados sobre este tema por el Ministerio de Salud de Chile es la Encuesta Nacional de Salud, la cual ha entregado información sobre el consumo de cigarros en Chile. A continuación, le mostraremos unas imágenes que resumen los principales resultados del estudio respecto del tema del consumo de cigarros en Chile durante las últimas décadas.\nEn el año 2003, el porcentaje de consumo de cigarrillos en Chile fue de 44%. En otras palabras, de 100 personas, 44 eran fumadores en el año 2003.\nLuego de 7 años, el porcentaje de consumo de cigarrillos en Chile disminuyó al 40%. En otras palabras, de 100 personas, 40 eran fumadores en el año 2010.\nLas estimaciones más recientes indican que el consumo de cigarrillo ha seguido disminuyendo. En el año 2017, el porcentaje de consumo de cigarrillo en Chile cayó al 33%. En otras palabras, de 100 personas, 33 eran fumadores en el año 2017.\n\nVerificación: “Entre el año 2003 y el año 2017, el consumo de cigarrillo en Chile…” (Ha aumentado / No ha disminuido [Estudio 3] o No ha cambiado [factorial] / Ha disminuido).",
+    "text": "10.1 Panel 2019-2020 (Estudio 3)",
     "crumbs": [
-      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Apéndice</span>"
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Ficha técnica</span>"
     ]
   },
   {
-    "objectID": "10-apendice.html#sec-tabla-vinetas",
-    "href": "10-apendice.html#sec-tabla-vinetas",
-    "title": "10  Apéndice",
-    "section": "10.2 Viñetas del módulo factorial",
-    "text": "10.2 Viñetas del módulo factorial\nAtributos de las 120 viñetas (input/factorial-vinetas-atributos.csv). La columna vig_id corresponde al sufijo de las variables p_a_* y p_b_*.",
-    "crumbs": [
-      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Apéndice</span>"
-    ]
-  },
-  {
-    "objectID": "11-notas-tecnicas.html",
-    "href": "11-notas-tecnicas.html",
-    "title": "11  Ficha Técnica",
+    "objectID": "10-ficha-tecnica.html#panel-2019-2020-estudio-3",
+    "href": "10-ficha-tecnica.html#panel-2019-2020-estudio-3",
+    "title": "10  Ficha técnica",
     "section": "",
-    "text": "11.1 Panel 2019-2020 (Estudio 3)",
+    "text": "Tabla 10.1: Ficha técnica del panel 2019-2020\n\n\n\n\n\n\n\n\n\nCaracterísticas\nEncuesta Economía Moral: panel 2019-2020 (Estudio 3)\n\n\n\n\nProyecto\nFondecyt Regular N.º 1160921, “Economía moral de la meritocracia y preferencias redistributivas”\n\n\nPoblación objetivo\nPersonas de 18 años o más de las principales zonas urbanas de Chile\n\n\nMarco muestral\nPanel online de Netquest\n\n\nDiseño muestral\nNo probabilístico, por cuotas de sexo, edad y educación\n\n\nCobertura geográfica\nGran Santiago, Antofagasta, Valparaíso, Viña del Mar, Concepción y Talcahuano\n\n\nDiseño\nPanel de 3 olas con experimento de información en la ola 2\n\n\nTamaño de la muestra\nOla 1: 2.087 · Ola 2: 1.745 · Ola 3: 1.406 (1.403 completan las 3 olas)\n\n\nPeríodo de recolección\n25 de noviembre de 2019 al 3 de marzo de 2020\n\n\nModo de aplicación\nAutoaplicado, web (CAWI), Qualtrics\n\n\nDuración mediana\n10,4 / 8,5 / 13,5 minutos\n\n\nPonderadores\nNo tiene",
     "crumbs": [
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Ficha Técnica</span>"
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Ficha técnica</span>"
     ]
   },
   {
-    "objectID": "11-notas-tecnicas.html#panel-2019-2020-estudio-3",
-    "href": "11-notas-tecnicas.html#panel-2019-2020-estudio-3",
-    "title": "11  Ficha Técnica",
-    "section": "",
-    "text": "Tabla 11.1: Ficha técnica del panel 2019-2020\n\n\n\n\n\n\n\n\n\nCaracterísticas\nEncuesta Economía Moral: panel 2019-2020 (Estudio 3)\n\n\n\n\nProyecto\nFondecyt Regular N.º 1160921, “Economía moral de la meritocracia y preferencias redistributivas”\n\n\nPoblación objetivo\nPersonas de 18 años o más de las principales zonas urbanas de Chile\n\n\nMarco muestral\nPanel online de Netquest\n\n\nDiseño muestral\nNo probabilístico, por cuotas de sexo, edad y educación\n\n\nCobertura geográfica\nGran Santiago, Antofagasta, Valparaíso, Viña del Mar, Concepción y Talcahuano\n\n\nDiseño\nPanel de 3 olas con experimento de información en la ola 2\n\n\nTamaño de la muestra\nOla 1: 2.087 · Ola 2: 1.745 · Ola 3: 1.406 (1.403 completan las 3 olas)\n\n\nPeríodo de recolección\n25 de noviembre de 2019 al 3 de marzo de 2020\n\n\nModo de aplicación\nAutoaplicado, web (CAWI), Qualtrics\n\n\nDuración mediana\n10,4 / 8,5 / 13,5 minutos\n\n\nPonderadores\nNo tiene",
+    "objectID": "10-ficha-tecnica.html#módulo-factorial-2020",
+    "href": "10-ficha-tecnica.html#módulo-factorial-2020",
+    "title": "10  Ficha técnica",
+    "section": "10.2 Módulo factorial 2020",
+    "text": "10.2 Módulo factorial 2020\n\n\n\nTabla 10.2: Ficha técnica del módulo factorial 2020\n\n\n\n\n\n\n\n\n\nCaracterísticas\nEncuesta Economía Moral: módulo factorial 2020\n\n\n\n\nProyecto\nFondecyt Regular N.º 1160921 (cotizada a nombre del proyecto en junio de 2020)\n\n\nPoblación objetivo\nPersonas de 18 años o más de las principales zonas urbanas de Chile\n\n\nMarco muestral\nPanel online de Netquest (muestra nueva, independiente del Estudio 3)\n\n\nDiseño muestral\nNo probabilístico, por cuotas de sexo, edad y educación\n\n\nCobertura geográfica\nGran Santiago, Concepción, Valparaíso-Viña del Mar, Antofagasta y Rancagua\n\n\nDiseño\nPanel de 2 olas; experimento de información en la ola 1; 120 viñetas en 10 mazos de 12, en ambas olas\n\n\nTamaño de la muestra\nOla 1: 1.774 · Ola 2: 1.234\n\n\nViñetas evaluadas\n20.969 (ola 1) y 14.710 (ola 2)\n\n\nPeríodo de recolección\n3 de septiembre al 19 de octubre de 2020\n\n\nModo de aplicación\nAutoaplicado, web (CAWI), Qualtrics\n\n\nDuración mediana\n19,5 / 15,9 minutos\n\n\nPonderadores\nNo tiene",
     "crumbs": [
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Ficha Técnica</span>"
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Ficha técnica</span>"
     ]
   },
   {
-    "objectID": "11-notas-tecnicas.html#módulo-factorial-2020",
-    "href": "11-notas-tecnicas.html#módulo-factorial-2020",
-    "title": "11  Ficha Técnica",
-    "section": "11.2 Módulo factorial 2020",
-    "text": "11.2 Módulo factorial 2020\n\n\n\nTabla 11.2: Ficha técnica del módulo factorial 2020\n\n\n\n\n\n\n\n\n\nCaracterísticas\nEncuesta Economía Moral: módulo factorial 2020\n\n\n\n\nProyecto\nFondecyt Regular N.º 1160921 (cotizada a nombre del proyecto en junio de 2020)\n\n\nPoblación objetivo\nPersonas de 18 años o más de las principales zonas urbanas de Chile\n\n\nMarco muestral\nPanel online de Netquest (muestra nueva, independiente del Estudio 3)\n\n\nDiseño muestral\nNo probabilístico, por cuotas de sexo, edad y educación\n\n\nCobertura geográfica\nGran Santiago, Concepción, Valparaíso-Viña del Mar, Antofagasta y Rancagua\n\n\nDiseño\nPanel de 2 olas; experimento de información en la ola 1; 120 viñetas en 10 mazos de 12, en ambas olas\n\n\nTamaño de la muestra\nOla 1: 1.774 · Ola 2: 1.234\n\n\nViñetas evaluadas\n20.969 (ola 1) y 14.710 (ola 2)\n\n\nPeríodo de recolección\n3 de septiembre al 19 de octubre de 2020\n\n\nModo de aplicación\nAutoaplicado, web (CAWI), Qualtrics\n\n\nDuración mediana\n19,5 / 15,9 minutos\n\n\nPonderadores\nNo tiene",
+    "objectID": "10-ficha-tecnica.html#notas-técnicas-y-pendientes",
+    "href": "10-ficha-tecnica.html#notas-técnicas-y-pendientes",
+    "title": "10  Ficha técnica",
+    "section": "10.3 Notas técnicas y pendientes",
+    "text": "10.3 Notas técnicas y pendientes\nPuntos que no se pueden resolver con los archivos del proyecto y que conviene confirmar con el equipo:\n\nAño de la encuesta factorial en presentaciones. La presentación en ESRA 2023 (Iturra et al., 2023) describe los datos como de 2019; según las bases, el trabajo de campo fue en septiembre y octubre de 2020.\nFinanciamiento de la encuesta factorial. Las cotizaciones de junio de 2020 están a nombre del Fondecyt 1160921, pero el terreno fue después del período del proyecto (2016-2020). No hay facturas en la carpeta.\nComité de ética. Los consentimientos remiten al Comité de Ética de la Facultad de Ciencias Sociales de la Universidad de Chile, pero en la carpeta solo están el acta y las enmiendas del comité de la Pontificia Universidad Católica.\nIncentivos. La enmienda de 2019 proponía sortear gift cards; los consentimientos aplicados no las mencionan.\nDuración de la ola 1 del Estudio 3. Duró siete semanas, más que los 8 días hábiles previstos.\nSegundas tandas. No se documenta por qué la ola 3 del Estudio 3 y la ola 1 de la factorial se lanzaron en dos tandas.\nVersiones oficiales de las bases. Los scripts antiguos del proyecto leen bases desde una carpeta input/data/original que no está en la carpeta compartida. Este repositorio usa las bases de data-experimentos2018/datos/ y Factorial Survey/datos/.\nProductos. Conviene listar qué artículos y presentaciones usan cada base, para citarlos en este manual (p. ej., Maldonado et al., 2022; Iturra et al., 2023).\n\n\n\n\n\nIturra, J., Castillo, J. C., & Maldonado, L. (2023). Perceptions and preferences about income taxes: A factorial survey approach.\n\n\nMaldonado, L., Castillo, J. C., Olivos, F., Iturra, J., & Atria, J. (2022). Does information about economic inequality affect opportunity beliefs? Results from survey experiments in post-authoritarian Chile.",
     "crumbs": [
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Ficha Técnica</span>"
-    ]
-  },
-  {
-    "objectID": "11-notas-tecnicas.html#notas-técnicas-y-pendientes",
-    "href": "11-notas-tecnicas.html#notas-técnicas-y-pendientes",
-    "title": "11  Ficha Técnica",
-    "section": "11.3 Notas técnicas y pendientes",
-    "text": "11.3 Notas técnicas y pendientes\nPuntos que no se pueden resolver con los archivos del proyecto y que conviene confirmar con el equipo:\n\nAño de la encuesta factorial en presentaciones. La presentación en ESRA 2023 (Iturra et al., 2023) describe los datos como de 2019; según las bases, el trabajo de campo fue en septiembre y octubre de 2020.\nFinanciamiento de la encuesta factorial. Las cotizaciones de junio de 2020 están a nombre del Fondecyt 1160921, pero el terreno fue después del período del proyecto (2016-2020). No hay facturas en la carpeta.\nComité de ética. Los consentimientos remiten al Comité de Ética de la Facultad de Ciencias Sociales de la Universidad de Chile, pero en la carpeta solo están el acta y las enmiendas del comité de la Pontificia Universidad Católica.\nIncentivos. La enmienda de 2019 proponía sortear gift cards; los consentimientos aplicados no las mencionan.\nDuración de la ola 1 del Estudio 3. Duró siete semanas, más que los 8 días hábiles previstos.\nSegundas tandas. No se documenta por qué la ola 3 del Estudio 3 y la ola 1 de la factorial se lanzaron en dos tandas.\nVersiones oficiales de las bases. Los scripts antiguos del proyecto leen bases desde una carpeta input/data/original que no está en la carpeta compartida. Este repositorio usa las bases de data-experimentos2018/datos/ y Factorial Survey/datos/.\nProductos. Conviene listar qué artículos y presentaciones usan cada base, para citarlos en este manual (p. ej., Maldonado et al., 2022; Iturra et al., 2023).\n\n\n\n\n\nIturra, J., Castillo, J. C., & Maldonado, L. (2023). Perceptions and preferences about income taxes: A factorial survey approach.\n\n\nMaldonado, L., Castillo, J. C., Olivos, F., Iturra, J., & Atria, J. (2022). Does information about economic inequality affect opportunity beliefs? Results from survey experiments in post-authoritarian Chile.",
-    "crumbs": [
-      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Ficha Técnica</span>"
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Ficha técnica</span>"
     ]
   }
 ]

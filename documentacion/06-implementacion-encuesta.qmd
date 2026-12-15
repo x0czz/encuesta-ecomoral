@@ -5,112 +5,101 @@ format:
     css: justify.css
 ---
 
-```{r setup-impl, include=FALSE}
-knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
-library(haven)
-library(dplyr)
-library(knitr)
-data_dir <- "../output/data"
-```
+# Implementación de la encuesta {#sec-implementacion}
 
-# Implementación de la encuesta {#imp-instrument}
+La Encuesta Economía Moral se aplicó en línea, sin encuestadores en terreno. El equipo del proyecto programó los cuestionarios en Qualtrics y la empresa Netquest invitó a responder a personas de su panel online. El panel 2019-2020 se levantó entre noviembre de 2019 y marzo de 2020, y el módulo factorial en septiembre y octubre de 2020.
 
 ## Técnica y métodos de recolección de datos
 
-Ambos levantamientos se aplicaron en modalidad CAWI (*Computer-Assisted Web Interviewing*). El equipo del proyecto programó los cuestionarios en Qualtrics, incluyendo la aleatorización de los tratamientos, de las versiones de la escala de meritocracia y de los mazos de viñetas. Netquest seleccionó a los panelistas según las cuotas, les envió el enlace de la encuesta y gestionó los incentivos propios de su panel.
+### Proveedor de la muestra
 
-### Contacto e identificación de los panelistas
+Ambos levantamientos se contrataron con Netquest, una empresa que mantiene un panel de personas que aceptan responder encuestas online a cambio de incentivos. En 2019 el proyecto cotizó también con Offerwise, y en 2020 con Ipsos, Offerwise y OpinandoOnline. Netquest está certificada con la norma ISO 26362 para paneles de acceso online, y su departamento de calidad revisa cada encuesta antes de enviarla a los panelistas.
 
-Cada panelista llega a Qualtrics con una variable `ticket` en el enlace, que Netquest usa para registrar su participación. El primer bloque del ticket es el identificador del panelista y se mantiene entre encuestas, lo que permite unir las olas de cada estudio. En las bases procesadas ese identificador se reemplaza por un `id` anónimo (ver @sec-bases).
+### Contacto e invitación
 
-Al terminar la encuesta, o al rechazar el consentimiento, Qualtrics redirige a la persona a una dirección de Netquest con su ticket, de modo que Netquest registre si completó la encuesta, si quedó fuera por cuota llena o si no aceptó participar. El equipo documentó este procedimiento en una nota interna sobre cuotas en Qualtrics (carpeta "Estudios online").
+Netquest seleccionó a los panelistas según las cuotas de sexo, edad y educación, y les envió una invitación con un enlace personal a la encuesta. Ese enlace incluye un identificador del panelista, que se mantiene entre encuestas y permite unir las respuestas de una misma persona en distintas olas. Los incentivos fueron los del sistema propio de Netquest; el proyecto no entregó incentivos adicionales.
 
-### Control de cuotas
+En las olas siguientes a la primera, Netquest invitó solo a quienes habían respondido la ola anterior. Para el panel 2019-2020 se excluyó además a quienes habían participado en los pilotos de 2019, para que nadie viera el experimento dos veces. El módulo factorial se reclutó como una muestra nueva, sin esa exclusión.
 
-Las cuotas de sexo, edad y educación se programaron en Qualtrics. Cuando una cuota se llenaba, la encuesta terminaba para las personas de esa categoría. Para el Estudio 3, el equipo pidió a Netquest excluir a quienes habían respondido los estudios I y II, usando el identificador de Netquest. La cotización de la encuesta factorial no incluye una exclusión equivalente.
+### Aplicación de los cuestionarios
 
-### Seguimiento entre olas
-
-En las olas siguientes, Netquest volvió a invitar solo a quienes habían respondido la ola anterior. En el Estudio 3, la ola 3 se lanzó en dos tandas: del 18 al 24 de febrero de 2020 y del 24 de febrero al 3 de marzo. En la ola 1 de la factorial, a la tanda principal (3 al 25 de septiembre de 2020) se sumó una segunda tanda del 22 al 26 de septiembre, posiblemente para completar cuotas. Los archivos del proyecto no explican estas segundas tandas.
+Cada persona respondió sola, en su computador o teléfono, en el momento que eligió. Al comenzar, el cuestionario preguntaba sexo, edad y educación, y Qualtrics comparaba esas respuestas con las cuotas: si la cuota de esa categoría ya estaba completa, la encuesta terminaba. Al terminar, al quedar fuera por cuota o al no aceptar el consentimiento, Qualtrics enviaba a la persona de vuelta a Netquest, que registraba el resultado de su participación.
 
 ## Diseño del instrumento de captura de la información
 
-| | Estudio 3 | Encuesta factorial |
-|---|---|---|
-| Software | Qualtrics | Qualtrics |
-| Programación | Equipo del proyecto | Equipo del proyecto |
-| Duración prevista | 15 minutos | 15 minutos |
-| Duración mediana (casos completos) | 10,4 / 8,5 / 13,5 min | 19,5 / 15,9 min |
-| Controles de calidad | Pregunta de atención (ola 2); tiempos por pantalla del tratamiento | Preguntas de comprensión de "impuesto a la renta" y "salario bruto"; tiempos por pantalla |
+Los cuestionarios se programaron en Qualtrics, que también realizó las asignaciones aleatorias: el grupo del experimento de información, el mazo de viñetas, el formato de la escala de meritocracia y el orden de las preguntas de salarios. La duración prevista era de 15 minutos por ola.
 
-: Características del instrumento {#tbl-instrumento}
+| Levantamiento | Ola | Duración mediana (minutos) |
+| --- | --- | --- |
+| Panel 2019-2020 | 1 | 10,4 |
+|  | 2 | 8,5 |
+|  | 3 | 13,5 |
+| Módulo factorial 2020 | 1 | 19,5 |
+|  | 2 | 15,9 |
+
+Las olas del módulo factorial duran más porque incluyen las 12 viñetas.
 
 ## Pretest
 
-Ambos levantamientos se probaron con pilotos previos (ver @tbl-levantamientos). Para el Estudio 3, el Estudio I (Netquest, junio-julio 2019) probó el cuestionario y el Estudio II (septiembre 2019, 100 casos) verificó el control de cuotas, que había fallado en el Estudio I. Para la encuesta factorial, se aplicó un piloto con reclutamiento por Facebook entre el 3 y el 8 de junio de 2020.
+Antes de cada levantamiento se aplicaron pilotos con muestras propias:
+
+| Piloto | Fecha | Muestra | Propósito |
+| --- | --- | --- | --- |
+| Estudio I | Junio-julio 2019 | Netquest, unas 1.500 personas | Probar el cuestionario y el funcionamiento con el panel de Netquest |
+| Estudio II | Septiembre 2019 | Netquest, unas 120 personas | Verificar el control de cuotas en Qualtrics, que había fallado en el Estudio I |
+| Piloto factorial | Junio 2020 | Facebook, 166 personas | Probar las viñetas sobre impuestos |
+
+Entre 2018 y mayo de 2019 se aplicaron además cuatro pilotos con avisos en Facebook para definir el experimento de información.
+
+## Control de calidad
+
+Al no haber encuestadores, la calidad se controló con preguntas dentro del cuestionario y con la revisión de las bases:
+
+- **Pregunta de atención (panel, ola 2):** pide marcar el valor 5. La respondió correctamente el 98,2% de los casos completos.
+- **Preguntas de comprensión (módulo factorial, ola 1):** el 86,1% identificó correctamente qué es el salario bruto y el 70,9% qué es el impuesto a la renta.
+- **Tiempos por pantalla:** Qualtrics registró cuánto tiempo pasó cada persona en cada pantalla del tratamiento y de las viñetas.
+- **Respuestas repetidas:** algunas personas respondieron más de una vez la misma ola (entre 5 y 26 casos por ola). Se conservó su primera respuesta completa. Además, cada ola tiene un registro de prueba, que se eliminó.
+- **Respuestas extremas en las viñetas:** algunas respuestas sobre el impuesto son iguales o mayores que el sueldo de la persona descrita, o tienen valores imposibles. Se dejaron en las bases sin corregir.
 
 ## Resultados del trabajo de campo
 
-### Panel 2019-2020 (Estudio 3)
+|  | Panel ola 1 | Panel ola 2 | Panel ola 3 | Factorial ola 1 | Factorial ola 2 |
+| --- | --- | --- | --- | --- | --- |
+| Fechas | 20 nov 2019 – 8 ene 2020 | 17 ene – 2 feb 2020 | 18 feb – 3 mar 2020 | 2 – 26 sep 2020 | 1 – 19 oct 2020 |
+| Registros en Qualtrics | 2.457 | 1.882 | 1.489 | 2.334 | 1.470 |
+| Aceptan participar | 2.236 | 1.809 | — | 2.089 | 1.400 |
+| Encuestas completas | 2.100 | 1.765 | 1.422 | 1.800 | 1.239 |
+| Casos válidos | 2.087 | 1.745 | 1.406 | 1.774 | 1.234 |
 
-| | Ola 1 | Ola 2 | Ola 3 |
-|---|---|---|---|
-| Registros en Qualtrics | 2.457 | 1.882 | 1.489 |
-| Aceptan participar | 2.236 | 1.809 | — |
-| Encuestas completas | 2.100 | 1.765 | 1.422 |
-| Casos completos únicos (bases procesadas) | 2.087 | 1.745 | 1.406 |
+Se considera completa una encuesta que aceptó el consentimiento y respondió hasta la última pregunta. Los casos válidos descuentan las respuestas repetidas y los registros de prueba. La ola 3 del panel no tiene pregunta de consentimiento.
 
-: Casos del Estudio 3 {#tbl-casos-e3}
+La ola 1 del panel duró siete semanas, más de lo previsto. La ola 3 del panel se lanzó en dos tandas (18 al 24 de febrero y 24 de febrero al 3 de marzo de 2020), y la ola 1 del módulo factorial sumó una segunda tanda entre el 22 y el 26 de septiembre de 2020. Los archivos del proyecto no explican estos cambios.
 
-La ola 3 no tiene pregunta de consentimiento. La diferencia entre encuestas completas y casos únicos se debe a panelistas que respondieron más de una vez (se conserva su primera respuesta completa) y a un registro de prueba por ola.
+## Atrición
 
-### Módulo factorial 2020
+En cada levantamiento, parte de quienes respondieron la primera ola no respondió las siguientes.
 
-| | Ola 1 | Ola 2 |
-|---|---|---|
-| Registros en Qualtrics | 2.334 | 1.470 |
-| Aceptan participar | 2.089 | 1.400 |
-| Encuestas completas | 1.800 | 1.239 |
-| Casos completos únicos (bases procesadas) | 1.774 | 1.234 |
+| Levantamiento | Ola | Casos válidos | Retención respecto de la ola anterior |
+| --- | --- | --- | --- |
+| Panel 2019-2020 | 1 | 2.087 | — |
+|  | 2 | 1.745 | 83,6% |
+|  | 3 | 1.406 | 80,6% |
+| Módulo factorial 2020 | 1 | 1.774 | — |
+|  | 2 | 1.234 | 69,6% |
 
-: Casos de la encuesta factorial {#tbl-casos-fs}
+En el panel, 1.403 personas completaron las tres olas y 3 respondieron las olas 1 y 3, pero no la 2. En el módulo factorial, todas las personas de la ola 2 habían respondido la ola 1.
 
-Se considera completa una encuesta que aceptó el consentimiento, llegó al final del cuestionario y respondió la última pregunta sociodemográfica (`edcep` en la ola 1 del Estudio 3, `comuna` en la ola 2, `nacion` en la ola 3 e `ingresos` en la factorial).
+La atrición no fue aleatoria. Quienes permanecieron hasta la última ola son con más frecuencia hombres y tienen más educación universitaria que quienes abandonaron; en el panel, además, son mayores.
 
-## Atrición {#sec-attrition}
+| Levantamiento | Grupo | N | % mujeres | % 55 años o más | % universitaria completa o más |
+| --- | --- | --- | --- | --- | --- |
+| Panel 2019-2020 | Completa las 3 olas | 1.403 | 47,2 | 29,4 | 23,0 |
+|  | Abandona | 684 | 55,4 | 18,1 | 18,6 |
+| Módulo factorial 2020 | Completa las 2 olas | 1.234 | 48,9 | 23,4 | 19,4 |
+|  | Abandona | 540 | 55,6 | 23,3 | 13,0 |
 
-La tabla compara las características medidas en la primera ola entre quienes completaron todas las olas y quienes abandonaron en algún momento.
+Características medidas en la primera ola. Los análisis que comparen olas deben considerar estas diferencias, por ejemplo restringiéndose a quienes respondieron todas las olas.
 
-```{r attrition}
-pct <- function(x, lev) round(100 * mean(x == lev, na.rm = TRUE), 1)
+## Superposición entre levantamientos
 
-load(file.path(data_dir, "db_proc_e3_w01.RData"))
-load(file.path(data_dir, "db_proc_e3_w02.RData"))
-load(file.path(data_dir, "db_proc_e3_w03.RData"))
-load(file.path(data_dir, "db_proc_fs_w01.RData"))
-load(file.path(data_dir, "db_proc_fs_w02.RData"))
-
-e3 <- db_proc_e3_w01 %>%
-  mutate(grupo = ifelse(id %in% db_proc_e3_w02$id & id %in% db_proc_e3_w03$id,
-                        "Completa las 3 olas", "Abandona"))
-fs <- db_proc_fs_w01 %>%
-  mutate(grupo = ifelse(id %in% db_proc_fs_w02$id, "Completa las 2 olas", "Abandona"))
-
-resumen <- function(d, educ_var, univ_levels) {
-  d %>% group_by(grupo) %>% summarise(
-    N = n(),
-    `% mujeres` = pct(sexo, 2),
-    `% 55 años o más` = round(100 * mean(as.numeric(edad) >= 5, na.rm = TRUE), 1),
-    `% educación universitaria completa o más` =
-      round(100 * mean(as.numeric(.data[[educ_var]]) %in% univ_levels, na.rm = TRUE), 1),
-    .groups = "drop")
-}
-
-t_e3 <- resumen(e3, "educat", 4)
-t_fs <- resumen(fs, "educ", 9:10)
-kable(bind_rows(mutate(t_e3, Estudio = "Estudio 3", .before = 1),
-                mutate(t_fs, Estudio = "Factorial", .before = 1)),
-      caption = "Características en la primera ola según permanencia en el panel")
-```
-
-La atrición no es aleatoria. En ambos levantamientos, quienes permanecen en el panel son con más frecuencia hombres y tienen más educación universitaria que quienes abandonan. En el Estudio 3, además, son mayores: el porcentaje de 55 años o más es de 29,4% entre quienes completan las tres olas y de 18,1% entre quienes abandonan. Esto debe considerarse al comparar resultados entre olas sin restringir el análisis al panel balanceado.
+Como ambos levantamientos se reclutaron en el mismo panel, algunas personas respondieron los dos: 93 personas completaron la primera ola del panel y la del módulo factorial (5,2% de esta última). La coincidencia es esperable por azar. Las bases procesadas usan un identificador anónimo común, de modo que estos casos pueden identificarse.

@@ -1,0 +1,44 @@
+---
+format:
+  html:
+    toc: true
+    css: justify.css
+---
+
+# Ética {#sec-etica}
+
+## Aprobación Comité de Ética
+
+El proyecto "Economía moral de la meritocracia y preferencias distributivas" fue aprobado por el **Comité Ético Científico en Ciencias Sociales, Artes y Humanidades de la Pontificia Universidad Católica de Chile** el 6 de abril de 2016, en la sesión n.º 5 del Comité (ID de protocolo 150811008). En ese momento el investigador responsable era profesor de la Facultad de Ciencias Sociales de esa universidad. El acta revisó el protocolo, la invitación a participar, los consentimientos informados y el compromiso del investigador, y estableció que la aprobación debía renovarse cada año.
+
+La fase cuantitativa requirió dos enmiendas:
+
+| Fecha | Enmienda | Estado según los archivos |
+|---|---|---|
+| 17 de mayo de 2018 | Uso de encuestas online (8 encuestas de 1.000 a 1.500 personas), con nuevos cuestionarios y tratamientos | Aprobada |
+| 2 de enero de 2019 | Diseño de panel fijo (la misma muestra encuestada tres veces) y sorteo de *gift cards* como incentivo; nuevo consentimiento informado | Solicitada; la resolución no está en la carpeta |
+
+: Enmiendas éticas {#tbl-enmiendas}
+
+La solicitud de enero de 2019 justifica el panel por la necesidad de distinguir entre las etapas previa y posterior al tratamiento, evitar la endogeneidad de las actitudes y medir la persistencia de los efectos. Propone una muestra estratificada por zona de residencia, sexo, edad y nivel educacional.
+
+Los consentimientos aplicados en las encuestas indican que el investigador responsable pertenece a la Facultad de Ciencias Sociales de la Universidad de Chile, y remiten al **Comité de Ética de la Investigación de esa facultad** como el comité que aprobó el estudio. El Estudio 3 nombra como presidenta a la Prof. Dra. Marcela Ferrer-Lues y la encuesta factorial al Prof. Dr. Uwe Kramp Denegri. La carpeta del proyecto no contiene el acta de aprobación de ese comité.
+
+## Consentimientos informados
+
+Cada ola comienza con un consentimiento informado en pantalla, salvo la ola 3 del Estudio 3, que no tiene esa pregunta. El texto informa:
+
+- el título, el objetivo y el patrocinio de FONDECYT;
+- que la participación consiste en responder un cuestionario de como máximo 15 minutos;
+- que no hay riesgos importantes ni beneficios directos;
+- que la participación es voluntaria y puede interrumpirse en cualquier momento;
+- que las respuestas son confidenciales y se usarán de manera anónima, solo con fines académicos;
+- los datos de contacto del investigador responsable y del comité de ética.
+
+En la ola 2 del Estudio 3 se agrega que la persona será recontactada en los próximos meses para responder un cuestionario similar. Para continuar, la persona debe seleccionar "ACEPTO participar en este estudio"; quienes no aceptan son redirigidos fuera de la encuesta.
+
+El consentimiento propuesto en la enmienda de 2019 mencionaba un sorteo de *gift cards*. Los consentimientos aplicados, en cambio, dicen que el participante "no recibirá ningún beneficio directo, ni recompensa alguna". Los incentivos fueron los del panel de Netquest.
+
+## Protección de datos
+
+Los consentimientos prometen confidencialidad y anonimato. Las bases originales de Qualtrics contienen dirección IP, ubicación y el identificador de Netquest, por lo que no deben publicarse. El procesamiento descrito en @sec-bases elimina esos datos y reemplaza el identificador de Netquest por un número correlativo.

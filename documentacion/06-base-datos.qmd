@@ -1,0 +1,67 @@
+---
+format:
+  html:
+    toc: true
+    css: justify.css
+---
+
+# Bases de datos {#sec-bases}
+
+Este capítulo describe las bases de datos de la Encuesta Economía Moral: qué bases existen, qué contienen, dónde se encuentran y de qué levantamiento proviene cada una. Incluye las bases procesadas de los dos levantamientos principales y un registro de todas las bases originales del proyecto, pilotos incluidos.
+
+## Acceso
+
+Las bases procesadas se encuentran en el repositorio `encuesta-ecomoral`, en la carpeta `output/data/`. Cada base está disponible en tres formatos: `.dta` (Stata), `.RData` (R) y `.sav` (SPSS). Su publicación con DOI, por ejemplo en **Zenodo**, está pendiente.
+
+El repositorio contiene solo las bases procesadas y anonimizadas. Las bases originales exportadas desde Qualtrics no se publican, porque contienen la dirección IP, la ubicación aproximada y el identificador de Netquest de cada persona. Las bases procesadas eliminan esos datos y reemplazan el identificador de Netquest por un número anónimo (`id`), común a ambos levantamientos.
+
+## Registro de bases de datos Encuesta Economía Moral
+
+La Encuesta Economía Moral tiene ocho bases procesadas: cinco por ola y tres que combinan olas.
+
+| N.º | Base (archivo) | Levantamiento | Ola | Filas | Variables |
+| --- | --- | --- | --- | --- | --- |
+| 1 | `db_proc_e3_w01` | Panel 2019-2020 | 1 | 2.087 | 77 |
+| 2 | `db_proc_e3_w02` | Panel 2019-2020 | 2 | 1.745 | 94 |
+| 3 | `db_proc_e3_w03` | Panel 2019-2020 | 3 | 1.406 | 65 |
+| 4 | `ecomoral_e3_wide` | Panel 2019-2020 | 1, 2 y 3 (formato ancho) | 2.087 | 260 |
+| 5 | `ecomoral_e3_long` | Panel 2019-2020 | 1, 2 y 3 (formato largo) | 5.238 | 30 |
+| 6 | `db_proc_fs_w01` | Módulo factorial 2020 | 1 | 1.774 | 847 |
+| 7 | `db_proc_fs_w02` | Módulo factorial 2020 | 2 | 1.234 | 822 |
+| 8 | `ecomoral_fs_vignettes_long` | Módulo factorial 2020 | 1 y 2 (viñetas) | 35.679 | 16 |
+
+*Bases procesadas de la Encuesta Economía Moral.*
+
+- Bases 1 a 3, 6 y 7: una fila por persona que aceptó participar y completó la ola.
+- Base 4: una fila por persona que completó la ola 1 del panel, con las variables de cada ola identificadas por los sufijos `_w01`, `_w02` y `_w03`. Las variables `participa_w02` y `participa_w03` indican si la persona completó esas olas: 1.745 completaron la ola 2 y 1.406 la ola 3.
+- Base 5: una fila por persona y ola, solo con las variables medidas de la misma forma en más de una ola (2.087 + 1.745 + 1.406 filas).
+- Base 8: una fila por persona, ola y viñeta respondida, con los atributos de la viñeta y las dos respuestas sobre impuestos (20.969 filas de la ola 1 y 14.710 de la ola 2).
+- Las bases del módulo factorial tienen muchas variables porque cada una de las 120 viñetas tiene sus propias columnas de respuesta y de tiempo.
+
+## Registro de levantamientos del proyecto
+
+El proyecto realizó 13 levantamientos: siete pilotos, las tres olas del panel 2019-2020, las dos olas del módulo factorial y una encuesta de 2014 que se reutilizó. Todos tienen muestras distintas, salvo las olas de un mismo panel. La tabla registra la base original de cada uno, tal como está en la carpeta del proyecto.
+
+| N.º | Levantamiento | Fechas | Reclutamiento | Base original (archivo) | Registros | Completas | Variables |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Encuesta ISUC "Creencias políticas y sociales" | Nov-dic 2014 | Datavoz, cara a cara | `BBDD FINAL ISUC PONDERADA.sav` | 732 | 732 | 359 |
+| 2 | Piloto 1a: desigualdad | 5-6 jul 2018 | Facebook | `exp_desigualdad.sav` | 126 | 101 | 78 |
+| 3 | Piloto 1b: ingreso real | 5-6 jul 2018 | Facebook | `exp_ingreso-real.sav` | 123 | 103 | 78 |
+| 4 | Piloto 2: pobreza, imágenes vs. video | Ago-oct 2018 | Facebook | `Base1octubre18.sav` | 737 | 507 | 67 |
+| 5 | Piloto 3: pobreza, desigualdad y control | 5-6 nov 2018 | Facebook | `BaseNovember18.sav` | 510 | 390 | 101 |
+| 6 | Piloto 4: pobreza, desigualdad y control | 17 may 2019 | Facebook | `exp_pob03.sav` | 798 | 552 | 125 |
+| 7 | Piloto 5: Estudio I | 26 jun-26 jul 2019 | Netquest | `pob_05netquest.sav` | 1.580 | 1.486 | 156 |
+| 8 | Piloto 6: Estudio II | 16 sep-1 oct 2019 | Netquest | `pilot-estudio2.sav` | 128 | 123 | 94 |
+| 9 | Panel 2019-2020, ola 1 | 20 nov 2019-8 ene 2020 | Netquest | `Estudio_3_ola1.sav` | 2.457 | 2.100 | 91 |
+| 10 | Panel 2019-2020, ola 2 | 17 ene-2 feb 2020 | Netquest | `Estudio_3_ola2.sav` | 1.882 | 1.765 | 108 |
+| 11 | Panel 2019-2020, ola 3 | 18 feb-3 mar 2020 | Netquest | `Estudio_3_ola3.sav` | 1.489 | 1.422 | 77 |
+| 12 | Piloto 7: módulo factorial | 3-8 jun 2020 | Facebook | `factorial_mod-v01_June.sav` | 166 | 166 | 775 |
+| 13 | Módulo factorial 2020, ola 1 | 2-26 sep 2020 | Netquest | `factorial_ola1.sav` | 2.334 | 1.800 | 1.330 |
+| 14 | Módulo factorial 2020, ola 2 | 1-19 oct 2020 | Netquest | `factorial_ola2.sav` | 1.470 | 1.239 | 1.303 |
+
+*Levantamientos del proyecto Fondecyt 1160921 y sus bases originales.*
+
+- "Registros" es el número de filas de la base original, que incluye a quienes no aceptaron participar, quedaron fuera por cuota o no terminaron. "Completas" corresponde a las encuestas terminadas según Qualtrics; en la ISUC, a los casos de la base final.
+- Los pilotos 1a y 1b fueron dos experimentos aplicados en paralelo, por eso se cuentan como un solo piloto.
+- Las fechas del piloto 2 comienzan a fines de agosto de 2018 porque la base incluye respuestas de prueba.
+- La ISUC 2014 no fue levantada por el proyecto: es anterior al Fondecyt y se reutilizó en algunos análisis.

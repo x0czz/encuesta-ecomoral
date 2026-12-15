@@ -5,122 +5,99 @@ format:
     css: justify.css
 ---
 
-# Diseño de Encuesta
+# Diseño de encuesta {#sec-diseno}
 
 ## Diseño de cuestionario
 
-Ambos levantamientos son encuestas web autoaplicadas, programadas por el equipo del proyecto en Qualtrics. Netquest envió a sus panelistas el enlace de la encuesta y no participó en la programación del cuestionario. Los principales temas se organizan en los siguientes módulos (el detalle por ola está en @sec-cuestionario):
+La Encuesta Economía Moral tiene un diseño longitudinal: en cada levantamiento, las mismas personas respondieron el cuestionario en varias olas, tres en el panel 2019-2020 y dos en el módulo factorial 2020. Los cuestionarios son web y autoaplicados, y el equipo del proyecto los programó en Qualtrics; Netquest invitó a sus panelistas a responder mediante un enlace y no participó en la programación. Ambos levantamientos comparten la estructura del cuestionario y el experimento de información, y el módulo factorial agrega un experimento de viñetas. Los temas se organizan en los siguientes módulos:
 
 - Módulo I: Meritocracia (percepciones y preferencias; factores para surgir en la vida)
 - Módulo II: Desigualdad y redistribución (igualitarismo, salarios percibidos y justos, estatus subjetivo)
 - Módulo III: Experimento de información (pobreza, desigualdad y control)
-- Módulo IV: Viñetas sobre impuesto a la renta (solo encuesta factorial)
+- Módulo IV: Viñetas sobre impuesto a la renta (solo módulo factorial)
 - Módulo V: Datos sociodemográficos
 
-## Panel 2019-2020 (Estudio 3)
+## Experimentos de encuesta
 
-### Población y marco muestral
+La encuesta incluye dos experimentos. En ambos, Qualtrics asigna al azar qué versión ve cada persona, lo que permite comparar grupos equivalentes.
 
-La población objetivo son personas de 18 años o más que viven en las principales zonas urbanas de Chile. El marco muestral es el panel online de Netquest, por lo que la muestra se restringe a personas con acceso a internet que forman parte de ese panel. No es una muestra probabilística.
+### Experimento de información
 
-La lista de comunas de la ola 1 incluye las comunas del Gran Santiago, Antofagasta, Valparaíso, Viña del Mar, Concepción y Talcahuano. Alrededor de 85% de los casos completos de la ola 1 vive en comunas del Gran Santiago. Los términos de referencia enviados a Netquest en septiembre de 2019 pedían solo comunas del Gran Santiago, pero la cotización final (JITUCL_177705) incluye también Valparaíso-Viña del Mar, Concepción y Antofagasta.
+Cada participante lee uno de tres textos breves con cifras oficiales: la disminución de la pobreza en Chile, el nivel de desigualdad de ingresos de Chile frente a los países de la OCDE, o, como grupo de control, la disminución del consumo de cigarrillos. Luego responde preguntas sobre meritocracia y redistribución, para evaluar si la información recibida cambia sus respuestas. Este experimento se aplicó en ambos levantamientos.
 
-### Cuotas y tamaño de la muestra {#sec-quotas}
+### Viñetas y mazos
 
-El objetivo era terminar con **1.200 casos en la última ola**. Netquest estimó cuántos casos se necesitaban en la ola 1 para compensar la pérdida entre olas. Las cuotas fijadas para la última ola fueron:
+El módulo factorial incluye un experimento de viñetas. Una **viñeta** es una descripción breve de una persona ficticia, por ejemplo: "La señora Lienlaf tiene 35 años, estudió en un colegio subvencionado y completó estudios de postgrado. Tiene cinco hijos y su madre completó la enseñanza básica. Actualmente recibe un sueldo bruto mensual de $2.500.000 pesos". Después de leerla, el encuestado indica cuánto cree que esa persona paga en impuesto a la renta y cuánto debería pagar.
 
-| Variable | Categoría | % | N |
-|---|---|---|---|
-| Sexo | Hombre | 50,5 | 606 |
-| | Mujer | 49,5 | 594 |
-| Edad | 18 a 24 | 18,2 | 218 |
-| | 25 a 34 | 17,5 | 210 |
-| | 35 a 44 | 20,0 | 240 |
-| | 45 a 54 | 19,2 | 231 |
-| | 55 o más | 25,1 | 301 |
-| Educación | Básica o menos | 15,9 | 191 |
-| | Media | 37,0 | 445 |
-| | Técnica o universitaria incompleta | 28,9 | 347 |
-| | Universitaria completa o postgrado | 18,1 | 217 |
+Las viñetas varían en ocho características: sexo, origen del apellido, edad, tipo de colegio, nivel educacional, número de hijos, educación de la madre y sueldo. Al combinarlas se construyeron 120 viñetas distintas. Como nadie puede responder 120, se agruparon en 10 **mazos** de 12 viñetas, y a cada persona se le asigna un mazo al azar. Así, cada encuestado evalúa 12 viñetas, y entre todos se cubren las 120. En la ola 2 el mazo se volvió a sortear, por lo que la mayoría evaluó viñetas distintas en cada ola.
 
-: Cuotas del Estudio 3 según los términos de referencia (septiembre 2019) {#tbl-cuotas-e3}
+## Población y marco muestral
 
-### Alcance del control de cuotas
+La población objetivo fueron personas de 18 años o más que viven en las principales ciudades de Chile. El marco muestral es el panel online de Netquest, por lo que la muestra incluye solo a personas suscritas al panel. Las muestras no son probabilísticas: se seleccionaron por cuotas.
 
-Las cuotas se controlaron en Qualtrics con las preguntas de sexo, edad y educación al inicio de la ola 1. La distribución lograda en los casos completos de la ola 1 es cercana a la meta en sexo (50,1% hombres) y edad, pero no en educación.
+|  | Panel 2019-2020 (Estudio 3) | Módulo factorial 2020 |
+| --- | --- | --- |
+| Cobertura | Gran Santiago, Valparaíso-Viña del Mar, Concepción-Talcahuano y Antofagasta | Las mismas ciudades, más Rancagua |
+| Muestra | Panelistas de Netquest, excluyendo a quienes respondieron los pilotos de 2019 | Muestra nueva de panelistas de Netquest |
 
-### Restricción de factibilidad conocida (educación básica)
+## Cuotas y tamaño de la muestra
 
-El grupo de educación básica o menos quedó muy por debajo de la meta: 2,7% de los casos completos de la ola 1, frente a 15,9% esperado. La categoría media quedó sobrerrepresentada (42,8%). Netquest advirtió esta limitación en la cotización de la encuesta factorial, donde indica que la máxima viabilidad para la cuota de educación más baja es de 200 casos. Los análisis que requieran representar a personas de baja escolaridad deben tener en cuenta este sesgo.
+Ambos levantamientos usaron cuotas de sexo, edad y nivel educacional, definidas para aproximar la distribución de la población adulta urbana.
 
-### Diseño longitudinal {#sec-longitudinal}
+| Variable | Categoría | Panel 2019-2020 (%) | Módulo factorial 2020 (%) |
+| --- | --- | --- | --- |
+| Sexo | Hombre | 50,5 | 49,2 |
+|  | Mujer | 49,5 | 50,8 |
+| Edad | 18 a 24 | 18,2 | 18,5 |
+|  | 25 a 34 | 17,5 | 18,2 |
+|  | 35 a 44 | 20,0 | 19,5 |
+|  | 45 a 54 | 19,2 | 17,7 |
+|  | 55 o más | 25,1 | 26,0 |
+| Educación | Básica o menos | 15,9 | 14,8 |
+|  | Media | 37,0 | 38,9 |
+|  | Técnica o universitaria incompleta | 28,9 | 29,1 |
+|  | Universitaria completa o postgrado | 18,1 | 17,2 |
 
-La característica principal del Estudio 3 es que **las mismas personas responden en distintas olas**. En la carta de enmienda ética de enero de 2019 se justifica así: un diseño de panel permite distinguir la etapa previa y posterior al tratamiento, evitar la endogeneidad de las actitudes y medir la persistencia de los efectos.
+*Términos de referencia enviados a Netquest (septiembre de 2019) y cotización de Netquest para el módulo factorial (junio de 2020).*
 
-| Ola | Función | Fechas (casos completos) | Casos completos | Retención |
-|---|---|---|---|---|
-| 1 | Línea base | 25 nov 2019 – 8 ene 2020 | 2.087 | — |
-| 2 | Experimento de información | 20 ene – 2 feb 2020 | 1.745 | 83,6% de la ola 1 |
-| 3 | Seguimiento | 18 feb – 3 mar 2020 | 1.406 | 80,6% de la ola 2 |
+El panel 2019-2020 buscaba terminar con 1.200 casos en la última ola, y Netquest sobredimensionó la primera ola para llegar a esa cifra. El módulo factorial se cotizó con metas de 1.800 casos en la ola 1 y 1.500 en la ola 2. En la práctica, el panel logró 2.087 casos en la ola 1 y 1.406 en la ola 3, y el módulo factorial, 1.774 en la ola 1 y 1.234 en la ola 2.
 
-: Olas del Estudio 3 {#tbl-olas-e3}
+## Alcance del control de cuotas
 
-Todas las personas que completaron la ola 2 habían completado la ola 1. De los 1.406 casos de la ola 3, 1.403 completaron las tres olas y 3 completaron las olas 1 y 3, pero no la 2. Los términos de referencia fijaban entre 7 y 9 días entre las olas 1 y 2; en la práctica el enlace de la ola 2 se abrió el 17 de enero de 2020, 9 días después del cierre de la ola 1, y el de la ola 3 el 18 de febrero, 16 días después del cierre de la ola 2. La ola 1 duró siete semanas, más de lo previsto (8 días hábiles); los archivos del proyecto no explican el motivo.
+Las cuotas se programaron en Qualtrics con las preguntas de sexo, edad y educación al inicio del cuestionario. Cuando una cuota se completaba, la encuesta terminaba para las personas de esa categoría. En ambos levantamientos, la distribución lograda se acercó a la meta en sexo y edad, pero no en educación: el grupo con educación básica o menos quedó muy por debajo de lo esperado.
 
-## Módulo factorial 2020
+## Restricción de factibilidad conocida (educación básica)
 
-### Población y marco muestral
+El grupo con educación básica o menos quedó bajo la meta en ambos levantamientos: 2,7% de los casos de la ola 1 del panel y 1,7% de la ola 1 del módulo factorial, frente a cerca de 15% esperado.
 
-La población y el marco son los mismos del Estudio 3: personas de 18 años o más de las principales zonas urbanas, reclutadas en el panel online de Netquest. La cotización de junio de 2020 (JITUCL_198384) ofrecía dos alternativas de cobertura; según las comunas de las bases, se aplicó la **alternativa A**: comunas del Gran Santiago, Concepción, Valparaíso-Viña del Mar, Antofagasta y Rancagua.
+## Diseño longitudinal {#sec-longitudinal}
 
-### Cuotas y tamaño de la muestra
+Ambos levantamientos son paneles: las mismas personas responden en distintas olas. El panel 2019-2020 tiene tres olas organizadas en torno al experimento de información: una línea base, una ola con el experimento y un seguimiento para evaluar si sus efectos persisten. El módulo factorial aplicó el mismo experimento en una muestra aparte, en dos olas.
 
-Netquest cotizó tres opciones: un piloto de 200 casos, un estudio transversal de una ola o un "estudio panel de dos olas", en el que "los mismos panelistas contestarán la encuesta 1 y 2". Se aplicó la opción de panel, con metas de 1.800 casos en la ola 1 y 1.500 en la ola 2, o de 2.300 y 2.000. Las cuotas fueron de sexo, edad y educación:
+| Levantamiento | Ola | Contenido | Fechas | Casos completos |
+| --- | --- | --- | --- | --- |
+| Panel 2019-2020 | 1 | Línea base | 25 nov 2019 – 8 ene 2020 | 2.087 |
+|  | 2 | Experimento de información | 20 ene – 2 feb 2020 | 1.745 |
+|  | 3 | Seguimiento | 18 feb – 3 mar 2020 | 1.406 |
+| Módulo factorial 2020 | 1 | Experimento de información y viñetas | 3 – 26 sep 2020 | 1.774 |
+|  | 2 | Viñetas, meritocracia y atribuciones | 2 – 19 oct 2020 | 1.234 |
 
-| Variable | Categoría | % |
-|---|---|---|
-| Sexo | Hombre | 49,2 |
-| | Mujer | 50,8 |
-| Edad | 18-24 | 18,5 |
-| | 25-34 | 18,2 |
-| | 35-44 | 19,5 |
-| | 45-54 | 17,7 |
-| | 55 o más | 26,0 |
-| Educación | Básica o menos | 14,8 |
-| | Media | 38,9 |
-| | Técnica o universitaria incompleta | 29,1 |
-| | Universitaria completa o postgrado | 17,2 |
+Las muestras de los dos levantamientos son independientes: el módulo factorial no volvió a encuestar a los participantes del panel.
 
-: Cuotas de la encuesta factorial según la cotización de Netquest (junio 2020) {#tbl-cuotas-fs}
+## Ponderación y calibración
 
-Como en el Estudio 3, la educación básica quedó subrepresentada (1,7% de los casos completos de la ola 1).
+Ninguna de las bases incluye factores de expansión ni ponderadores. Las cuotas buscaron aproximar la distribución de sexo, edad y educación de la población urbana, pero los datos deben interpretarse con cautela con respecto a representación de la población chilena.
 
-### Diseño longitudinal
+## Precisión, incertidumbre y errores ajenos al muestreo
 
-| Ola | Contenido | Fechas (casos completos) | Casos completos | Retención |
-|---|---|---|---|---|
-| 1 | Experimento de información + viñetas | 3 – 26 sep 2020 | 1.774 | — |
-| 2 | Viñetas + meritocracia y atribuciones | 2 – 19 oct 2020 | 1.234 | 69,6% de la ola 1 |
+Al tratarse de muestras no probabilísticas de un panel online, no corresponde calcular márgenes de error muestral. Las principales fuentes de error son:
 
-: Olas de la encuesta factorial {#tbl-olas-fs}
-
-Todas las personas que completaron la ola 2 habían completado la ola 1.
-
-### Superposición con el panel 2019-2020
-
-La encuesta factorial no volvió a contactar a la muestra del Estudio 3, y la cotización no pidió excluir a sus participantes. Usando el identificador de panelista de Netquest, 93 personas completaron la ola 1 de ambos estudios (5,2% de la factorial). Esa coincidencia es esperable por azar, dado que ambas muestras se extrajeron del mismo panel. Las bases procesadas usan un identificador común (`id`), de modo que estos casos pueden identificarse.
-
-## Ponderación y calibración {#sec-weighting}
-
-Ninguna de las bases incluye factores de expansión ni ponderadores. Las cuotas buscaron aproximar la distribución de sexo, edad y educación de la población urbana, pero los datos no deben interpretarse como representativos de la población chilena.
-
-## Precisión, incertidumbre y errores ajenos al muestreo {#sec-errors}
-
-Al tratarse de muestras no probabilísticas de un panel online, no corresponde calcular márgenes de error muestral en sentido estricto. Las principales fuentes de error a considerar son:
-
-- **Cobertura:** solo personas con acceso a internet e inscritas en el panel de Netquest.
-- **Composición:** subrepresentación de personas con educación básica o menos.
-- **Atrición:** la pérdida de casos entre olas puede no ser aleatoria. Ver @sec-attrition para la comparación entre quienes continúan y quienes abandonan.
+- **Cobertura:** solo incluye a personas con acceso a internet inscritas en el panel de Netquest.
+- **Composición:** las personas con educación básica o menos están subrepresentadas (2,7% en la ola 1 del panel y 1,7% en la ola 1 del módulo factorial, frente a cerca de 15% en las cuotas).
 - **Aprendizaje del panel:** los mismos ítems se repiten entre olas con pocas semanas de diferencia.
 
 La validez interna de los experimentos descansa en la asignación aleatoria de los tratamientos y de los mazos de viñetas, no en la representatividad de la muestra.
+
+## Aspectos éticos
+
+El proyecto Fondecyt 1160921 fue aprobado por el Comité Ético Científico en Ciencias Sociales, Artes y Humanidades de la Pontificia Universidad Católica de Chile el 6 de abril de 2016 (sesión n.º 5, protocolo 150811008). En mayo de 2018 el mismo comité aprobó una enmienda para aplicar encuestas online, y en enero de 2019 se le solicitó otra para el diseño de panel. Los consentimientos de los levantamientos de 2019 y 2020 remiten al Comité de Ética de la Investigación de la Facultad de Ciencias Sociales de la Universidad de Chile, cuya acta no está en los archivos del proyecto.

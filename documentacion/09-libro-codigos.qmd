@@ -44,8 +44,7 @@ El porcentaje de casos perdidos incluye a quienes no vieron la pregunta por el f
 
 ## Bases de datos
 
-::: {.panel-tabset}
-
+::: panel-tabset
 ### Panel ola 1
 
 `db_proc_e3_w01`: línea base del panel 2019-2020 (2.087 personas).
@@ -109,5 +108,4 @@ show_cb("db_proc_fs_w02")
 ```{r cb-fs-long}
 show_cb("ecomoral_fs_vignettes_long")
 ```
-
 :::

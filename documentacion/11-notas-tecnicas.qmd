@@ -5,7 +5,7 @@ format:
     css: justify.css
 ---
 
-# Ficha Técnica {#ficha}
+# Ficha técnica {#ficha}
 
 ## Panel 2019-2020 (Estudio 3)
 

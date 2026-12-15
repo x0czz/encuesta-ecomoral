@@ -48,7 +48,7 @@ Los textos son los mismos en la ola 2 del Estudio 3 y en la ola 1 de la encuesta
 >
 > Las estimaciones más recientes indican que el consumo de cigarrillo ha seguido disminuyendo. En el año 2017, el porcentaje de consumo de cigarrillo en Chile cayó al 33%. En otras palabras, de 100 personas, 33 eran fumadores en el año 2017.
 
-**Verificación:** "Entre el año 2003 y el año 2017, el consumo de cigarrillo en Chile..." (Ha aumentado / No ha disminuido [Estudio 3] o No ha cambiado [factorial] / Ha disminuido).
+**Verificación:** "Entre el año 2003 y el año 2017, el consumo de cigarrillo en Chile..." (Ha aumentado / No ha disminuido \[Estudio 3\] o No ha cambiado \[factorial\] / Ha disminuido).
 
 ## Viñetas del módulo factorial {#sec-tabla-vinetas}
 
