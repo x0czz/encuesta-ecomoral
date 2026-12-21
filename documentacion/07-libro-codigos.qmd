@@ -34,17 +34,18 @@ show_cb <- function(sheet) {
 
 El libro de códigos describe cada variable de las bases procesadas de la Encuesta Economía Moral. Para cada variable indica su nombre, su etiqueta (el texto de la pregunta), su tipo, sus categorías de respuesta, el número de casos válidos y el porcentaje de casos perdidos.
 
-El libro completo está disponible en Excel, en la raíz del repositorio: [`Libro_de_codigos_Encuesta_Economia_Moral.xlsx`](../Libro_de_codigos_Encuesta_Economia_Moral.xlsx). Tiene una pestaña de índice, una pestaña por base y una pestaña con los atributos de las 120 viñetas del módulo factorial.
+El libro completo está disponible en Excel, en la raíz del repositorio: [`Libro_de_codigos_Encuesta_Economia_Moral.xlsx`](https://github.com/x0czz/encuesta-ecomoral/raw/main/Libro_de_codigos_Encuesta_Economia_Moral.xlsx). Tiene una pestaña de índice, una pestaña por base y una pestaña con los atributos de las 120 viñetas del módulo factorial.
 
 ## Instrucciones
 
 Cada pestaña de abajo corresponde a una base. Las tablas permiten buscar por nombre de variable o por texto de la pregunta, y ordenar por cualquier columna.
 
-El porcentaje de casos perdidos incluye a quienes no vieron la pregunta por el flujo del cuestionario. Por ejemplo, las variables de tiempo de cada tratamiento solo tienen datos para el grupo asignado a ese tratamiento, y cada pregunta de viñeta solo para quienes recibieron ese mazo.
+El porcentaje de casos perdidos incluye a quienes no vieron la pregunta por el flujo del cuestionario. Por ejemplo, las variables de tiempo de cada tratamiento solo tienen datos para el grupo asignado a ese tratamiento, y cada pregunta de viñeta solo para quienes recibieron ese deck.
 
-## Bases de datos
+## Panel 2019-2020 (Estudio 3)
 
-::: panel-tabset
+::: {.panel-tabset}
+
 ### Panel ola 1
 
 `db_proc_e3_w01`: línea base del panel 2019-2020 (2.087 personas).
@@ -85,6 +86,12 @@ show_cb("ecomoral_e3_wide")
 show_cb("ecomoral_e3_long")
 ```
 
+:::
+
+## Módulo factorial 2020
+
+::: {.panel-tabset}
+
 ### Factorial ola 1
 
 `db_proc_fs_w01`: experimento de información y viñetas del módulo factorial 2020 (1.774 personas).
@@ -108,4 +115,5 @@ show_cb("db_proc_fs_w02")
 ```{r cb-fs-long}
 show_cb("ecomoral_fs_vignettes_long")
 ```
+
 :::

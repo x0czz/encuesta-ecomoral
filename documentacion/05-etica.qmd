@@ -1,0 +1,31 @@
+---
+format:
+  html:
+    toc: true
+    css: justify.css
+---
+
+# Ética {#sec-etica}
+
+## Aprobación Comité de Ética
+
+El proyecto "Economía moral de la meritocracia y preferencias distributivas" fue aprobado por el Comité Ético Científico en Ciencias Sociales, Artes y Humanidades de la Pontificia Universidad Católica de Chile el 6 de abril de 2016, en la sesión n.º 5 del Comité (ID de protocolo 150811008). En ese momento el investigador responsable era profesor del Instituto de Sociología de esa universidad. El acta revisó el protocolo, la invitación a participar, los consentimientos informados y el compromiso del investigador, y estableció que la aprobación debía renovarse cada año.
+
+## Consentimientos informados
+
+Cada ola comenzó con un consentimiento informado en pantalla, salvo la ola 3 del panel. El texto informaba:
+
+- el título, el objetivo y el patrocinio de FONDECYT;
+- que la participación consistía en responder un cuestionario de como máximo 15 minutos;
+- que no había riesgos importantes ni beneficios directos;
+- que la participación era voluntaria y podía interrumpirse en cualquier momento;
+- que las respuestas eran confidenciales y se usarían de manera anónima, solo con fines académicos;
+- los datos de contacto del investigador responsable y del comité de ética.
+
+Para continuar, la persona debía seleccionar "ACEPTO participar en este estudio"; quienes no aceptaban eran redirigidos fuera de la encuesta. Los consentimientos decían que el participante "no recibirá ningún beneficio directo, ni recompensa alguna". Los incentivos fueron los del panel de Netquest.
+
+En el panel, el consentimiento de la ola 2 agregaba que la persona sería recontactada en los próximos meses para responder un cuestionario similar. La ola 3 no tuvo pregunta de consentimiento: comenzó con un saludo que anunciaba "información general sobre el estudio", pero el cuestionario impreso no la incluye. Las dos olas del módulo factorial tuvieron consentimiento.
+
+## Protección de datos
+
+Los consentimientos prometían confidencialidad y anonimato. Las bases originales de Qualtrics contienen dirección IP, ubicación y el identificador de Netquest, por lo que no deben publicarse. El procesamiento descrito en @sec-bases elimina esos datos y reemplaza el identificador de Netquest por un número correlativo.

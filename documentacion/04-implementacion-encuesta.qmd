@@ -1,0 +1,105 @@
+---
+format:
+  html:
+    toc: true
+    css: justify.css
+---
+
+# Implementación de la encuesta {#sec-implementacion}
+
+La Encuesta Economía Moral se aplicó en línea, sin encuestadores en terreno. El equipo del proyecto programó los cuestionarios en Qualtrics y la empresa Netquest invitó a responder a personas de su panel online. El panel 2019-2020 se levantó entre noviembre de 2019 y marzo de 2020, y el módulo factorial en septiembre y octubre de 2020.
+
+## Aspectos generales
+
+Ambos levantamientos se contrataron con Netquest, una empresa que mantiene un panel de personas que responden encuestas online a cambio de incentivos. Netquest seleccionó a los panelistas según las cuotas de sexo, edad y educación y les envió una invitación con un enlace personal, que incluía un identificador estable y permite unir las respuestas de una misma persona entre olas. Desde la segunda ola invitó solo a quienes habían respondido la anterior. Cada persona respondió sola, en su computador o teléfono, un cuestionario de unos 15 minutos programado en Qualtrics. Qualtrics controlaba las cuotas al inicio, hacía las asignaciones aleatorias de los experimentos y, al terminar, devolvía a la persona a Netquest, que registraba su participación. El proyecto no entregó incentivos adicionales a los de Netquest.
+
+Como no hubo encuestadores, la calidad se controló con preguntas dentro del cuestionario, el registro del tiempo que cada persona pasó en las pantallas de los tratamientos y la revisión de las bases. Se consideró completa una encuesta que aceptó el consentimiento y llegó hasta la última pregunta. Los casos válidos descontaron las respuestas repetidas (entre 5 y 26 por ola, de las que se conservó la primera completa) y el registro de prueba de cada ola. A continuación se describe primero el panel 2019-2020 y luego el módulo factorial 2020.
+
+## Panel 2019-2020 (Estudio 3) {#sec-implementacion-panel}
+
+### Reclutamiento
+
+Para el panel se excluyó a quienes habían participado en los pilotos de 2019, para que nadie viera el experimento dos veces.
+
+### Pretest
+
+Antes del panel se aplicaron seis pilotos entre julio de 2018 y octubre de 2019: cuatro con avisos en Facebook y dos con el panel de Netquest (estudios I y II). El último, el Estudio II, verificó que el control de cuotas en Qualtrics funcionara antes de lanzar el panel. El Apéndice describe qué se probó en cada piloto (ver [Pilotos de la encuesta](10-apendice.qmd#sec-pilotos)).
+
+### Resultados del trabajo de campo
+
+|  | Ola 1 | Ola 2 | Ola 3 |
+| --- | --- | --- | --- |
+| Fechas | 25 nov 2019 - 8 ene 2020 | 20 ene - 2 feb 2020 | 18 feb - 4 mar 2020 |
+| Registros en Qualtrics | 2.457 | 1.882 | 1.489 |
+| Aceptan participar | 2.236 | 1.809 | — |
+| Encuestas completas | 2.100 | 1.765 | 1.422 |
+| Casos válidos | 2.087 | 1.745 | 1.406 |
+| Duración mediana (minutos) | 10,4 | 8,5 | 13,5 |
+
+: Resultados del trabajo de campo del panel 2019-2020 {#tbl-campo-panel}
+
+La ola 3 no tuvo pregunta de consentimiento. La ola 1 duró siete semanas, más de lo previsto, y la ola 3 se lanzó en dos tandas (18 al 24 de febrero y 24 de febrero al 4 de marzo de 2020). Los archivos del proyecto no explican estos cambios.
+
+### Control de calidad
+
+La ola 2 incluyó una pregunta de atención que pedía marcar el valor 5. La respondió correctamente el 98,2% de los casos válidos.
+
+### Atrición
+
+| Ola | Casos válidos | Retención respecto de la ola anterior |
+| --- | --- | --- |
+| 1 | 2.087 | — |
+| 2 | 1.745 | 83,6% |
+| 3 | 1.406 | 80,6% |
+
+: Atrición en el panel 2019-2020 {#tbl-atricion-panel}
+
+1.403 personas completaron las tres olas y 3 respondieron las olas 1 y 3, pero no la 2. La atrición no fue aleatoria: quienes completaron las tres olas eran con más frecuencia hombres, mayores y con educación universitaria que quienes abandonaron.
+
+| Grupo | N | % mujeres | % 55 años o más | % universitaria completa o más |
+| --- | --- | --- | --- | --- |
+| Completa las 3 olas | 1.403 | 47,2 | 29,4 | 23,0 |
+| Abandona | 684 | 55,4 | 18,1 | 18,6 |
+
+: Características en la ola 1 según permanencia en el panel {#tbl-atricion-panel-perfil}
+
+## Módulo factorial 2020 {#sec-implementacion-factorial}
+
+### Reclutamiento
+
+El módulo factorial se reclutó como una muestra nueva de Netquest, sin excluir a quienes habían participado en el panel ni en los pilotos.
+
+### Pretest
+
+Antes del módulo factorial se aplicó un piloto en junio de 2020, con 166 personas reclutadas por Facebook, para probar las viñetas. El Apéndice describe qué se probó (ver [Pilotos de la encuesta](10-apendice.qmd#sec-pilotos)).
+
+### Resultados del trabajo de campo
+
+|  | Ola 1 | Ola 2 |
+| --- | --- | --- |
+| Fechas | 3 - 26 sep 2020 | 2 - 19 oct 2020 |
+| Registros en Qualtrics | 2.334 | 1.470 |
+| Aceptan participar | 2.089 | 1.400 |
+| Encuestas completas | 1.800 | 1.239 |
+| Casos válidos | 1.774 | 1.234 |
+| Duración mediana (minutos) | 19,5 | 15,9 |
+
+: Resultados del trabajo de campo del módulo factorial 2020 {#tbl-campo-factorial}
+
+Las olas duraron más que las del panel porque incluían las 12 viñetas. La ola 1 sumó una segunda tanda entre el 22 y el 26 de septiembre de 2020; los archivos del proyecto no explican el cambio.
+
+### Control de calidad
+
+- Preguntas de comprensión (ola 1): el 86,1% identificó correctamente qué es el salario bruto y el 70,9% qué es el impuesto a la renta.
+- Respuestas extremas en las viñetas: algunas respuestas sobre el impuesto son iguales o mayores que el sueldo de la persona descrita, o tienen valores imposibles. Se dejaron en las bases sin corregir.
+
+### Atrición
+
+El 69,6% de los casos válidos de la ola 1 respondió la ola 2 (1.234 de 1.774). Todas las personas de la ola 2 habían respondido la ola 1. Quienes permanecieron eran con más frecuencia hombres y con educación universitaria que quienes abandonaron.
+
+| Grupo | N | % mujeres | % 55 años o más | % universitaria completa o más |
+| --- | --- | --- | --- | --- |
+| Completa las 2 olas | 1.234 | 48,9 | 23,4 | 19,4 |
+| Abandona | 540 | 55,6 | 23,3 | 13,0 |
+
+: Características en la ola 1 según permanencia en el módulo factorial {#tbl-atricion-factorial-perfil}

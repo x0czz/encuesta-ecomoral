@@ -19,13 +19,14 @@ book:
     - 01-antecedentes.qmd
     - 02-diseno-encuesta.qmd
     - 03-instrumento.qmd
-    - 04-diseno-items.qmd
-    - 05-implementacion-encuesta.qmd
+    - 04-implementacion-encuesta.qmd
+    - 05-etica.qmd
     - 06-base-datos.qmd
-    - 07-etica.qmd
-    - 08-libro-codigos.qmd
-    - 09-apendice.qmd
-    - 10-ficha-tecnica.qmd
+    - 07-libro-codigos.qmd
+    - 08-diseno-items.qmd
+    - 09-origen-items.qmd
+    - 10-apendice.qmd
+    - 11-ficha-tecnica.qmd
 
   search:
     location: sidebar
@@ -41,6 +42,7 @@ format:
       - cosmo
       - jusmer.scss
     css: justify.css
+    number-depth: 1
     code-link: true
 
 editor: visual

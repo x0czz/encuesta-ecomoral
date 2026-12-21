@@ -36,8 +36,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./07-etica.html" rel="next">
-<link href="./05-implementacion-encuesta.html" rel="prev">
+<link href="./07-libro-codigos.html" rel="next">
+<link href="./05-etica.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -148,14 +148,14 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./04-diseno-items.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Diseño del cuestionario: ítems</span></span></a>
+  <a href="./04-implementacion-encuesta.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Implementación de la encuesta</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./05-implementacion-encuesta.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Implementación de la encuesta</span></span></a>
+  <a href="./05-etica.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Ética</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -166,26 +166,32 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./07-etica.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Ética</span></span></a>
+  <a href="./07-libro-codigos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Libro de códigos</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./08-libro-codigos.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Libro de códigos</span></span></a>
+  <a href="./08-diseno-items.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Diseño del cuestionario: ítems</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./09-apendice.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Apéndice</span></span></a>
+  <a href="./09-origen-items.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Origen de los ítems</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./10-ficha-tecnica.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Ficha técnica</span></span></a>
+  <a href="./10-apendice.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Apéndice</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-ficha-tecnica.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Ficha técnica</span></span></a>
   </div>
 </li>
     </ul>
@@ -198,9 +204,15 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Tabla de contenidos</h2>
    
   <ul>
-  <li><a href="#acceso" id="toc-acceso" class="nav-link active" data-scroll-target="#acceso"><span class="header-section-number">6.1</span> Acceso</a></li>
-  <li><a href="#registro-de-bases-de-datos-encuesta-economía-moral" id="toc-registro-de-bases-de-datos-encuesta-economía-moral" class="nav-link" data-scroll-target="#registro-de-bases-de-datos-encuesta-economía-moral"><span class="header-section-number">6.2</span> Registro de bases de datos Encuesta Economía Moral</a></li>
-  <li><a href="#registro-de-levantamientos-del-proyecto" id="toc-registro-de-levantamientos-del-proyecto" class="nav-link" data-scroll-target="#registro-de-levantamientos-del-proyecto"><span class="header-section-number">6.3</span> Registro de levantamientos del proyecto</a></li>
+  <li><a href="#acceso" id="toc-acceso" class="nav-link active" data-scroll-target="#acceso">Acceso</a></li>
+  <li><a href="#sec-bases-panel" id="toc-sec-bases-panel" class="nav-link" data-scroll-target="#sec-bases-panel">Panel 2019-2020 (Estudio 3)</a>
+  <ul class="collapse">
+  <li><a href="#notación-de-las-variables-del-panel" id="toc-notación-de-las-variables-del-panel" class="nav-link" data-scroll-target="#notación-de-las-variables-del-panel">Notación de las variables del panel</a></li>
+  </ul></li>
+  <li><a href="#sec-bases-factorial" id="toc-sec-bases-factorial" class="nav-link" data-scroll-target="#sec-bases-factorial">Módulo factorial 2020</a>
+  <ul class="collapse">
+  <li><a href="#notación-de-las-variables-del-módulo-factorial" id="toc-notación-de-las-variables-del-módulo-factorial" class="nav-link" data-scroll-target="#notación-de-las-variables-del-módulo-factorial">Notación de las variables del módulo factorial</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -226,29 +238,26 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Este capítulo describe las bases de datos de la Encuesta Economía Moral: qué bases existen, qué contienen, dónde se encuentran y de qué levantamiento proviene cada una. Incluye las bases procesadas de los dos levantamientos principales y un registro de todas las bases originales del proyecto, pilotos incluidos.</p>
-<section id="acceso" class="level2" data-number="6.1">
-<h2 data-number="6.1" class="anchored" data-anchor-id="acceso"><span class="header-section-number">6.1</span> Acceso</h2>
-<p>Las bases procesadas se encuentran en el repositorio <code>encuesta-ecomoral</code>, en la carpeta <code>output/data/</code>. Cada base está disponible en tres formatos: <code>.dta</code> (Stata), <code>.RData</code> (R) y <code>.sav</code> (SPSS). Su publicación con DOI, por ejemplo en <strong>Zenodo</strong>, está pendiente.</p>
+<p>Este capítulo describe las bases de datos de la Encuesta Economía Moral: qué bases existen, qué contienen y de qué levantamiento proviene cada una. La encuesta tiene ocho bases procesadas, cinco del panel 2019-2020 y tres del módulo factorial 2020.</p>
+<section id="acceso" class="level2">
+<h2 class="anchored" data-anchor-id="acceso">Acceso</h2>
+<p>Las bases procesadas se encuentran en el repositorio <code>encuesta-ecomoral</code>, en la carpeta <code>output/data/</code>. Cada base está disponible en tres formatos: <code>.dta</code> (Stata), <code>.RData</code> (R) y <code>.sav</code> (SPSS). Su publicación con DOI, por ejemplo en Zenodo, está pendiente.</p>
 <p>El repositorio contiene solo las bases procesadas y anonimizadas. Las bases originales exportadas desde Qualtrics no se publican, porque contienen la dirección IP, la ubicación aproximada y el identificador de Netquest de cada persona. Las bases procesadas eliminan esos datos y reemplazan el identificador de Netquest por un número anónimo (<code>id</code>), común a ambos levantamientos.</p>
 </section>
-<section id="registro-de-bases-de-datos-encuesta-economía-moral" class="level2" data-number="6.2">
-<h2 data-number="6.2" class="anchored" data-anchor-id="registro-de-bases-de-datos-encuesta-economía-moral"><span class="header-section-number">6.2</span> Registro de bases de datos Encuesta Economía Moral</h2>
-<p>La Encuesta Economía Moral tiene ocho bases procesadas: cinco por ola y tres que combinan olas.</p>
+<section id="sec-bases-panel" class="level2">
+<h2 class="anchored" data-anchor-id="sec-bases-panel">Panel 2019-2020 (Estudio 3)</h2>
+<p>El panel tiene cinco bases procesadas: una por ola y dos que combinan las tres olas.</p>
+<div id="tbl-bases-panel" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-bases-panel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;6.1: Bases procesadas del panel 2019-2020
+</figcaption>
+<div aria-describedby="tbl-bases-panel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
-<colgroup>
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>N.º</th>
 <th>Base (archivo)</th>
-<th>Levantamiento</th>
 <th>Ola</th>
 <th>Filas</th>
 <th>Variables</th>
@@ -258,7 +267,6 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td>1</td>
 <td><code>db_proc_e3_w01</code></td>
-<td>Panel 2019-2020</td>
 <td>1</td>
 <td>2.087</td>
 <td>77</td>
@@ -266,7 +274,6 @@ ul.task-list li input[type="checkbox"] {
 <tr class="even">
 <td>2</td>
 <td><code>db_proc_e3_w02</code></td>
-<td>Panel 2019-2020</td>
 <td>2</td>
 <td>1.745</td>
 <td>94</td>
@@ -274,7 +281,6 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td>3</td>
 <td><code>db_proc_e3_w03</code></td>
-<td>Panel 2019-2020</td>
 <td>3</td>
 <td>1.406</td>
 <td>65</td>
@@ -282,7 +288,6 @@ ul.task-list li input[type="checkbox"] {
 <tr class="even">
 <td>4</td>
 <td><code>ecomoral_e3_wide</code></td>
-<td>Panel 2019-2020</td>
 <td>1, 2 y 3 (formato ancho)</td>
 <td>2.087</td>
 <td>260</td>
@@ -290,224 +295,195 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td>5</td>
 <td><code>ecomoral_e3_long</code></td>
-<td>Panel 2019-2020</td>
 <td>1, 2 y 3 (formato largo)</td>
 <td>5.238</td>
 <td>30</td>
 </tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<ul>
+<li>Bases 1 a 3: una fila por persona que aceptó participar y completó la ola.</li>
+<li>Base 4: una fila por persona que completó la ola 1, con las variables de cada ola identificadas por los sufijos <code>_w01</code>, <code>_w02</code> y <code>_w03</code>. Las variables <code>participa_w02</code> y <code>participa_w03</code> indican si la persona completó esas olas: 1.745 completaron la ola 2 y 1.406 la ola 3.</li>
+<li>Base 5: una fila por persona y ola, solo con las variables medidas de la misma forma en más de una ola (2.087 + 1.745 + 1.406 filas).</li>
+</ul>
+<section id="notación-de-las-variables-del-panel" class="level3">
+<h3 class="anchored" data-anchor-id="notación-de-las-variables-del-panel">Notación de las variables del panel</h3>
+<p>Las variables de cada batería comparten un prefijo. En la base ancha llevan además el sufijo de la ola (<code>_w01</code>, <code>_w02</code> o <code>_w03</code>). El fraseo, las categorías y las olas de cada variable están en el <a href="./07-libro-codigos.html">Libro de códigos</a>.</p>
+<div id="tbl-notacion-panel" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-notacion-panel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;6.2: Prefijos de las variables del panel 2019-2020
+</figcaption>
+<div aria-describedby="tbl-notacion-panel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Prefijo</th>
+<th>Batería</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>meritv</code></td>
+<td>Percepción y preferencia por la meritocracia (en la base larga, <code>merit_perc</code> y <code>merit_pref</code>)</td>
+</tr>
 <tr class="even">
+<td><code>merit_perc_scale</code></td>
+<td>Talento o esfuerzo</td>
+</tr>
+<tr class="odd">
+<td><code>get_ah</code></td>
+<td>Factores para surgir en la vida</td>
+</tr>
+<tr class="even">
+<td><code>egal</code></td>
+<td>Igualitarismo</td>
+</tr>
+<tr class="odd">
+<td><code>sal_perc</code>, <code>sal_just</code></td>
+<td>Salarios percibidos y justos</td>
+</tr>
+<tr class="even">
+<td><code>ess</code></td>
+<td>Estatus subjetivo</td>
+</tr>
+<tr class="odd">
+<td><code>percep_pov</code></td>
+<td>Percepción de la pobreza</td>
+</tr>
+<tr class="even">
+<td><code>nb</code></td>
+<td>Creencias neoliberales</td>
+</tr>
+<tr class="odd">
+<td><code>mani</code></td>
+<td>Experimento de información (preguntas de verificación)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+</section>
+<section id="sec-bases-factorial" class="level2">
+<h2 class="anchored" data-anchor-id="sec-bases-factorial">Módulo factorial 2020</h2>
+<p>El módulo factorial tiene tres bases procesadas: una por ola y una con las viñetas en formato largo.</p>
+<div id="tbl-bases-factorial" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-bases-factorial-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;6.3: Bases procesadas del módulo factorial 2020
+</figcaption>
+<div aria-describedby="tbl-bases-factorial-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>N.º</th>
+<th>Base (archivo)</th>
+<th>Ola</th>
+<th>Filas</th>
+<th>Variables</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
 <td>6</td>
 <td><code>db_proc_fs_w01</code></td>
-<td>Módulo factorial 2020</td>
 <td>1</td>
 <td>1.774</td>
 <td>847</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>7</td>
 <td><code>db_proc_fs_w02</code></td>
-<td>Módulo factorial 2020</td>
 <td>2</td>
 <td>1.234</td>
 <td>822</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>8</td>
 <td><code>ecomoral_fs_vignettes_long</code></td>
-<td>Módulo factorial 2020</td>
 <td>1 y 2 (viñetas)</td>
 <td>35.679</td>
 <td>16</td>
 </tr>
 </tbody>
 </table>
-<p><em>Bases procesadas de la Encuesta Economía Moral.</em></p>
+</div>
+</figure>
+</div>
 <ul>
-<li>Bases 1 a 3, 6 y 7: una fila por persona que aceptó participar y completó la ola.</li>
-<li>Base 4: una fila por persona que completó la ola 1 del panel, con las variables de cada ola identificadas por los sufijos <code>_w01</code>, <code>_w02</code> y <code>_w03</code>. Las variables <code>participa_w02</code> y <code>participa_w03</code> indican si la persona completó esas olas: 1.745 completaron la ola 2 y 1.406 la ola 3.</li>
-<li>Base 5: una fila por persona y ola, solo con las variables medidas de la misma forma en más de una ola (2.087 + 1.745 + 1.406 filas).</li>
-<li>Base 8: una fila por persona, ola y viñeta respondida, con los atributos de la viñeta y las dos respuestas sobre impuestos (20.969 filas de la ola 1 y 14.710 de la ola 2).</li>
-<li>Las bases del módulo factorial tienen muchas variables porque cada una de las 120 viñetas tiene sus propias columnas de respuesta y de tiempo.</li>
+<li>Bases 6 y 7: una fila por persona que aceptó participar y completó la ola. Tienen muchas variables porque cada una de las 120 viñetas tiene sus propias columnas de respuesta y de tiempo.</li>
+<li>Base 8: una fila por persona, ola y viñeta respondida, con los atributos de la viñeta, el deck asignado y las dos respuestas sobre impuestos (20.969 filas de la ola 1 y 14.710 de la ola 2).</li>
 </ul>
-</section>
-<section id="registro-de-levantamientos-del-proyecto" class="level2" data-number="6.3">
-<h2 data-number="6.3" class="anchored" data-anchor-id="registro-de-levantamientos-del-proyecto"><span class="header-section-number">6.3</span> Registro de levantamientos del proyecto</h2>
-<p>El proyecto realizó 13 levantamientos: siete pilotos, las tres olas del panel 2019-2020, las dos olas del módulo factorial y una encuesta de 2014 que se reutilizó. Todos tienen muestras distintas, salvo las olas de un mismo panel. La tabla registra la base original de cada uno, tal como está en la carpeta del proyecto.</p>
+<section id="notación-de-las-variables-del-módulo-factorial" class="level3">
+<h3 class="anchored" data-anchor-id="notación-de-las-variables-del-módulo-factorial">Notación de las variables del módulo factorial</h3>
+<p>Las variables siguen la misma lógica del panel, aunque algunos nombres cambian. Los ítems <code>get_ah</code> tienen los mismos nombres que en el panel pero no el mismo orden, así que conviene revisar el <a href="./07-libro-codigos.html">Libro de códigos</a> antes de unir bases.</p>
+<div id="tbl-notacion-factorial" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-notacion-factorial-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;6.4: Prefijos de las variables del módulo factorial 2020
+</figcaption>
+<div aria-describedby="tbl-notacion-factorial-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
-<col style="width: 12%">
-<col style="width: 12%">
-<col style="width: 12%">
-<col style="width: 12%">
-<col style="width: 12%">
-<col style="width: 12%">
-<col style="width: 12%">
-<col style="width: 12%">
+<col style="width: 50%">
+<col style="width: 50%">
 </colgroup>
 <thead>
 <tr class="header">
-<th>N.º</th>
-<th>Levantamiento</th>
-<th>Fechas</th>
-<th>Reclutamiento</th>
-<th>Base original (archivo)</th>
-<th>Registros</th>
-<th>Completas</th>
-<th>Variables</th>
+<th>Prefijo</th>
+<th>Batería</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>1</td>
-<td>Encuesta ISUC “Creencias políticas y sociales”</td>
-<td>Nov-dic 2014</td>
-<td>Datavoz, cara a cara</td>
-<td><code>BBDD FINAL ISUC PONDERADA.sav</code></td>
-<td>732</td>
-<td>732</td>
-<td>359</td>
+<td><code>merit_perc</code>, <code>merit_pref</code></td>
+<td>Percepción y preferencia por la meritocracia</td>
 </tr>
 <tr class="even">
-<td>2</td>
-<td>Piloto 1a: desigualdad</td>
-<td>5-6 jul 2018</td>
-<td>Facebook</td>
-<td><code>exp_desigualdad.sav</code></td>
-<td>126</td>
-<td>101</td>
-<td>78</td>
+<td><code>get_ah</code></td>
+<td>Factores para surgir en la vida</td>
 </tr>
 <tr class="odd">
-<td>3</td>
-<td>Piloto 1b: ingreso real</td>
-<td>5-6 jul 2018</td>
-<td>Facebook</td>
-<td><code>exp_ingreso-real.sav</code></td>
-<td>123</td>
-<td>103</td>
-<td>78</td>
+<td><code>sal_perc</code>, <code>sal_just</code></td>
+<td>Salarios percibidos y justos (<code>_h</code> hombre, <code>_m</code> mujer)</td>
 </tr>
 <tr class="even">
-<td>4</td>
-<td>Piloto 2: pobreza, imágenes vs.&nbsp;video</td>
-<td>Ago-oct 2018</td>
-<td>Facebook</td>
-<td><code>Base1octubre18.sav</code></td>
-<td>737</td>
-<td>507</td>
-<td>67</td>
+<td><code>ess</code>, <code>ind</code>, <code>soc</code></td>
+<td>Estatus subjetivo</td>
 </tr>
 <tr class="odd">
-<td>5</td>
-<td>Piloto 3: pobreza, desigualdad y control</td>
-<td>5-6 nov 2018</td>
-<td>Facebook</td>
-<td><code>BaseNovember18.sav</code></td>
-<td>510</td>
-<td>390</td>
-<td>101</td>
+<td><code>atrib_pob</code>, <code>atrib_riq</code></td>
+<td>Atribuciones de la pobreza y la riqueza</td>
 </tr>
 <tr class="even">
-<td>6</td>
-<td>Piloto 4: pobreza, desigualdad y control</td>
-<td>17 may 2019</td>
-<td>Facebook</td>
-<td><code>exp_pob03.sav</code></td>
-<td>798</td>
-<td>552</td>
-<td>125</td>
+<td><code>conf_imp</code></td>
+<td>Redistribución e impuestos</td>
 </tr>
 <tr class="odd">
-<td>7</td>
-<td>Piloto 5: Estudio I</td>
-<td>26 jun-26 jul 2019</td>
-<td>Netquest</td>
-<td><code>pob_05netquest.sav</code></td>
-<td>1.580</td>
-<td>1.486</td>
-<td>156</td>
+<td><code>p_a</code>, <code>p_b</code></td>
+<td>Viñetas (el número final es el de la viñeta)</td>
 </tr>
 <tr class="even">
-<td>8</td>
-<td>Piloto 6: Estudio II</td>
-<td>16 sep-1 oct 2019</td>
-<td>Netquest</td>
-<td><code>pilot-estudio2.sav</code></td>
-<td>128</td>
-<td>123</td>
-<td>94</td>
-</tr>
-<tr class="odd">
-<td>9</td>
-<td>Panel 2019-2020, ola 1</td>
-<td>20 nov 2019-8 ene 2020</td>
-<td>Netquest</td>
-<td><code>Estudio_3_ola1.sav</code></td>
-<td>2.457</td>
-<td>2.100</td>
-<td>91</td>
-</tr>
-<tr class="even">
-<td>10</td>
-<td>Panel 2019-2020, ola 2</td>
-<td>17 ene-2 feb 2020</td>
-<td>Netquest</td>
-<td><code>Estudio_3_ola2.sav</code></td>
-<td>1.882</td>
-<td>1.765</td>
-<td>108</td>
-</tr>
-<tr class="odd">
-<td>11</td>
-<td>Panel 2019-2020, ola 3</td>
-<td>18 feb-3 mar 2020</td>
-<td>Netquest</td>
-<td><code>Estudio_3_ola3.sav</code></td>
-<td>1.489</td>
-<td>1.422</td>
-<td>77</td>
-</tr>
-<tr class="even">
-<td>12</td>
-<td>Piloto 7: módulo factorial</td>
-<td>3-8 jun 2020</td>
-<td>Facebook</td>
-<td><code>factorial_mod-v01_June.sav</code></td>
-<td>166</td>
-<td>166</td>
-<td>775</td>
-</tr>
-<tr class="odd">
-<td>13</td>
-<td>Módulo factorial 2020, ola 1</td>
-<td>2-26 sep 2020</td>
-<td>Netquest</td>
-<td><code>factorial_ola1.sav</code></td>
-<td>2.334</td>
-<td>1.800</td>
-<td>1.330</td>
-</tr>
-<tr class="even">
-<td>14</td>
-<td>Módulo factorial 2020, ola 2</td>
-<td>1-19 oct 2020</td>
-<td>Netquest</td>
-<td><code>factorial_ola2.sav</code></td>
-<td>1.470</td>
-<td>1.239</td>
-<td>1.303</td>
+<td><code>preg_t</code></td>
+<td>Experimento de información (preguntas de verificación)</td>
 </tr>
 </tbody>
 </table>
-<p><em>Levantamientos del proyecto Fondecyt 1160921 y sus bases originales.</em></p>
-<ul>
-<li>“Registros” es el número de filas de la base original, que incluye a quienes no aceptaron participar, quedaron fuera por cuota o no terminaron. “Completas” corresponde a las encuestas terminadas según Qualtrics; en la ISUC, a los casos de la base final.</li>
-<li>Los pilotos 1a y 1b fueron dos experimentos aplicados en paralelo, por eso se cuentan como un solo piloto.</li>
-<li>Las fechas del piloto 2 comienzan a fines de agosto de 2018 porque la base incluye respuestas de prueba.</li>
-<li>La ISUC 2014 no fue levantada por el proyecto: es anterior al Fondecyt y se reutilizó en algunos análisis.</li>
-</ul>
+</div>
+</figure>
+</div>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->
@@ -989,13 +965,13 @@ ul.task-list li input[type="checkbox"] {
   </script>
 <nav class="page-navigation" aria-label="Página">
   <div class="nav-page nav-page-previous">
-      <a href="./05-implementacion-encuesta.html" class="pagination-link" aria-label="Implementación de la encuesta">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Implementación de la encuesta</span></span>
+      <a href="./05-etica.html" class="pagination-link" aria-label="Ética">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Ética</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./07-etica.html" class="pagination-link" aria-label="Ética">
-        <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Ética</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./07-libro-codigos.html" class="pagination-link" aria-label="Libro de códigos">
+        <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Libro de códigos</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

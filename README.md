@@ -11,6 +11,8 @@ La encuesta es online (Qualtrics, panel de Netquest) y tiene dos levantamientos:
 
 **[Manual metodológico](https://x0czz.github.io/encuesta-ecomoral/documentacion/docs/)** (se genera con Quarto desde `documentacion/`)
 
+**[Notas complementarias al manual](notas-manual.pdf)**: contexto del proyecto que no es necesario para usar los datos, como el cambio a encuestas online, las enmiendas éticas, los tamaños de muestra buscados y las bases originales de los pilotos (se genera con Quarto desde `notas-manual.qmd`)
+
 ## Estructura
 
 ```
@@ -25,6 +27,7 @@ encuesta-ecomoral/
 ├── output/
 │   └── data/               # Bases procesadas y anonimizadas (.RData, .dta, .sav)
 ├── Libro_de_codigos_Encuesta_Economia_Moral.xlsx   # Libro de códigos, una pestaña por base
+├── notas-manual.qmd / .pdf   # Notas complementarias al manual
 └── documentacion/          # Manual metodológico (libro Quarto)
 ```
 
@@ -57,3 +60,4 @@ Las bases originales de Qualtrics contienen la dirección IP, la latitud y longi
 
 - [Libro de códigos](Libro_de_codigos_Encuesta_Economia_Moral.xlsx) (una pestaña por base)
 - [Atributos de las viñetas](input/factorial-vinetas-atributos.csv)
+- [Notas complementarias al manual](notas-manual.pdf) (PDF)

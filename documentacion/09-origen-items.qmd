@@ -1,0 +1,25 @@
+---
+format:
+  html:
+    toc: true
+    css: justify.css
+---
+
+# Origen de los ítems {#sec-origen-items}
+
+Las baterías de meritocracia fueron propias del proyecto. Las de desigualdad y redistribución provinieron en su mayoría de encuestas internacionales y fueron traducidas y adaptadas al contexto chileno. La tabla vale para ambos levantamientos.
+
+| Batería | Origen | Adaptación |
+| --- | --- | --- |
+| Percepción y preferencia por la meritocracia | Escala desarrollada por el equipo del proyecto (Castillo et al., 2019) | Ocho ítems sobre esfuerzo, talento, padres ricos y contactos. En la ola 1 del panel se probaron tres formatos de presentación |
+| Talento o esfuerzo | Equipo del proyecto | Tres preguntas en escala de 1 (el talento) a 7 (el esfuerzo): qué importa para salir adelante, qué debería importar y a qué atribuye la persona sus logros |
+| Factores para surgir en la vida | ISSP 2009, en la versión usada por McCall et al. (2017) | Traducidos. La ola 1 del panel usó un subconjunto (padres educados, ambición, contactos, contactos políticos, origen étnico, sexo); las olas 2 y 3 y la factorial usaron otro (familia rica, buena educación propia, trabajo duro) y agregaron dos ítems sobre educación |
+| Igualitarismo | Escala de igualitarismo de Feldman y Steenbergen (2001), de la encuesta ANES | Traducidos y referidos a Chile; se usan cuatro ítems |
+| Salarios percibidos y justos | ISSP | Ocupaciones del ISSP: gerente de una gran empresa nacional y obrero no calificado de una fábrica. La factorial pregunta por separado por hombres y mujeres |
+| Creencias neoliberales | Neoliberal Beliefs Inventory (Bay-Cheng et al., 2015) | Traducida y adaptada por el equipo; por ejemplo, los ítems sobre acción afirmativa se presentan con una introducción sobre "políticas de equidad". Se agrega un ítem sobre ganancias de los empresarios |
+| Redistribución | LAPOP | Texto del ítem de LAPOP: "El Estado chileno debe implementar políticas firmes para reducir la desigualdad de ingresos entre ricos y pobres" |
+| Estatus subjetivo, atribuciones de la pobreza y la riqueza, confianza en el uso de impuestos | Fuente no indicada en los archivos | — |
+| Educación e ingresos del hogar | Categorías de la Encuesta CEP | La educación tiene diez categorías y los ingresos, catorce tramos |
+| Preguntas de verificación y de comprensión | Equipo del proyecto | — |
+
+: Origen y adaptación de las baterías {#tbl-origen}

@@ -36,7 +36,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./04-diseno-items.html" rel="next">
+<link href="./04-implementacion-encuesta.html" rel="next">
 <link href="./02-diseno-encuesta.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -148,14 +148,14 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./04-diseno-items.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Diseño del cuestionario: ítems</span></span></a>
+  <a href="./04-implementacion-encuesta.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Implementación de la encuesta</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./05-implementacion-encuesta.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Implementación de la encuesta</span></span></a>
+  <a href="./05-etica.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Ética</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -166,26 +166,32 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./07-etica.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Ética</span></span></a>
+  <a href="./07-libro-codigos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Libro de códigos</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./08-libro-codigos.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Libro de códigos</span></span></a>
+  <a href="./08-diseno-items.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Diseño del cuestionario: ítems</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./09-apendice.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Apéndice</span></span></a>
+  <a href="./09-origen-items.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Origen de los ítems</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./10-ficha-tecnica.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Ficha técnica</span></span></a>
+  <a href="./10-apendice.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Apéndice</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./11-ficha-tecnica.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Ficha técnica</span></span></a>
   </div>
 </li>
     </ul>
@@ -198,20 +204,24 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Tabla de contenidos</h2>
    
   <ul>
-  <li><a href="#consentimiento-informado" id="toc-consentimiento-informado" class="nav-link active" data-scroll-target="#consentimiento-informado"><span class="header-section-number">3.1</span> Consentimiento informado</a>
+  <li><a href="#componentes-principales" id="toc-componentes-principales" class="nav-link active" data-scroll-target="#componentes-principales">Componentes principales</a>
   <ul class="collapse">
-  <li><a href="#modo-de-aplicación" id="toc-modo-de-aplicación" class="nav-link" data-scroll-target="#modo-de-aplicación"><span class="header-section-number">3.1.1</span> Modo de aplicación</a></li>
+  <li><a href="#textos-del-experimento-de-información" id="toc-textos-del-experimento-de-información" class="nav-link" data-scroll-target="#textos-del-experimento-de-información">Textos del experimento de información</a></li>
   </ul></li>
-  <li><a href="#módulos-de-preguntas" id="toc-módulos-de-preguntas" class="nav-link" data-scroll-target="#módulos-de-preguntas"><span class="header-section-number">3.2</span> Módulos de preguntas</a></li>
-  <li><a href="#origen-de-los-ítems-y-adaptaciones" id="toc-origen-de-los-ítems-y-adaptaciones" class="nav-link" data-scroll-target="#origen-de-los-ítems-y-adaptaciones"><span class="header-section-number">3.3</span> Origen de los ítems y adaptaciones</a></li>
-  <li><a href="#componentes-experimentales" id="toc-componentes-experimentales" class="nav-link" data-scroll-target="#componentes-experimentales"><span class="header-section-number">3.4</span> Componentes experimentales</a>
+  <li><a href="#aspectos-generales" id="toc-aspectos-generales" class="nav-link" data-scroll-target="#aspectos-generales">Aspectos generales</a></li>
+  <li><a href="#sec-instrumento-panel" id="toc-sec-instrumento-panel" class="nav-link" data-scroll-target="#sec-instrumento-panel">Panel 2019-2020 (Estudio 3)</a>
   <ul class="collapse">
-  <li><a href="#experimento-de-información" id="toc-experimento-de-información" class="nav-link" data-scroll-target="#experimento-de-información"><span class="header-section-number">3.4.1</span> Experimento de información</a></li>
-  <li><a href="#experimento-de-viñetas" id="toc-experimento-de-viñetas" class="nav-link" data-scroll-target="#experimento-de-viñetas"><span class="header-section-number">3.4.2</span> Experimento de viñetas</a></li>
-  <li><a href="#formatos-de-la-escala-de-meritocracia" id="toc-formatos-de-la-escala-de-meritocracia" class="nav-link" data-scroll-target="#formatos-de-la-escala-de-meritocracia"><span class="header-section-number">3.4.3</span> Formatos de la escala de meritocracia</a></li>
-  <li><a href="#orden-de-las-preguntas-de-salarios" id="toc-orden-de-las-preguntas-de-salarios" class="nav-link" data-scroll-target="#orden-de-las-preguntas-de-salarios"><span class="header-section-number">3.4.4</span> Orden de las preguntas de salarios</a></li>
+  <li><a href="#consentimiento-informado" id="toc-consentimiento-informado" class="nav-link" data-scroll-target="#consentimiento-informado">Consentimiento informado</a></li>
+  <li><a href="#módulos-de-preguntas" id="toc-módulos-de-preguntas" class="nav-link" data-scroll-target="#módulos-de-preguntas">Módulos de preguntas</a></li>
+  <li><a href="#sec-exp-panel" id="toc-sec-exp-panel" class="nav-link" data-scroll-target="#sec-exp-panel">Componentes experimentales</a></li>
   </ul></li>
-  <li><a href="#cierre-del-cuestionario" id="toc-cierre-del-cuestionario" class="nav-link" data-scroll-target="#cierre-del-cuestionario"><span class="header-section-number">3.5</span> Cierre del cuestionario</a></li>
+  <li><a href="#sec-instrumento-factorial" id="toc-sec-instrumento-factorial" class="nav-link" data-scroll-target="#sec-instrumento-factorial">Módulo factorial 2020</a>
+  <ul class="collapse">
+  <li><a href="#consentimiento-informado-1" id="toc-consentimiento-informado-1" class="nav-link" data-scroll-target="#consentimiento-informado-1">Consentimiento informado</a></li>
+  <li><a href="#módulos-de-preguntas-1" id="toc-módulos-de-preguntas-1" class="nav-link" data-scroll-target="#módulos-de-preguntas-1">Módulos de preguntas</a></li>
+  <li><a href="#sec-exp-factorial" id="toc-sec-exp-factorial" class="nav-link" data-scroll-target="#sec-exp-factorial">Componentes experimentales</a></li>
+  <li><a href="#experimento-de-viñetas" id="toc-experimento-de-viñetas" class="nav-link" data-scroll-target="#experimento-de-viñetas">Experimento de viñetas</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -237,22 +247,16 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>El instrumento de la Encuesta Economía Moral es un cuestionario web autoaplicado, programado por el equipo del proyecto en Qualtrics. Todas las olas siguen la misma secuencia: consentimiento informado, preguntas de cuota (sexo, edad y educación), módulos temáticos y experimentos, y preguntas sociodemográficas. El cuestionario combina ítems diseñados por el equipo con baterías adaptadas de encuestas internacionales, y contiene dos experimentos: uno de información, aplicado en ambos levantamientos, y uno de viñetas, aplicado solo en el módulo factorial.</p>
-<section id="consentimiento-informado" class="level2" data-number="3.1">
-<h2 data-number="3.1" class="anchored" data-anchor-id="consentimiento-informado"><span class="header-section-number">3.1</span> Consentimiento informado</h2>
-<p>Cada ola comienza con un consentimiento informado en pantalla, salvo la ola 3 del panel 2019-2020. El texto informa:</p>
-<ul>
-<li>el título y el objetivo del estudio, y su patrocinio por FONDECYT;</li>
-<li>que la participación consiste en responder un cuestionario de como máximo 15 minutos;</li>
-<li>que no hay riesgos importantes ni beneficios directos;</li>
-<li>que la participación es voluntaria y puede interrumpirse en cualquier momento;</li>
-<li>que las respuestas son confidenciales y se usarán de manera anónima, solo con fines académicos;</li>
-<li>los datos de contacto del investigador responsable y del Comité de Ética de la Investigación de la Facultad de Ciencias Sociales de la Universidad de Chile.</li>
-</ul>
-<section id="modo-de-aplicación" class="level3" data-number="3.1.1">
-<h3 data-number="3.1.1" class="anchored" data-anchor-id="modo-de-aplicación"><span class="header-section-number">3.1.1</span> Modo de aplicación</h3>
-<p>El consentimiento se aplicó en línea, como la primera pantalla del cuestionario en Qualtrics, antes de cualquier pregunta. La persona lo leía en pantalla y no firmaba ningún documento: para continuar debía marcar “ACEPTO participar en este estudio”. Si marcaba que no aceptaba, la encuesta terminaba y Qualtrics la redirigía a Netquest, que registraba que no había aceptado participar.</p>
-<p>La respuesta queda guardada en la base de cada ola, en la variable <code>Intro</code> del panel o <code>consen</code> del módulo factorial, y las bases procesadas conservan solo a quienes aceptaron. Como el consentimiento se pedía al inicio de cada ola, las personas volvían a aceptar cada vez que respondían, salvo en la ola 3 del panel.</p>
+<p>El instrumento de la Encuesta Economía Moral fue un cuestionario web autoaplicado, programado por el equipo del proyecto en Qualtrics. Todas las olas siguieron la misma secuencia: consentimiento informado, preguntas de cuota (sexo, edad y educación), módulos temáticos y experimentos, y preguntas sociodemográficas. El cuestionario combinó ítems diseñados por el equipo con baterías adaptadas de encuestas internacionales; el capítulo <a href="./09-origen-items.html">Origen de los ítems</a> detalla la fuente de cada batería.</p>
+<section id="componentes-principales" class="level2">
+<h2 class="anchored" data-anchor-id="componentes-principales">Componentes principales</h2>
+<p>La encuesta se organizó en torno a cuatro componentes, que fueron los elementos propios del estudio:</p>
+<div id="tbl-componentes" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-componentes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;3.1: Componentes principales de la Encuesta Economía Moral
+</figcaption>
+<div aria-describedby="tbl-componentes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
 <col style="width: 25%">
@@ -262,287 +266,51 @@ ul.task-list li input[type="checkbox"] {
 </colgroup>
 <thead>
 <tr class="header">
-<th>Levantamiento</th>
-<th>Ola</th>
-<th>Consentimiento</th>
-<th>Variable</th>
+<th>Componente</th>
+<th>Constructo</th>
+<th>Panel 2019-2020</th>
+<th>Módulo factorial 2020</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Panel 2019-2020</td>
-<td>1</td>
-<td>Sí</td>
-<td><code>Intro</code></td>
+<td>Experimento de información</td>
+<td>Si la información sobre pobreza o desigualdad cambia las creencias sobre meritocracia y redistribución</td>
+<td>Ola 2</td>
+<td>Ola 1</td>
 </tr>
 <tr class="even">
-<td></td>
-<td>2</td>
-<td>Sí; avisa además que la persona será recontactada</td>
-<td><code>Intro</code></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td>3</td>
-<td>No; la ola comienza con un saludo y pasa directo a las preguntas</td>
-<td>—</td>
-</tr>
-<tr class="even">
-<td>Módulo factorial 2020</td>
-<td>1</td>
-<td>Sí</td>
-<td><code>consen</code></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td>2</td>
-<td>Sí</td>
-<td><code>consen</code></td>
-</tr>
-</tbody>
-</table>
-<p>El saludo de la ola 3 anuncia “información general sobre el estudio”, pero el cuestionario impreso no la incluye. Los archivos del proyecto no permiten saber si el bloque se borró después de la aplicación o si la ola se aplicó sin consentimiento.</p>
-</section>
-</section>
-<section id="módulos-de-preguntas" class="level2" data-number="3.2">
-<h2 data-number="3.2" class="anchored" data-anchor-id="módulos-de-preguntas"><span class="header-section-number">3.2</span> Módulos de preguntas</h2>
-<p>Las preguntas se agrupan en cinco módulos. La tabla indica en qué ola se aplicó cada batería.</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Módulo</th>
-<th>Batería</th>
-<th>Panel ola 1</th>
-<th>Panel ola 2</th>
-<th>Panel ola 3</th>
-<th>Factorial ola 1</th>
-<th>Factorial ola 2</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>I. Meritocracia</td>
-<td>Percepción y preferencia por la meritocracia</td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-<td></td>
-<td>✓</td>
-</tr>
-<tr class="even">
-<td></td>
-<td>Talento o esfuerzo</td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td>Factores para surgir en la vida</td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>II. Desigualdad y redistribución</td>
-<td>Igualitarismo</td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td>Salarios percibidos y justos</td>
-<td>✓</td>
-<td></td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-</tr>
-<tr class="even">
-<td></td>
-<td>Estatus subjetivo</td>
-<td>✓</td>
-<td></td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-</tr>
-<tr class="odd">
-<td></td>
-<td>Percepción de la pobreza</td>
-<td>✓</td>
-<td>✓</td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td>Creencias neoliberales</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td>Atribuciones de la pobreza y la riqueza</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td>✓</td>
-</tr>
-<tr class="even">
-<td></td>
-<td>Redistribución y confianza en el uso de impuestos</td>
-<td></td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>III. Experimento de información</td>
-<td>Texto de tratamiento y pregunta de verificación</td>
-<td></td>
-<td>✓</td>
-<td></td>
-<td>✓</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>IV. Viñetas</td>
-<td>Impuesto a la renta percibido y justo</td>
-<td></td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td>✓</td>
-</tr>
-<tr class="odd">
-<td>V. Sociodemográficas</td>
-<td>Sexo, edad, educación, comuna</td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-</tr>
-<tr class="even">
-<td></td>
-<td>Actividad, ingresos del hogar, posición política</td>
-<td>✓</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td>Nacionalidad</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table>
-<p>El módulo factorial agrega dos preguntas de comprensión: qué es el impuesto a la renta y qué es el salario bruto. Ambas sirven para evaluar si la persona entendió las viñetas.</p>
-</section>
-<section id="origen-de-los-ítems-y-adaptaciones" class="level2" data-number="3.3">
-<h2 data-number="3.3" class="anchored" data-anchor-id="origen-de-los-ítems-y-adaptaciones"><span class="header-section-number">3.3</span> Origen de los ítems y adaptaciones</h2>
-<p>Las baterías de meritocracia son propias del proyecto. Las de desigualdad y redistribución provienen en su mayoría de encuestas internacionales y fueron traducidas y adaptadas al contexto chileno.</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Batería</th>
-<th>Origen</th>
-<th>Adaptación</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Percepción y preferencia por la meritocracia</td>
-<td>Escala desarrollada por el equipo del proyecto (Castillo et al., 2019)</td>
-<td>Ocho ítems sobre esfuerzo, talento, padres ricos y contactos. En la ola 1 del panel se probaron tres formatos de presentación</td>
-</tr>
-<tr class="even">
-<td>Talento o esfuerzo</td>
-<td>Equipo del proyecto</td>
-<td>Tres preguntas en escala de 1 (el talento) a 7 (el esfuerzo): qué importa para salir adelante, qué debería importar y a qué atribuye la persona sus logros</td>
-</tr>
-<tr class="odd">
-<td>Factores para surgir en la vida</td>
-<td>ISSP 2009, en la versión usada por McCall et al.&nbsp;(2017)</td>
-<td>Traducidos. La ola 1 usó un subconjunto (padres educados, ambición, contactos, contactos políticos, origen étnico, sexo); las olas 2 y 3 y la factorial usaron otro (familia rica, buena educación propia, trabajo duro) y agregaron dos ítems sobre educación</td>
-</tr>
-<tr class="even">
-<td>Igualitarismo</td>
-<td>Escala de igualitarismo de Feldman y Steenbergen (2001), de la encuesta ANES</td>
-<td>Traducidos y referidos a Chile; se usan cuatro ítems</td>
+<td>Escala de percepción y preferencia por la meritocracia</td>
+<td>Cuánto se cree que en Chile se recompensa el esfuerzo, el talento, la riqueza de los padres y los contactos, y cuánto se desea que así sea</td>
+<td>Olas 1, 2 y 3; en la ola 1, en tres formatos asignados al azar</td>
+<td>Ola 2</td>
 </tr>
 <tr class="odd">
 <td>Salarios percibidos y justos</td>
-<td>ISSP</td>
-<td>Ocupaciones del ISSP: gerente de una gran empresa nacional y obrero no calificado de una fábrica. La factorial pregunta por separado por hombres y mujeres</td>
+<td>Cuánto se cree que gana un gerente y un trabajador de baja calificación, y cuánto deberían ganar</td>
+<td>Olas 1 y 3</td>
+<td>Olas 1 y 2, con un experimento de orden: los salarios de hombres y de mujeres se preguntan en orden aleatorio</td>
 </tr>
 <tr class="even">
-<td>Creencias neoliberales</td>
-<td>Neoliberal Beliefs Inventory (Bay-Cheng et al., 2015)</td>
-<td>Traducida y adaptada por el equipo; por ejemplo, los ítems sobre acción afirmativa se presentan con una introducción sobre “políticas de equidad”. Se agrega un ítem sobre ganancias de los empresarios</td>
-</tr>
-<tr class="odd">
-<td>Redistribución</td>
-<td>LAPOP</td>
-<td>Texto del ítem de LAPOP: “El Estado chileno debe implementar políticas firmes para reducir la desigualdad de ingresos entre ricos y pobres”</td>
-</tr>
-<tr class="even">
-<td>Estatus subjetivo, atribuciones de la pobreza y la riqueza, confianza en el uso de impuestos</td>
-<td>Fuente no indicada en los archivos</td>
+<td>Viñetas factoriales sobre impuestos</td>
+<td>Cuánto impuesto a la renta se cree que paga una persona ficticia y cuánto debería pagar, según sus características</td>
 <td>—</td>
-</tr>
-<tr class="odd">
-<td>Educación e ingresos del hogar</td>
-<td>Categorías de la Encuesta CEP</td>
-<td>La educación tiene diez categorías y los ingresos, catorce tramos</td>
-</tr>
-<tr class="even">
-<td>Preguntas de verificación y de comprensión</td>
-<td>Equipo del proyecto</td>
-<td>—</td>
+<td>Olas 1 y 2</td>
 </tr>
 </tbody>
 </table>
-</section>
-<section id="componentes-experimentales" class="level2" data-number="3.4">
-<h2 data-number="3.4" class="anchored" data-anchor-id="componentes-experimentales"><span class="header-section-number">3.4</span> Componentes experimentales</h2>
-<section id="experimento-de-información" class="level3" data-number="3.4.1">
-<h3 data-number="3.4.1" class="anchored" data-anchor-id="experimento-de-información"><span class="header-section-number">3.4.1</span> Experimento de información</h3>
-<p>Cada participante lee uno de tres textos breves con cifras oficiales y luego responde una pregunta de verificación. Los textos entregan información real, sin engaño. El diseño se inspira en experimentos que exponen a las personas a información sobre desigualdad (McCall et al., 2017; Kuziemko et al., 2015).</p>
+</div>
+</figure>
+</div>
+<section id="textos-del-experimento-de-información" class="level3">
+<h3 class="anchored" data-anchor-id="textos-del-experimento-de-información">Textos del experimento de información</h3>
+<p>El experimento usó los mismos tres textos en ambos levantamientos. Cada participante leyó uno de ellos, asignado al azar, y luego respondió una pregunta de verificación. Los textos entregaban información real. El diseño se inspiró en experimentos que exponen a las personas a información sobre desigualdad (McCall et al., 2017; Kuziemko et al., 2015).</p>
+<div id="tbl-condiciones" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-condiciones-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;3.2: Condiciones del experimento de información
+</figcaption>
+<div aria-describedby="tbl-condiciones-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -574,11 +342,310 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p>El grupo control recibe un texto con la misma estructura, una tendencia a la baja con cifras oficiales, pero sobre un tema sin relación con la desigualdad. En el panel 2019-2020 el experimento se aplicó en la ola 2, después de una línea base y antes de un seguimiento; los casos completos se reparten en 585 (control), 578 (pobreza) y 582 (desigualdad). En el módulo factorial se aplicó en la ola 1, justo antes de las viñetas, con 587, 602 y 585 casos. Qualtrics registra el tiempo que cada persona pasó en cada pantalla del tratamiento.</p>
+</div>
+</figure>
+</div>
+<p>El grupo control recibió un texto con la misma estructura, una tendencia a la baja con cifras oficiales, pero sobre un tema sin relación con la desigualdad. Qualtrics registró el tiempo que cada persona pasó en cada pantalla del tratamiento.</p>
 </section>
-<section id="experimento-de-viñetas" class="level3" data-number="3.4.2">
-<h3 data-number="3.4.2" class="anchored" data-anchor-id="experimento-de-viñetas"><span class="header-section-number">3.4.2</span> Experimento de viñetas</h3>
-<p>Una viñeta es una descripción breve de una persona ficticia. Por ejemplo: “La señora Lienlaf tiene 35 años, estudió en un colegio subvencionado y completó estudios de postgrado. Tiene cinco hijos y su madre completó la enseñanza básica. Actualmente recibe un sueldo bruto mensual de $2.500.000 pesos”. Después de cada viñeta, el encuestado responde, en pesos, cuánto cree que esa persona paga en impuesto a la renta y cuánto debería pagar.</p>
+</section>
+<section id="aspectos-generales" class="level2">
+<h2 class="anchored" data-anchor-id="aspectos-generales">Aspectos generales</h2>
+<p>En ambos levantamientos, el consentimiento fue la primera pantalla del cuestionario en Qualtrics. La persona lo leía en pantalla y, sin firmar ningún documento, debía marcar “ACEPTO participar en este estudio” para continuar; si no aceptaba, la encuesta terminaba y Qualtrics la devolvía a Netquest. El texto informaba el título y el objetivo del estudio y su patrocinio por FONDECYT, la duración máxima de 15 minutos, que no había riesgos importantes ni beneficios directos, que la participación era voluntaria y podía interrumpirse, que las respuestas eran confidenciales y se usarían de manera anónima y solo con fines académicos, y los contactos del investigador responsable y del Comité de Ética de la Investigación de la Facultad de Ciencias Sociales de la Universidad de Chile. Las bases procesadas conservan solo a quienes aceptaron. Los cuestionarios terminaban con las preguntas sociodemográficas y no incluían una explicación posterior (<em>debriefing</em>), porque los tratamientos entregaban información real. A continuación se describe primero el panel 2019-2020 y luego el módulo factorial 2020.</p>
+</section>
+<section id="sec-instrumento-panel" class="level2">
+<h2 class="anchored" data-anchor-id="sec-instrumento-panel">Panel 2019-2020 (Estudio 3)</h2>
+<section id="consentimiento-informado" class="level3">
+<h3 class="anchored" data-anchor-id="consentimiento-informado">Consentimiento informado</h3>
+<div id="tbl-consentimiento-panel" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-consentimiento-panel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;3.3: Consentimiento por ola en el panel 2019-2020
+</figcaption>
+<div aria-describedby="tbl-consentimiento-panel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Ola</th>
+<th>Consentimiento</th>
+<th>Variable</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Sí</td>
+<td><code>Intro</code></td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Sí; avisa además que la persona será recontactada</td>
+<td><code>Intro</code></td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>No; la ola comienza con un saludo y pasa directo a las preguntas</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="módulos-de-preguntas" class="level3">
+<h3 class="anchored" data-anchor-id="módulos-de-preguntas">Módulos de preguntas</h3>
+<div id="tbl-modulos-panel" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-modulos-panel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;3.4: Baterías por ola en el panel 2019-2020
+</figcaption>
+<div aria-describedby="tbl-modulos-panel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Módulo</th>
+<th>Batería</th>
+<th>Ola 1</th>
+<th>Ola 2</th>
+<th>Ola 3</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>I. Meritocracia</td>
+<td>Percepción y preferencia por la meritocracia</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Talento o esfuerzo</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Factores para surgir en la vida</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr class="even">
+<td>II. Desigualdad y redistribución</td>
+<td>Igualitarismo</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Salarios percibidos y justos</td>
+<td>✓</td>
+<td></td>
+<td>✓</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Estatus subjetivo</td>
+<td>✓</td>
+<td></td>
+<td>✓</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Percepción de la pobreza</td>
+<td>✓</td>
+<td>✓</td>
+<td></td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Creencias neoliberales</td>
+<td></td>
+<td></td>
+<td>✓</td>
+</tr>
+<tr class="odd">
+<td>III. Experimento de información</td>
+<td>Texto de tratamiento y pregunta de verificación</td>
+<td></td>
+<td>✓</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>V. Sociodemográficas</td>
+<td>Sexo, edad, educación, comuna</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Actividad, ingresos del hogar, posición política</td>
+<td>✓</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Nacionalidad</td>
+<td></td>
+<td></td>
+<td>✓</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="sec-exp-panel" class="level3">
+<h3 class="anchored" data-anchor-id="sec-exp-panel">Componentes experimentales</h3>
+<ul>
+<li>Experimento de información (ola 2): los casos válidos se repartieron en 585 (control), 578 (pobreza) y 582 (desigualdad). La ola 1 sirvió de línea base y la ola 3 volvió a medir las mismas preguntas unas dos semanas después, sin repetir el tratamiento.</li>
+<li>Formatos de la escala de meritocracia (ola 1): la escala se presentó en tres formatos asignados al azar, con los mismos ocho ítems: 695, 701 y 691 casos válidos, respectivamente. En uno de ellos, los ítems de percepción y de preferencia aparecían intercalados. Las olas 2 y 3 usaron un solo formato.</li>
+</ul>
+</section>
+</section>
+<section id="sec-instrumento-factorial" class="level2">
+<h2 class="anchored" data-anchor-id="sec-instrumento-factorial">Módulo factorial 2020</h2>
+<section id="consentimiento-informado-1" class="level3">
+<h3 class="anchored" data-anchor-id="consentimiento-informado-1">Consentimiento informado</h3>
+<p>Las dos olas comenzaron con el consentimiento informado, registrado en la variable <code>consen</code>.</p>
+</section>
+<section id="módulos-de-preguntas-1" class="level3">
+<h3 class="anchored" data-anchor-id="módulos-de-preguntas-1">Módulos de preguntas</h3>
+<div id="tbl-modulos-factorial" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-modulos-factorial-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;3.5: Baterías por ola en el módulo factorial 2020
+</figcaption>
+<div aria-describedby="tbl-modulos-factorial-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Módulo</th>
+<th>Batería</th>
+<th>Ola 1</th>
+<th>Ola 2</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>I. Meritocracia</td>
+<td>Percepción y preferencia por la meritocracia</td>
+<td></td>
+<td>✓</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Factores para surgir en la vida</td>
+<td>✓</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>II. Desigualdad y redistribución</td>
+<td>Salarios percibidos y justos</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Estatus subjetivo</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Atribuciones de la pobreza y la riqueza</td>
+<td></td>
+<td>✓</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Redistribución y confianza en el uso de impuestos</td>
+<td>✓</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>III. Experimento de información</td>
+<td>Texto de tratamiento y pregunta de verificación</td>
+<td>✓</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>IV. Viñetas</td>
+<td>Impuesto a la renta percibido y justo</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Preguntas de comprensión (impuesto a la renta y salario bruto)</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr class="even">
+<td>V. Sociodemográficas</td>
+<td>Sexo, edad, educación, comuna</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>Actividad, personas en el hogar, ingresos del hogar</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Posición política</td>
+<td>✓</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Las dos preguntas de comprensión, qué es el impuesto a la renta y qué es el salario bruto, sirvieron para evaluar si la persona entendió las viñetas.</p>
+</section>
+<section id="sec-exp-factorial" class="level3">
+<h3 class="anchored" data-anchor-id="sec-exp-factorial">Componentes experimentales</h3>
+<ul>
+<li>Experimento de información (ola 1): se aplicó justo antes de las viñetas, con 587 casos válidos en control, 602 en pobreza y 585 en desigualdad. No hubo una medición previa al tratamiento.</li>
+<li>Orden de las preguntas de salarios (olas 1 y 2): cada persona respondió los salarios percibidos y justos de hombres y de mujeres en orden aleatorio.</li>
+</ul>
+</section>
+<section id="experimento-de-viñetas" class="level3">
+<h3 class="anchored" data-anchor-id="experimento-de-viñetas">Experimento de viñetas</h3>
+<p>Una viñeta es una descripción breve de una persona ficticia. Por ejemplo: “La señora Lienlaf tiene 35 años, estudió en un colegio subvencionado y completó estudios de postgrado. Tiene cinco hijos y su madre completó la enseñanza básica. Actualmente recibe un sueldo bruto mensual de $2.500.000 pesos”. Después de cada viñeta, el encuestado respondía, en pesos, cuánto creía que esa persona pagaba en impuesto a la renta y cuánto debería pagar.</p>
+<div id="tbl-vinetas" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-vinetas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;3.6: Características de las viñetas
+</figcaption>
+<div aria-describedby="tbl-vinetas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -625,22 +692,13 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p>Con estas características se construyeron 120 viñetas, agrupadas en 10 mazos de 12. A cada persona se le asigna un mazo al azar, de modo que evalúa 12 viñetas y entre todos se cubren las 120. Las dos olas del módulo factorial usan las mismas 120 viñetas, pero el mazo se vuelve a sortear en la ola 2. Antes de las viñetas, el cuestionario explica qué es el impuesto a la renta y en qué se diferencia de otros descuentos del sueldo.</p>
-</section>
-<section id="formatos-de-la-escala-de-meritocracia" class="level3" data-number="3.4.3">
-<h3 data-number="3.4.3" class="anchored" data-anchor-id="formatos-de-la-escala-de-meritocracia"><span class="header-section-number">3.4.3</span> Formatos de la escala de meritocracia</h3>
-<p>En la ola 1 del panel, la escala de meritocracia se presentó en tres formatos asignados al azar, con los mismos ocho ítems: 695, 701 y 691 casos completos, respectivamente. En uno de ellos, los ítems de percepción y de preferencia aparecen intercalados. Las olas 2 y 3 usaron un solo formato.</p>
-</section>
-<section id="orden-de-las-preguntas-de-salarios" class="level3" data-number="3.4.4">
-<h3 data-number="3.4.4" class="anchored" data-anchor-id="orden-de-las-preguntas-de-salarios"><span class="header-section-number">3.4.4</span> Orden de las preguntas de salarios</h3>
-<p>En el módulo factorial, cada persona responde los salarios percibidos y justos de hombres y de mujeres en orden aleatorio.</p>
-</section>
-</section>
-<section id="cierre-del-cuestionario" class="level2" data-number="3.5">
-<h2 data-number="3.5" class="anchored" data-anchor-id="cierre-del-cuestionario"><span class="header-section-number">3.5</span> Cierre del cuestionario</h2>
-<p>Los cuestionarios terminan con las preguntas sociodemográficas y no incluyen una explicación posterior (<em>debriefing</em>). Al terminar, Qualtrics redirige a la persona a Netquest, que registra su participación. No se consideró necesario un <em>debriefing</em> porque los tratamientos entregan información real y no hay engaño.</p>
+</div>
+</figure>
+</div>
+<p>Con estas características se construyeron 120 viñetas, agrupadas en 10 decks de 12. A cada persona se le asignó un deck al azar (variable <code>mazo</code> en las bases), de modo que evaluó 12 viñetas y entre todos se cubrieron las 120. Las dos olas usaron las mismas 120 viñetas, pero el deck se volvió a sortear en la ola 2. Antes de las viñetas, el cuestionario explicaba qué era el impuesto a la renta y en qué se diferenciaba de otros descuentos del sueldo.</p>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->
@@ -1127,8 +1185,8 @@ ul.task-list li input[type="checkbox"] {
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./04-diseno-items.html" class="pagination-link" aria-label="Diseño del cuestionario: ítems">
-        <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Diseño del cuestionario: ítems</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./04-implementacion-encuesta.html" class="pagination-link" aria-label="Implementación de la encuesta">
+        <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Implementación de la encuesta</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
