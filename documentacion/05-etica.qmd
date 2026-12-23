@@ -9,7 +9,7 @@ format:
 
 ## Aprobación Comité de Ética
 
-El proyecto "Economía moral de la meritocracia y preferencias distributivas" fue aprobado por el Comité Ético Científico en Ciencias Sociales, Artes y Humanidades de la Pontificia Universidad Católica de Chile el 6 de abril de 2016, en la sesión n.º 5 del Comité (ID de protocolo 150811008). En ese momento el investigador responsable era profesor del Instituto de Sociología de esa universidad. El acta revisó el protocolo, la invitación a participar, los consentimientos informados y el compromiso del investigador, y estableció que la aprobación debía renovarse cada año.
+El proyecto "Economía moral de la meritocracia y preferencias distributivas" fue aprobado por el Comité Ético Científico en Ciencias Sociales, Artes y Humanidades de la Pontificia Universidad Católica de Chile el 6 de abril de 2016, en la sesión n.º 5 del Comité (ID de protocolo 150811008). En ese momento el investigador responsable era profesor del Instituto de Sociología de esa universidad. El [acta de aprobación](archivos/acta-aprobacion-etica-uc-2016.pdf) revisó el protocolo, la invitación a participar, los consentimientos informados y el compromiso del investigador, y estableció que la aprobación debía renovarse cada año.
 
 ## Consentimientos informados
 
@@ -28,4 +28,4 @@ En el panel, el consentimiento de la ola 2 agregaba que la persona sería recont
 
 ## Protección de datos
 
-Los consentimientos prometían confidencialidad y anonimato. Las bases originales de Qualtrics contienen dirección IP, ubicación y el identificador de Netquest, por lo que no deben publicarse. El procesamiento descrito en @sec-bases elimina esos datos y reemplaza el identificador de Netquest por un número correlativo.
+Los consentimientos prometían confidencialidad y anonimato. Por eso solo se publican las bases procesadas y anonimizadas, descritas en el capítulo [Bases de datos](06-base-datos.qmd).

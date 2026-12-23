@@ -24,7 +24,7 @@ La encuesta se organizó en torno a cuatro componentes, que fueron los elementos
 
 ### Textos del experimento de información
 
-El experimento usó los mismos tres textos en ambos levantamientos. Cada participante leyó uno de ellos, asignado al azar, y luego respondió una pregunta de verificación. Los textos entregaban información real. El diseño se inspiró en experimentos que exponen a las personas a información sobre desigualdad (McCall et al., 2017; Kuziemko et al., 2015).
+El experimento usó los mismos tres textos en ambos estudios. Cada participante leyó uno de ellos, asignado al azar, y luego respondió una pregunta de verificación. Los textos entregaban información real. El diseño se inspiró en experimentos que exponen a las personas a información sobre desigualdad (McCall et al., 2017; Kuziemko et al., 2015).
 
 | Condición | Contenido | Pregunta de verificación |
 | --- | --- | --- |
@@ -36,9 +36,9 @@ El experimento usó los mismos tres textos en ambos levantamientos. Cada partici
 
 El grupo control recibió un texto con la misma estructura, una tendencia a la baja con cifras oficiales, pero sobre un tema sin relación con la desigualdad. Qualtrics registró el tiempo que cada persona pasó en cada pantalla del tratamiento.
 
-## Aspectos generales
+## Aspectos comunes
 
-En ambos levantamientos, el consentimiento fue la primera pantalla del cuestionario en Qualtrics. La persona lo leía en pantalla y, sin firmar ningún documento, debía marcar "ACEPTO participar en este estudio" para continuar; si no aceptaba, la encuesta terminaba y Qualtrics la devolvía a Netquest. El texto informaba el título y el objetivo del estudio y su patrocinio por FONDECYT, la duración máxima de 15 minutos, que no había riesgos importantes ni beneficios directos, que la participación era voluntaria y podía interrumpirse, que las respuestas eran confidenciales y se usarían de manera anónima y solo con fines académicos, y los contactos del investigador responsable y del Comité de Ética de la Investigación de la Facultad de Ciencias Sociales de la Universidad de Chile. Las bases procesadas conservan solo a quienes aceptaron. Los cuestionarios terminaban con las preguntas sociodemográficas y no incluían una explicación posterior (*debriefing*), porque los tratamientos entregaban información real. A continuación se describe primero el panel 2019-2020 y luego el módulo factorial 2020.
+En ambos estudios, el consentimiento fue la primera pantalla del cuestionario en Qualtrics. La persona lo leía en pantalla y, sin firmar ningún documento, debía marcar "ACEPTO participar en este estudio" para continuar; si no aceptaba, la encuesta terminaba y Qualtrics la devolvía a Netquest. El texto informaba el título y el objetivo del estudio y su patrocinio por FONDECYT, la duración máxima de 15 minutos, que no había riesgos importantes ni beneficios directos, que la participación era voluntaria y podía interrumpirse, que las respuestas eran confidenciales y se usarían de manera anónima y solo con fines académicos, y los contactos del investigador responsable y del Comité de Ética de la Investigación de la Facultad de Ciencias Sociales de la Universidad de Chile. Las bases procesadas conservan solo a quienes aceptaron. Los cuestionarios terminaban con las preguntas sociodemográficas y no incluían una explicación posterior (*debriefing*), porque los tratamientos entregaban información real. A continuación se describe primero el panel 2019-2020 y luego el módulo factorial 2020.
 
 ## Panel 2019-2020 (Estudio 3) {#sec-instrumento-panel}
 

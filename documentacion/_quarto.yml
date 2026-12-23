@@ -1,6 +1,8 @@
 project:
   type: book
   output-dir: docs
+  resources:
+    - archivos/*.pdf
 
 book:
   title: "Manual Metodológico de la Encuesta Economía Moral"

@@ -7,7 +7,7 @@ format:
 
 # Diseño del cuestionario: ítems {#sec-items}
 
-Este capítulo describe el contenido de las baterías de preguntas de cada levantamiento: qué preguntan, con qué escala y en qué olas se aplicaron. Los nombres de las variables están en el capítulo Bases de datos y el origen de cada batería, en el capítulo Origen de los ítems.
+Este capítulo describe el contenido de las baterías de preguntas de cada estudio: qué preguntan, con qué escala y en qué olas se aplicaron. Los nombres de las variables están en el capítulo Bases de datos y el origen de cada batería, en el capítulo Origen de los ítems.
 
 ## Panel 2019-2020 (Estudio 3) {#sec-items-panel}
 

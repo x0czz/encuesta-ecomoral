@@ -7,13 +7,13 @@ format:
 
 # Bases de datos {#sec-bases}
 
-Este capítulo describe las bases de datos de la Encuesta Economía Moral: qué bases existen, qué contienen y de qué levantamiento proviene cada una. La encuesta tiene ocho bases procesadas, cinco del panel 2019-2020 y tres del módulo factorial 2020.
+Este capítulo describe las bases de datos de la Encuesta Economía Moral: qué bases existen, qué contienen y de qué estudio proviene cada una. La encuesta tiene ocho bases procesadas, cinco del panel 2019-2020 y tres del módulo factorial 2020.
 
 ## Acceso
 
-Las bases procesadas se encuentran en el repositorio `encuesta-ecomoral`, en la carpeta `output/data/`. Cada base está disponible en tres formatos: `.dta` (Stata), `.RData` (R) y `.sav` (SPSS). Su publicación con DOI, por ejemplo en Zenodo, está pendiente.
+Las bases procesadas estarán disponibles en la plataforma Zenodo, en [enlace por confirmar]. Cada base estará disponible en tres formatos: `.dta` (Stata), `.RData` (R) y `.sav` (SPSS).
 
-El repositorio contiene solo las bases procesadas y anonimizadas. Las bases originales exportadas desde Qualtrics no se publican, porque contienen la dirección IP, la ubicación aproximada y el identificador de Netquest de cada persona. Las bases procesadas eliminan esos datos y reemplazan el identificador de Netquest por un número anónimo (`id`), común a ambos levantamientos.
+Las bases publicadas están procesadas y anonimizadas. Cada persona tiene su propio identificador anónimo (`id`), que es el mismo en todas las olas y en ambos estudios: una persona que respondió el panel y el módulo factorial tiene el mismo `id` en las dos bases.
 
 ## Panel 2019-2020 (Estudio 3) {#sec-bases-panel}
 

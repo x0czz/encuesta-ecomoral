@@ -14,7 +14,7 @@ library(DT)
 
 ## Pilotos de la encuesta {#sec-pilotos}
 
-Antes de los dos levantamientos principales, el proyecto aplicó siete pilotos entre julio de 2018 y junio de 2020. Cinco se reclutaron con avisos en Facebook y dos con el panel de Netquest. Cada uno probó una parte del diseño, y sus decisiones se mantuvieron en la versión final. La reconstrucción se basa en las notas de reunión, los informes de los pilotos, la bitácora de correos con Netquest y las bases de cada piloto.
+Antes de los dos estudios principales, el proyecto aplicó siete pilotos entre julio de 2018 y junio de 2020. Cinco se reclutaron con avisos en Facebook y dos con el panel de Netquest. Cada uno probó una parte del diseño, y sus decisiones se mantuvieron en la versión final. La reconstrucción se basa en las notas de reunión, los informes de los pilotos, la bitácora de correos con Netquest y las bases de cada piloto.
 
 | Fechas | Piloto | Reclutamiento | N | Qué se probó |
 |---|---|---|---|---|
@@ -52,7 +52,7 @@ Septiembre y octubre de 2019: Estudio II. Fue un piloto corto para verificar que
 Junio de 2020. El piloto probó solo las viñetas: 120 descripciones en 10 decks, una pregunta de comprensión sobre qué es el impuesto a la renta y la escala de meritocracia. Los apellidos y las edades de las personas ficticias variaban al azar dentro de cada categoría. La versión final del módulo factorial agregó el experimento de información, una segunda pregunta de comprensión (qué es el salario bruto) y las preguntas sobre redistribución e impuestos.
 
 
-## Textos del experimento de información (ambos levantamientos) {#sec-textos}
+## Textos del experimento de información (ambos estudios) {#sec-textos}
 
 Los textos fueron los mismos en la ola 2 del panel 2019-2020 (Estudio 3) y en la ola 1 del módulo factorial 2020. Cada bloque se mostró en varias pantallas, acompañadas de imágenes o gráficos.
 

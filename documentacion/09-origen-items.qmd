@@ -7,7 +7,7 @@ format:
 
 # Origen de los ítems {#sec-origen-items}
 
-Las baterías de meritocracia fueron propias del proyecto. Las de desigualdad y redistribución provinieron en su mayoría de encuestas internacionales y fueron traducidas y adaptadas al contexto chileno. La tabla vale para ambos levantamientos.
+Las baterías de meritocracia fueron propias del proyecto. Las de desigualdad y redistribución provinieron en su mayoría de encuestas internacionales y fueron traducidas y adaptadas al contexto chileno. La tabla vale para ambos estudios.
 
 | Batería | Origen | Adaptación |
 | --- | --- | --- |
@@ -23,3 +23,113 @@ Las baterías de meritocracia fueron propias del proyecto. Las de desigualdad y 
 | Preguntas de verificación y de comprensión | Equipo del proyecto | — |
 
 : Origen y adaptación de las baterías {#tbl-origen}
+
+## Fuente por variable
+
+Las tablas siguientes indican, variable por variable, la fuente declarada de cada ítem. No incluyen las variables técnicas de las bases (fechas, tiempos en pantalla y orden de presentación). "No indicada" significa que los archivos del proyecto no declaran una fuente para ese ítem.
+
+### Panel 2019-2020
+
+| Variable | Ítem | Olas | Fuente declarada |
+| --- | --- | --- | --- |
+| `sexo` | Sexo | 1, 2, 3 | No indicada |
+| `edad` | Edad | 1, 2, 3 | No indicada |
+| `educat` | Nivel educacional (cuatro categorías, para las cuotas) | 1 | No indicada |
+| `edcep` | Nivel educacional (diez categorías) | 1, 2, 3 | Encuesta CEP |
+| `comuna` | Comuna de residencia | 1, 2, 3 | No indicada |
+| `estlab` | Actividad principal | 1 | No indicada |
+| `ingresos` | Ingresos del hogar (catorce tramos) | 1 | Encuesta CEP |
+| `pospol_1` | Posición política (0 izquierda, 10 derecha) | 1 | No indicada |
+| `nacion`, `nac_otra` | Nacionalidad | 3 | No indicada |
+| `percep_pov` (ola 1), `Q175` (ola 2) | Percepción de la pobreza respecto de hace 20 años | 1, 2 | No indicada |
+| `get_ah_1` | Tener padres con altos niveles de educación | 1 | ISSP 2009 (McCall et al., 2017) |
+| `get_ah_2` | Tener ambición | 1 | ISSP 2009 (McCall et al., 2017) |
+| `get_ah_3` | Conocer a las personas adecuadas | 1 | ISSP 2009 (McCall et al., 2017) |
+| `get_ah_4` | Tener contactos políticos | 1 | ISSP 2009 (McCall et al., 2017) |
+| `get_ah_5` | La raza u origen étnico de las personas | 1 | ISSP 2009 (McCall et al., 2017) |
+| `get_ah_6` | El sexo de las personas | 1 | ISSP 2009 (McCall et al., 2017) |
+| `get_ah_1` | Provenir de una familia rica o con muchos recursos | 2, 3 | ISSP 2009 (McCall et al., 2017) |
+| `get_ah_3` | Que usted tenga un buen nivel de educación | 2, 3 | ISSP 2009 (McCall et al., 2017) |
+| `get_ah_5` | El trabajo duro | 2, 3 | ISSP 2009 (McCall et al., 2017) |
+| `get_ah_estr` | Haber accedido a una educación de calidad | 2, 3 | Equipo del proyecto |
+| `get_ah_indv` | Haber alcanzado un buen nivel de educación | 2, 3 | Equipo del proyecto |
+| `egal_1` | No le damos a todas las personas las mismas oportunidades | 1, 2, 3 | Feldman y Steenbergen (2001), ANES |
+| `egal_2` | Con más igualdad tendríamos muchos menos problemas | 1, 2, 3 | Feldman y Steenbergen (2001), ANES |
+| `egal_5` | Una mayor igualdad de ingresos permitiría vivir mejor | 1, 2, 3 | Feldman y Steenbergen (2001), ANES |
+| `egal_6` | Los ingresos deberían hacerse más iguales porque las necesidades son las mismas | 1, 2, 3 | Feldman y Steenbergen (2001), ANES |
+| `meritvXX_perc_effort` | Quienes más se esfuerzan logran mayores recompensas | 1, 2, 3 | Castillo et al. (2019) |
+| `meritvXX_perc_talent` | Quienes poseen más talento logran mayores recompensas | 1, 2, 3 | Castillo et al. (2019) |
+| `meritvXX_perc_wpart` | Quienes tienen padres ricos logran salir adelante | 1, 2, 3 | Castillo et al. (2019) |
+| `meritvXX_perc_netw` | Quienes tienen buenos contactos logran salir adelante | 1, 2, 3 | Castillo et al. (2019) |
+| `meritvXX_pref_effort` | Quienes más se esfuerzan deberían obtener mayores recompensas | 1, 2, 3 | Castillo et al. (2019) |
+| `meritvXX_pref_talent` | Quienes poseen más talento deberían obtener mayores recompensas | 1, 2, 3 | Castillo et al. (2019) |
+| `meritvXX_pref_wpart` | Está bien que quienes tienen padres ricos salgan adelante | 1, 2, 3 | Castillo et al. (2019) |
+| `meritvXX_pref_netw` | Está bien que quienes tienen buenos contactos salgan adelante | 1, 2, 3 | Castillo et al. (2019) |
+| `merit_perc_scale` (`merit_perc_scale_vXX` en la ola 1) | Qué importa más para salir adelante: talento o esfuerzo | 1, 2, 3 | Equipo del proyecto |
+| `Q3_1`, `Q205_1`, `Q209_1` (ola 1), `Q179_1` (olas 2 y 3) | Qué debería importar más: talento o esfuerzo | 1, 2, 3 | Equipo del proyecto |
+| `Q4_1`, `Q206_1`, `Q210_1` (ola 1), `Q180_1` (olas 2 y 3) | A qué se deben los logros propios: talento o esfuerzo | 1, 2, 3 | Equipo del proyecto |
+| `sal_perc_1` | Cuánto gana el gerente de una gran empresa nacional | 1, 3 | ISSP |
+| `sal_perc_2` | Cuánto gana un obrero no calificado de una fábrica | 1, 3 | ISSP |
+| `sal_just_1` (ola 1), `Q190_1` (ola 3) | Cuánto debería ganar el gerente | 1, 3 | ISSP |
+| `sal_just_2` (ola 1), `Q190_3` (ola 3) | Cuánto debería ganar el obrero | 1, 3 | ISSP |
+| `ess01_1` | Estatus subjetivo propio | 1, 3 | No indicada |
+| `ess02_1` | Estatus subjetivo de la familia de origen | 1, 3 | No indicada |
+| `ess03_1` | Estatus subjetivo de los hijos | 1, 3 | No indicada |
+| `mani_poverty`, `mani_placebo`, `mani_desigualdad` | Preguntas de verificación del experimento | 2 | Equipo del proyecto |
+| `atencion` | Pregunta de atención | 2 | Equipo del proyecto |
+| `nb_syst_1` a `nb_syst_7` | Creencias neoliberales: desigualdad sistémica y políticas de equidad | 3 | Neoliberal Beliefs Inventory (Bay-Cheng et al., 2015) |
+| `nb_comp_1` a `nb_comp_5` | Creencias neoliberales: competencia | 3 | Neoliberal Beliefs Inventory (Bay-Cheng et al., 2015) |
+| `nb_merit_1` a `nb_merit_8` | Creencias neoliberales: mérito y esfuerzo personal | 3 | Neoliberal Beliefs Inventory (Bay-Cheng et al., 2015) |
+| `nb_gvint_1` a `nb_gvint_5` | Creencias neoliberales: intervención del Estado | 3 | Neoliberal Beliefs Inventory (Bay-Cheng et al., 2015) |
+| `benefit` | Está bien que los empresarios obtengan buenas ganancias | 3 | Equipo del proyecto |
+
+: Fuente declarada por variable, panel 2019-2020 {#tbl-fuente-panel}
+
+En la ola 1, `XX` es 01, 02 o 03, según el formato de la escala de meritocracia que vio la persona; en las olas 2 y 3, `XX` es 03. Los nombres `get_ah_1`, `get_ah_3` y `get_ah_5` corresponden a ítems distintos en la ola 1 y en las olas 2 y 3.
+
+### Módulo factorial 2020
+
+| Variable | Ítem | Olas | Fuente declarada |
+| --- | --- | --- | --- |
+| `sexo` | Sexo | 1, 2 | No indicada |
+| `edad` | Edad | 1, 2 | No indicada |
+| `educ` | Nivel educacional (diez categorías) | 1, 2 | Encuesta CEP |
+| `comuna` | Comuna de residencia | 1, 2 | No indicada |
+| `act_prin` | Actividad principal | 1, 2 | No indicada |
+| `cant_hogar` | Personas en el hogar | 1, 2 | No indicada |
+| `ingresos` | Ingresos del hogar (catorce tramos) | 1, 2 | Encuesta CEP |
+| `pos_pol` | Posición política (0 izquierda, 10 derecha) | 1 | No indicada |
+| `preg_control`, `preg_t_desig`, `preg_t_pob` | Preguntas de verificación del experimento | 1 | Equipo del proyecto |
+| `get_ah_1` | Haber accedido a una educación de calidad | 1 | Equipo del proyecto |
+| `get_ah_2` | Provenir de una familia rica o con muchos recursos | 1 | ISSP 2009 (McCall et al., 2017) |
+| `get_ah_3` | Que usted tenga un buen nivel de educación | 1 | ISSP 2009 (McCall et al., 2017) |
+| `get_ah_4` | El trabajo duro | 1 | ISSP 2009 (McCall et al., 2017) |
+| `get_ah_5` | Haber alcanzado un buen nivel de educación | 1 | Equipo del proyecto |
+| `Q5231` | Comprensión: qué es el impuesto a la renta | 1, 2 | Equipo del proyecto |
+| `check_sbruto` | Comprensión: qué es el salario bruto | 1, 2 | Equipo del proyecto |
+| `p_a_*`, `p_b_*` | Respuestas a las viñetas | 1, 2 | Equipo del proyecto |
+| `ess_ind` | Estatus subjetivo propio | 1, 2 | No indicada |
+| `familiar` | Estatus subjetivo de la familia de origen | 1, 2 | No indicada |
+| `hijos` | Estatus subjetivo de los hijos | 1, 2 | No indicada |
+| `ind_past`, `ind_futu` | Estatus subjetivo propio en el pasado y en el futuro | 1, 2 | No indicada |
+| `soc_pres`, `soc_past`, `soc_futu` | Dónde se ubica la mayoría de los chilenos, hoy, en el pasado y en el futuro | 1, 2 | No indicada |
+| `sal_perc_ger_h`, `sal_perc_obr_h` | Cuánto gana un gerente y un trabajador no especializado | 1, 2 | ISSP |
+| `sal_just_ger_h`, `sal_just_obr_h` | Cuánto debería ganar un gerente y un trabajador no especializado | 1, 2 | ISSP |
+| `sal_perc_ger_m`, `sal_perc_obr_m` | Cuánto gana una gerenta y una trabajadora no especializada | 1, 2 | ISSP |
+| `sal_just_ger_m`, `sal_just_obr_m` | Cuánto debería ganar una gerenta y una trabajadora no especializada | 1, 2 | ISSP |
+| `redist` | El Estado debe implementar políticas firmes para reducir la desigualdad | 1 | LAPOP |
+| `conf_imp1` | Confianza en cómo el gobierno gasta los impuestos | 1 | No indicada |
+| `conf_imp2` | Confianza en cómo el gobierno recauda los impuestos | 1 | No indicada |
+| `gendsal` | Impuesto a los hombres para un salario doméstico para las mujeres | 1 | No indicada |
+| `merit_perc_effort` | Quienes más se esfuerzan logran mayores recompensas | 2 | Castillo et al. (2019) |
+| `merit_perc_talent` | Quienes poseen más talento logran mayores recompensas | 2 | Castillo et al. (2019) |
+| `merit_perc_wpart` | Quienes tienen padres ricos logran salir adelante | 2 | Castillo et al. (2019) |
+| `merit_perc_netw` | Quienes tienen buenos contactos logran salir adelante | 2 | Castillo et al. (2019) |
+| `merit_pref_effort` | Quienes más se esfuerzan deberían obtener mayores recompensas | 2 | Castillo et al. (2019) |
+| `merit_pref_talent` | Quienes poseen más talento deberían obtener mayores recompensas | 2 | Castillo et al. (2019) |
+| `merit_pref_wpart` | Está bien que quienes tienen padres ricos salgan adelante | 2 | Castillo et al. (2019) |
+| `merit_pref_netw` | Está bien que quienes tienen buenos contactos salgan adelante | 2 | Castillo et al. (2019) |
+| `atrib_pob_1` a `atrib_pob_5` | Causas de la pobreza: falta de habilidad, mala suerte, falta de esfuerzo, sistema económico y sistema educativo | 2 | No indicada |
+| `atrib_riq_1` a `atrib_riq_5` | Causas de la riqueza: talento, suerte, trabajo duro, sistema económico y sistema educativo | 2 | No indicada |
+
+: Fuente declarada por variable, módulo factorial 2020 {#tbl-fuente-factorial}

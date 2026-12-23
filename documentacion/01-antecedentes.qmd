@@ -21,7 +21,7 @@ El proyecto se formuló en 2016 desde el Instituto de Sociología de la Pontific
 
 El panel 2019-2020 se levantó en tres olas y el módulo factorial 2020 en dos:
 
-| Levantamiento | Ola | Fechas | N |
+| Estudio | Ola | Fechas | N |
 |---|---|---|---|
 | **Panel 2019-2020 (Estudio 3)** | 1: línea base | 25 nov 2019 - 8 ene 2020 | 2.087 |
 |  | 2: experimento de información | 20 ene - 2 feb 2020 | 1.745 |
@@ -29,7 +29,7 @@ El panel 2019-2020 se levantó en tres olas y el módulo factorial 2020 en dos:
 | **Módulo factorial 2020** | 1: experimento de información y viñetas | 3 - 26 sep 2020 | 1.774 |
 |  | 2: viñetas, meritocracia y atribuciones | 2 - 19 oct 2020 | 1.234 |
 
-: Olas de los levantamientos principales {#tbl-levantamientos}
+: Olas de los estudios principales {#tbl-levantamientos}
 
 ::: {style="font-size: 0.8em; color: #666;"}
 Nota: las fechas corresponden a la primera y la última respuesta registradas en cada base, sin contar los registros de prueba. N corresponde a los casos válidos.

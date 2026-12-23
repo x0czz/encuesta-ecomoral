@@ -34,7 +34,7 @@ show_cb <- function(sheet) {
 
 El libro de códigos describe cada variable de las bases procesadas de la Encuesta Economía Moral. Para cada variable indica su nombre, su etiqueta (el texto de la pregunta), su tipo, sus categorías de respuesta, el número de casos válidos y el porcentaje de casos perdidos.
 
-El libro completo está disponible en Excel, en la raíz del repositorio: [`Libro_de_codigos_Encuesta_Economia_Moral.xlsx`](https://github.com/x0czz/encuesta-ecomoral/raw/main/Libro_de_codigos_Encuesta_Economia_Moral.xlsx). Tiene una pestaña de índice, una pestaña por base y una pestaña con los atributos de las 120 viñetas del módulo factorial.
+El libro completo se puede descargar en Excel: [Libro de códigos (Excel)](https://github.com/x0czz/encuesta-ecomoral/raw/main/Libro_de_codigos_Encuesta_Economia_Moral.xlsx). Tiene una pestaña de índice, una pestaña por base y una pestaña con los atributos de las 120 viñetas del módulo factorial.
 
 ## Instrucciones
 
