@@ -11,17 +11,7 @@ Este capítulo describe las bases de datos de la Encuesta Economía Moral: qué 
 
 ## Acceso
 
-Las cinco bases procesadas del panel 2019-2020 se pueden descargar en tres formatos: `.dta` (Stata), `.RData` (R) y `.sav` (SPSS). También están disponibles en la plataforma Zenodo: <https://zenodo.org/records/25701583>. Las bases del módulo factorial 2020 se describen en este capítulo, pero no se incluyen en la descarga.
-
-| N.º | Base | Contenido | Stata | R | SPSS |
-| --- | --- | --- | --- | --- | --- |
-| 1 | `db_proc_e3_w01` | Ola 1 | [.dta](https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/db_proc_e3_w01.dta) | [.RData](https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/db_proc_e3_w01.RData) | [.sav](https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/db_proc_e3_w01.sav) |
-| 2 | `db_proc_e3_w02` | Ola 2 | [.dta](https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/db_proc_e3_w02.dta) | [.RData](https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/db_proc_e3_w02.RData) | [.sav](https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/db_proc_e3_w02.sav) |
-| 3 | `db_proc_e3_w03` | Ola 3 | [.dta](https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/db_proc_e3_w03.dta) | [.RData](https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/db_proc_e3_w03.RData) | [.sav](https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/db_proc_e3_w03.sav) |
-| 4 | `ecomoral_e3_wide` | Olas 1, 2 y 3, formato ancho | [.dta](https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/ecomoral_e3_wide.dta) | [.RData](https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/ecomoral_e3_wide.RData) | [.sav](https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/ecomoral_e3_wide.sav) |
-| 5 | `ecomoral_e3_long` | Olas 1, 2 y 3, formato largo | [.dta](https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/ecomoral_e3_long.dta) | [.RData](https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/ecomoral_e3_long.RData) | [.sav](https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/ecomoral_e3_long.sav) |
-
-: Descarga de las bases del panel 2019-2020 {#tbl-descarga-panel}
+Las cinco bases procesadas del panel 2019-2020 se descargan desde [Zenodo](https://zenodo.org/records/25701583), en tres formatos: `.dta` (Stata), `.RData` (R) y `.sav` (SPSS). Las bases del módulo factorial 2020 se describen en este capítulo, pero no se incluyen en la descarga.
 
 Las bases publicadas están procesadas y anonimizadas. Cada persona tiene su propio identificador anónimo (`id`), que es el mismo en todas las olas y en ambos estudios: una persona que respondió el panel y el módulo factorial tiene el mismo `id` en las dos bases.
 
