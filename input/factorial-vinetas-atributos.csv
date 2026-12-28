@@ -1,4 +1,4 @@
-vig_id,mazo,posicion,sexo,apellido_origen,campo_apellido,edad_tramo,campo_edad,dependencia_colegio,educacion,hijos,educacion_madre,sueldo_bruto
+vig_id,deck,posicion,sexo,apellido_origen,campo_apellido,edad_tramo,campo_edad,dependencia_colegio,educacion,hijos,educacion_madre,sueldo_bruto
 11,1,1,Hombre,Vasco-castellano,Vasco-Castellano1,45,45a,Municipal,Básica,2,Técnico-profesional,1200000
 12,1,2,Hombre,Español común,Espanol1,55,55a,Municipal,Universitaria,1,Básica,2500000
 13,1,3,Mujer,Vasco-castellano,Vasco-Castellano2,55,55b,Privado,Básica,0,Universitaria,655000

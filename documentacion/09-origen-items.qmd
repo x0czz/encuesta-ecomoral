@@ -18,15 +18,21 @@ Las baterías de meritocracia fueron propias del proyecto. Las de desigualdad y 
 | Salarios percibidos y justos | ISSP | Ocupaciones del ISSP: gerente de una gran empresa nacional y obrero no calificado de una fábrica. La factorial pregunta por separado por hombres y mujeres |
 | Creencias neoliberales | Neoliberal Beliefs Inventory (Bay-Cheng et al., 2015) | Traducida y adaptada por el equipo; por ejemplo, los ítems sobre acción afirmativa se presentan con una introducción sobre "políticas de equidad". Se agrega un ítem sobre ganancias de los empresarios |
 | Redistribución | LAPOP | Texto del ítem de LAPOP: "El Estado chileno debe implementar políticas firmes para reducir la desigualdad de ingresos entre ricos y pobres" |
-| Estatus subjetivo, atribuciones de la pobreza y la riqueza, confianza en el uso de impuestos | Fuente no indicada en los archivos | — |
+| Estatus subjetivo | ELSOC [@coes_elsoc_manual], que extiende la pregunta de posición social del ISSP 2009 [@issp_2009]\* | Las tres preguntas (posición propia, de la familia de origen y de los hijos) y la escala de 0 a 10 coinciden con ELSOC; el ISSP incluye las dos primeras, en una escala de 1 a 10. Para las preguntas sobre el pasado, el futuro y la mayoría de los chilenos (solo en la factorial) no se encontró una fuente |
+| Atribuciones de la pobreza y la riqueza | International Social Justice Project, ISJP 1991 y 1996 [@kluegel_social_1995; @kreidl_perceptions_2000]\* | Se usan cuatro de los siete factores del ISJP para la pobreza (falta de habilidad, mala suerte, falta de esfuerzo, sistema económico) y cuatro para la riqueza (talento, suerte, trabajo duro, sistema económico). El sistema educativo no está en el ISJP. La escala va de "Siempre" a "Nunca", en lugar de "Muy a menudo" a "Nunca" |
+| Confianza en el uso de impuestos | Pregunta de confianza en el gobierno de la encuesta ANES [@anes_trust]\* | La pregunta original es sobre la confianza en que el gobierno hace lo correcto; aquí se refiere a cómo gasta y a cómo recauda los impuestos |
 | Educación e ingresos del hogar | Categorías de la Encuesta CEP | La educación tiene diez categorías y los ingresos, catorce tramos |
 | Preguntas de verificación y de comprensión | Equipo del proyecto | — |
 
 : Origen y adaptación de las baterías {#tbl-origen}
 
+::: {style="font-size: 0.8em; color: #666;"}
+\* Los archivos del proyecto no declaran la fuente de estas baterías. El origen se identificó al comparar el fraseo de las preguntas con el de encuestas anteriores.
+:::
+
 ## Fuente por variable
 
-Las tablas siguientes indican, variable por variable, la fuente declarada de cada ítem. No incluyen las variables técnicas de las bases (fechas, tiempos en pantalla y orden de presentación). "No indicada" significa que los archivos del proyecto no declaran una fuente para ese ítem.
+Las tablas siguientes indican, variable por variable, la fuente declarada de cada ítem. No incluyen las variables técnicas de las bases (fechas, tiempos en pantalla y orden de presentación). "No indicada" significa que los archivos del proyecto no declaran una fuente para ese ítem. El asterisco (\*) marca las fuentes que los archivos no declaran y que se identificaron por el fraseo de la pregunta.
 
 ### Panel 2019-2020
 
@@ -72,9 +78,9 @@ Las tablas siguientes indican, variable por variable, la fuente declarada de cad
 | `sal_perc_2` | Cuánto gana un obrero no calificado de una fábrica | 1, 3 | ISSP |
 | `sal_just_1` (ola 1), `Q190_1` (ola 3) | Cuánto debería ganar el gerente | 1, 3 | ISSP |
 | `sal_just_2` (ola 1), `Q190_3` (ola 3) | Cuánto debería ganar el obrero | 1, 3 | ISSP |
-| `ess01_1` | Estatus subjetivo propio | 1, 3 | No indicada |
-| `ess02_1` | Estatus subjetivo de la familia de origen | 1, 3 | No indicada |
-| `ess03_1` | Estatus subjetivo de los hijos | 1, 3 | No indicada |
+| `ess01_1` | Estatus subjetivo propio | 1, 3 | ELSOC, basada en ISSP 2009\* |
+| `ess02_1` | Estatus subjetivo de la familia de origen | 1, 3 | ELSOC, basada en ISSP 2009\* |
+| `ess03_1` | Estatus subjetivo de los hijos | 1, 3 | ELSOC\* |
 | `mani_poverty`, `mani_placebo`, `mani_desigualdad` | Preguntas de verificación del experimento | 2 | Equipo del proyecto |
 | `atencion` | Pregunta de atención | 2 | Equipo del proyecto |
 | `nb_syst_1` a `nb_syst_7` | Creencias neoliberales: desigualdad sistémica y políticas de equidad | 3 | Neoliberal Beliefs Inventory (Bay-Cheng et al., 2015) |
@@ -108,9 +114,9 @@ En la ola 1, `XX` es 01, 02 o 03, según el formato de la escala de meritocracia
 | `Q5231` | Comprensión: qué es el impuesto a la renta | 1, 2 | Equipo del proyecto |
 | `check_sbruto` | Comprensión: qué es el salario bruto | 1, 2 | Equipo del proyecto |
 | `p_a_*`, `p_b_*` | Respuestas a las viñetas | 1, 2 | Equipo del proyecto |
-| `ess_ind` | Estatus subjetivo propio | 1, 2 | No indicada |
-| `familiar` | Estatus subjetivo de la familia de origen | 1, 2 | No indicada |
-| `hijos` | Estatus subjetivo de los hijos | 1, 2 | No indicada |
+| `ess_ind` | Estatus subjetivo propio | 1, 2 | ELSOC, basada en ISSP 2009\* |
+| `familiar` | Estatus subjetivo de la familia de origen | 1, 2 | ELSOC, basada en ISSP 2009\* |
+| `hijos` | Estatus subjetivo de los hijos | 1, 2 | ELSOC\* |
 | `ind_past`, `ind_futu` | Estatus subjetivo propio en el pasado y en el futuro | 1, 2 | No indicada |
 | `soc_pres`, `soc_past`, `soc_futu` | Dónde se ubica la mayoría de los chilenos, hoy, en el pasado y en el futuro | 1, 2 | No indicada |
 | `sal_perc_ger_h`, `sal_perc_obr_h` | Cuánto gana un gerente y un trabajador no especializado | 1, 2 | ISSP |
@@ -118,8 +124,8 @@ En la ola 1, `XX` es 01, 02 o 03, según el formato de la escala de meritocracia
 | `sal_perc_ger_m`, `sal_perc_obr_m` | Cuánto gana una gerenta y una trabajadora no especializada | 1, 2 | ISSP |
 | `sal_just_ger_m`, `sal_just_obr_m` | Cuánto debería ganar una gerenta y una trabajadora no especializada | 1, 2 | ISSP |
 | `redist` | El Estado debe implementar políticas firmes para reducir la desigualdad | 1 | LAPOP |
-| `conf_imp1` | Confianza en cómo el gobierno gasta los impuestos | 1 | No indicada |
-| `conf_imp2` | Confianza en cómo el gobierno recauda los impuestos | 1 | No indicada |
+| `conf_imp1` | Confianza en cómo el gobierno gasta los impuestos | 1 | ANES, adaptada\* |
+| `conf_imp2` | Confianza en cómo el gobierno recauda los impuestos | 1 | ANES, adaptada\* |
 | `gendsal` | Impuesto a los hombres para un salario doméstico para las mujeres | 1 | No indicada |
 | `merit_perc_effort` | Quienes más se esfuerzan logran mayores recompensas | 2 | Castillo et al. (2019) |
 | `merit_perc_talent` | Quienes poseen más talento logran mayores recompensas | 2 | Castillo et al. (2019) |
@@ -129,7 +135,7 @@ En la ola 1, `XX` es 01, 02 o 03, según el formato de la escala de meritocracia
 | `merit_pref_talent` | Quienes poseen más talento deberían obtener mayores recompensas | 2 | Castillo et al. (2019) |
 | `merit_pref_wpart` | Está bien que quienes tienen padres ricos salgan adelante | 2 | Castillo et al. (2019) |
 | `merit_pref_netw` | Está bien que quienes tienen buenos contactos salgan adelante | 2 | Castillo et al. (2019) |
-| `atrib_pob_1` a `atrib_pob_5` | Causas de la pobreza: falta de habilidad, mala suerte, falta de esfuerzo, sistema económico y sistema educativo | 2 | No indicada |
-| `atrib_riq_1` a `atrib_riq_5` | Causas de la riqueza: talento, suerte, trabajo duro, sistema económico y sistema educativo | 2 | No indicada |
+| `atrib_pob_1` a `atrib_pob_5` | Causas de la pobreza: falta de habilidad, mala suerte, falta de esfuerzo, sistema económico y sistema educativo | 2 | ISJP, salvo sistema educativo\* |
+| `atrib_riq_1` a `atrib_riq_5` | Causas de la riqueza: talento, suerte, trabajo duro, sistema económico y sistema educativo | 2 | ISJP, salvo sistema educativo\* |
 
 : Fuente declarada por variable, módulo factorial 2020 {#tbl-fuente-factorial}

@@ -33,4 +33,4 @@ El Módulo factorial 2020 repitió el mismo diseño en una muestra aparte. Aplic
 
 Ambos estudios compartieron el experimento de información, pero cada uno tuvo su propia muestra, por lo que sus datos se deben analizar por separado. Antes de ellos, el proyecto aplicó siete pilotos entre 2018 y 2020 para probar los cuestionarios y los experimentos.
 
-Este manual se organiza en los siguientes capítulos: antecedentes del proyecto, diseño de la encuesta, instrumento, implementación, ética, bases de datos, libro de códigos, ítems del cuestionario, origen de los ítems, apéndice y ficha técnica.
+Este manual se organiza en los siguientes capítulos: antecedentes del proyecto, diseño del estudio, instrumentos, implementación, ética, bases de datos, libro de códigos, ítems del cuestionario, origen de los ítems, apéndice y ficha técnica.

@@ -5,7 +5,7 @@ format:
     css: justify.css
 ---
 
-# Diseño de encuesta {#sec-diseno}
+# Diseño del estudio {#sec-diseno}
 
 La Encuesta Economía Moral tuvo un diseño longitudinal: en cada estudio, las mismas personas respondieron el cuestionario en varias olas, tres en el panel 2019-2020 y dos en el módulo factorial 2020. Los cuestionarios fueron web y autoaplicados, y el equipo del proyecto los programó en [Qualtrics](https://www.qualtrics.com); [Netquest](https://www.netquest.com) invitó a sus panelistas a responder mediante un enlace y no participó en la programación. Este capítulo describe primero lo que comparten ambos estudios y luego el diseño de cada uno.
 
@@ -31,7 +31,7 @@ El panel 2019-2020 tuvo tres olas organizadas en torno al experimento de informa
 
 ### Experimentos
 
-El panel incluyó el experimento de información (ola 2) y un experimento con tres formatos de la escala de meritocracia (ola 1). Ambos se describen en detalle en el capítulo Instrumento (ver [Componentes experimentales del panel](03-instrumento.qmd#sec-exp-panel)).
+El panel incluyó el experimento de información (ola 2) y un experimento con tres formatos de la escala de meritocracia (ola 1). Ambos se describen en detalle en el capítulo Instrumentos (ver [Componentes experimentales del panel](03-instrumento.qmd#sec-exp-panel)).
 
 ### Muestra y cobertura
 
@@ -74,13 +74,13 @@ El módulo factorial aplicó el mismo experimento de información del panel en u
 
 ### Experimentos
 
-El módulo factorial incluyó el experimento de información (ola 1), el experimento de viñetas (olas 1 y 2) y un orden aleatorio de las preguntas de salarios de hombres y de mujeres (olas 1 y 2). Se describen en detalle en el capítulo Instrumento (ver [Componentes experimentales del módulo factorial](03-instrumento.qmd#sec-exp-factorial)).
+El módulo factorial incluyó el experimento de información (ola 1), el experimento de viñetas (olas 1 y 2) y un orden aleatorio de las preguntas de salarios de hombres y de mujeres (olas 1 y 2). Se describen en detalle en el capítulo Instrumentos (ver [Componentes experimentales del módulo factorial](03-instrumento.qmd#sec-exp-factorial)).
 
 ### Viñetas y decks
 
 Una viñeta es una descripción breve de una persona ficticia, por ejemplo: "La señora Lienlaf tiene 35 años, estudió en un colegio subvencionado y completó estudios de postgrado. Tiene cinco hijos y su madre completó la enseñanza básica. Actualmente recibe un sueldo bruto mensual de $2.500.000 pesos". Después de leerla, el encuestado indicaba cuánto creía que esa persona pagaba en impuesto a la renta y cuánto debería pagar.
 
-Las viñetas variaron en ocho características: sexo, origen del apellido, edad, tipo de colegio, nivel educacional, número de hijos, educación de la madre y sueldo. Al combinarlas se construyeron 120 viñetas distintas. Se agruparon en 10 decks de 12 viñetas, y a cada persona se le asignó un deck al azar (variable `mazo` en las bases). Así, cada encuestado evaluó 12 viñetas, y entre todos se cubrieron las 120. En la ola 2 el deck se volvió a sortear, por lo que la mayoría evaluó viñetas distintas en cada ola.
+Las viñetas variaron en ocho características: sexo, origen del apellido, edad, tipo de colegio, nivel educacional, número de hijos, educación de la madre y sueldo. Al combinarlas se construyeron 120 viñetas distintas. Se agruparon en 10 decks de 12 viñetas, y a cada persona se le asignó un deck al azar (variable `deck` en las bases). Así, cada encuestado evaluó 12 viñetas, y entre todos se cubrieron las 120. En la ola 2 el deck se volvió a sortear, por lo que la mayoría evaluó viñetas distintas en cada ola.
 
 ### Muestra y cobertura
 

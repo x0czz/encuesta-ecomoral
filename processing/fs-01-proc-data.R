@@ -10,7 +10,7 @@
 #      encuesta. Si un panelista respondió más de una vez, conserva su
 #      primera respuesta completa.
 #   4. Elimina datos personales y metadatos de Qualtrics.
-#   5. Crea variables de diseño: grupo experimental (ola 1) y mazo de
+#   5. Crea variables de diseño: grupo experimental (ola 1) y deck de
 #      viñetas asignado (ambas olas).
 #   6. Convierte las respuestas a las viñetas (texto con "$" y puntos) a
 #      números.
@@ -71,17 +71,17 @@ proc_wave <- function(file) {
     var_label(df[[v]]) <- lab
   }
 
-  # Mazo asignado: se deduce de las viñetas respondidas, usando la tabla de
-  # atributos (input/factorial-vinetas-atributos.csv: vig_id -> mazo)
+  # Deck asignado: se deduce de las viñetas respondidas, usando la tabla de
+  # atributos (input/factorial-vinetas-atributos.csv: vig_id -> deck)
   pa <- grep("^p_a_[0-9]+$", names(df), value = TRUE)
   answered <- !is.na(as.matrix(df[pa])) | !is.na(as.matrix(df[sub("p_a_", "p_b_", pa)]))
-  mazo_by_code <- setNames(vig_attr$mazo, vig_attr$vig_id)
+  deck_by_code <- setNames(vig_attr$deck, vig_attr$vig_id)
   codes <- sub("p_a_", "", pa)
-  df$mazo <- apply(answered, 1, function(r) {
-    m <- unique(mazo_by_code[codes[r]])
+  df$deck <- apply(answered, 1, function(r) {
+    m <- unique(deck_by_code[codes[r]])
     if (length(m) == 1) as.integer(m) else NA_integer_
   })
-  var_label(df$mazo) <- "Mazo de 12 viñetas asignado al azar (1-10)"
+  var_label(df$deck) <- "Deck de 12 viñetas asignado al azar (1-10)"
   df$n_vinetas <- rowSums(answered)
   var_label(df$n_vinetas) <- "Número de viñetas respondidas (de 12)"
   df
@@ -99,7 +99,7 @@ w01$tratamiento <- labelled(w01$tratamiento,
                             c("Control (cigarrillos)" = 1, "Pobreza" = 2, "Desigualdad" = 3),
                             label = "Grupo experimental (asignación aleatoria)")
 
-# Ola 2: viñetas (nuevo mazo al azar), meritocracia y atribuciones ----------------
+# Ola 2: viñetas (nuevo deck al azar), meritocracia y atribuciones ----------------
 w02 <- proc_wave(file.path(orig, "factorial_ola2.sav"))
 
 # Quitar variables de flujo y cuotas de Qualtrics --------------------------------

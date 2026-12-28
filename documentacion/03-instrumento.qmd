@@ -5,9 +5,9 @@ format:
     css: justify.css
 ---
 
-# Instrumento {#sec-instrumento}
+# Instrumentos {#sec-instrumento}
 
-El instrumento de la Encuesta Economía Moral fue un cuestionario web autoaplicado, programado por el equipo del proyecto en Qualtrics. Todas las olas siguieron la misma secuencia: consentimiento informado, preguntas de cuota (sexo, edad y educación), módulos temáticos y experimentos, y preguntas sociodemográficas. El cuestionario combinó ítems diseñados por el equipo con baterías adaptadas de encuestas internacionales; el capítulo [Origen de los ítems](09-origen-items.qmd) detalla la fuente de cada batería.
+Los instrumentos de la Encuesta Economía Moral fueron cuestionarios web autoaplicados, programados por el equipo del proyecto en Qualtrics. Todas las olas siguieron la misma secuencia: consentimiento informado, preguntas de cuota (sexo, edad y educación), módulos temáticos y experimentos, y preguntas sociodemográficas. El cuestionario combinó ítems diseñados por el equipo con baterías adaptadas de encuestas internacionales; el capítulo [Origen de los ítems](09-origen-items.qmd) detalla la fuente de cada batería.
 
 ## Componentes principales
 
@@ -125,4 +125,4 @@ Una viñeta es una descripción breve de una persona ficticia. Por ejemplo: "La 
 
 : Características de las viñetas {#tbl-vinetas}
 
-Con estas características se construyeron 120 viñetas, agrupadas en 10 decks de 12. A cada persona se le asignó un deck al azar (variable `mazo` en las bases), de modo que evaluó 12 viñetas y entre todos se cubrieron las 120. Las dos olas usaron las mismas 120 viñetas, pero el deck se volvió a sortear en la ola 2. Antes de las viñetas, el cuestionario explicaba qué era el impuesto a la renta y en qué se diferenciaba de otros descuentos del sueldo.
+Con estas características se construyeron 120 viñetas, agrupadas en 10 decks de 12. A cada persona se le asignó un deck al azar (variable `deck` en las bases), de modo que evaluó 12 viñetas y entre todos se cubrieron las 120. Las dos olas usaron las mismas 120 viñetas, pero el deck se volvió a sortear en la ola 2. Antes de las viñetas, el cuestionario explicaba qué era el impuesto a la renta y en qué se diferenciaba de otros descuentos del sueldo.

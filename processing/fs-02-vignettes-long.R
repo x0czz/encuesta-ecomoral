@@ -26,9 +26,9 @@ vig_attr <- read.csv("input/factorial-vinetas-atributos.csv",
 
 to_long <- function(df, ola) {
   df %>%
-    select(id, mazo, matches("^p_[ab]_[0-9]+$")) %>%
+    select(id, deck, matches("^p_[ab]_[0-9]+$")) %>%
     zap_labels() %>%
-    pivot_longer(-c(id, mazo),
+    pivot_longer(-c(id, deck),
                  names_to = c("pregunta", "vig_id"),
                  names_pattern = "^p_([ab])_([0-9]+)$",
                  values_to = "valor") %>%
@@ -39,19 +39,19 @@ to_long <- function(df, ola) {
 }
 
 fs_long <- bind_rows(to_long(db_proc_fs_w01, 1L), to_long(db_proc_fs_w02, 2L)) %>%
-  select(-mazo) %>%
+  select(-deck) %>%
   left_join(vig_attr %>% select(-campo_apellido, -campo_edad), by = "vig_id") %>%
   left_join(db_proc_fs_w01 %>% select(id, tratamiento) %>% zap_labels(), by = "id") %>%
-  arrange(id, ola, mazo, posicion)
+  arrange(id, ola, deck, posicion)
 
 var_label(fs_long) <- list(
   id = "Identificador anónimo del encuestado",
   ola = "Ola de la encuesta factorial",
-  vig_id = "Código de la viñeta (<mazo><posición>)",
+  vig_id = "Código de la viñeta (<deck><posición>)",
   imp_percibido = "Impuesto a la renta que cree que paga la persona descrita (pesos)",
   imp_justo = "Impuesto a la renta que cree que debería pagar la persona descrita (pesos)",
-  mazo = "Mazo de viñetas (1-10)",
-  posicion = "Posición de la viñeta dentro del mazo (1-12)",
+  deck = "Deck de viñetas (1-10)",
+  posicion = "Posición de la viñeta dentro del deck (1-12)",
   sexo = "Viñeta: sexo",
   apellido_origen = "Viñeta: origen del apellido",
   edad_tramo = "Viñeta: edad (35, 45 o 55 años, +-2 al azar)",

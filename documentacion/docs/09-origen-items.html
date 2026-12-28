@@ -26,7 +26,27 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -137,13 +157,13 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./02-diseno-encuesta.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Diseño de encuesta</span></span></a>
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Diseño del estudio</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./03-instrumento.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Instrumento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Instrumentos</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -291,9 +311,19 @@ Tabla&nbsp;9.1: Origen y adaptación de las baterías
 <td>Texto del ítem de LAPOP: “El Estado chileno debe implementar políticas firmes para reducir la desigualdad de ingresos entre ricos y pobres”</td>
 </tr>
 <tr class="even">
-<td>Estatus subjetivo, atribuciones de la pobreza y la riqueza, confianza en el uso de impuestos</td>
-<td>Fuente no indicada en los archivos</td>
-<td>—</td>
+<td>Estatus subjetivo</td>
+<td>ELSOC <span class="citation" data-cites="coes_elsoc_manual">(<a href="#ref-coes_elsoc_manual" role="doc-biblioref">ELSOC Team, s.&nbsp;f.</a>)</span>, que extiende la pregunta de posición social del ISSP 2009 <span class="citation" data-cites="issp_2009">(<a href="#ref-issp_2009" role="doc-biblioref">ISSP Research Group, 2017</a>)</span>*</td>
+<td>Las tres preguntas (posición propia, de la familia de origen y de los hijos) y la escala de 0 a 10 coinciden con ELSOC; el ISSP incluye las dos primeras, en una escala de 1 a 10. Para las preguntas sobre el pasado, el futuro y la mayoría de los chilenos (solo en la factorial) no se encontró una fuente</td>
+</tr>
+<tr class="odd">
+<td>Atribuciones de la pobreza y la riqueza</td>
+<td>International Social Justice Project, ISJP 1991 y 1996 <span class="citation" data-cites="kluegel_social_1995 kreidl_perceptions_2000">(<a href="#ref-kluegel_social_1995" role="doc-biblioref">Kluegel et&nbsp;al., 1995</a>; <a href="#ref-kreidl_perceptions_2000" role="doc-biblioref">Kreidl, 2000</a>)</span>*</td>
+<td>Se usan cuatro de los siete factores del ISJP para la pobreza (falta de habilidad, mala suerte, falta de esfuerzo, sistema económico) y cuatro para la riqueza (talento, suerte, trabajo duro, sistema económico). El sistema educativo no está en el ISJP. La escala va de “Siempre” a “Nunca”, en lugar de “Muy a menudo” a “Nunca”</td>
+</tr>
+<tr class="even">
+<td>Confianza en el uso de impuestos</td>
+<td>Pregunta de confianza en el gobierno de la encuesta ANES <span class="citation" data-cites="anes_trust">(<a href="#ref-anes_trust" role="doc-biblioref">American National Election Studies, s.&nbsp;f.</a>)</span>*</td>
+<td>La pregunta original es sobre la confianza en que el gobierno hace lo correcto; aquí se refiere a cómo gasta y a cómo recauda los impuestos</td>
 </tr>
 <tr class="odd">
 <td>Educación e ingresos del hogar</td>
@@ -310,9 +340,12 @@ Tabla&nbsp;9.1: Origen y adaptación de las baterías
 </div>
 </figure>
 </div>
+<div style="font-size: 0.8em; color: #666;">
+<p>* Los archivos del proyecto no declaran la fuente de estas baterías. El origen se identificó al comparar el fraseo de las preguntas con el de encuestas anteriores.</p>
+</div>
 <section id="fuente-por-variable" class="level2">
 <h2 class="anchored" data-anchor-id="fuente-por-variable">Fuente por variable</h2>
-<p>Las tablas siguientes indican, variable por variable, la fuente declarada de cada ítem. No incluyen las variables técnicas de las bases (fechas, tiempos en pantalla y orden de presentación). “No indicada” significa que los archivos del proyecto no declaran una fuente para ese ítem.</p>
+<p>Las tablas siguientes indican, variable por variable, la fuente declarada de cada ítem. No incluyen las variables técnicas de las bases (fechas, tiempos en pantalla y orden de presentación). “No indicada” significa que los archivos del proyecto no declaran una fuente para ese ítem. El asterisco (*) marca las fuentes que los archivos no declaran y que se identificaron por el fraseo de la pregunta.</p>
 <section id="panel-2019-2020" class="level3">
 <h3 class="anchored" data-anchor-id="panel-2019-2020">Panel 2019-2020</h3>
 <div id="tbl-fuente-panel" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -581,19 +614,19 @@ Tabla&nbsp;9.2: Fuente declarada por variable, panel 2019-2020
 <td><code>ess01_1</code></td>
 <td>Estatus subjetivo propio</td>
 <td>1, 3</td>
-<td>No indicada</td>
+<td>ELSOC, basada en ISSP 2009*</td>
 </tr>
 <tr class="even">
 <td><code>ess02_1</code></td>
 <td>Estatus subjetivo de la familia de origen</td>
 <td>1, 3</td>
-<td>No indicada</td>
+<td>ELSOC, basada en ISSP 2009*</td>
 </tr>
 <tr class="odd">
 <td><code>ess03_1</code></td>
 <td>Estatus subjetivo de los hijos</td>
 <td>1, 3</td>
-<td>No indicada</td>
+<td>ELSOC*</td>
 </tr>
 <tr class="even">
 <td><code>mani_poverty</code>, <code>mani_placebo</code>, <code>mani_desigualdad</code></td>
@@ -774,19 +807,19 @@ Tabla&nbsp;9.3: Fuente declarada por variable, módulo factorial 2020
 <td><code>ess_ind</code></td>
 <td>Estatus subjetivo propio</td>
 <td>1, 2</td>
-<td>No indicada</td>
+<td>ELSOC, basada en ISSP 2009*</td>
 </tr>
 <tr class="odd">
 <td><code>familiar</code></td>
 <td>Estatus subjetivo de la familia de origen</td>
 <td>1, 2</td>
-<td>No indicada</td>
+<td>ELSOC, basada en ISSP 2009*</td>
 </tr>
 <tr class="even">
 <td><code>hijos</code></td>
 <td>Estatus subjetivo de los hijos</td>
 <td>1, 2</td>
-<td>No indicada</td>
+<td>ELSOC*</td>
 </tr>
 <tr class="odd">
 <td><code>ind_past</code>, <code>ind_futu</code></td>
@@ -834,13 +867,13 @@ Tabla&nbsp;9.3: Fuente declarada por variable, módulo factorial 2020
 <td><code>conf_imp1</code></td>
 <td>Confianza en cómo el gobierno gasta los impuestos</td>
 <td>1</td>
-<td>No indicada</td>
+<td>ANES, adaptada*</td>
 </tr>
 <tr class="odd">
 <td><code>conf_imp2</code></td>
 <td>Confianza en cómo el gobierno recauda los impuestos</td>
 <td>1</td>
-<td>No indicada</td>
+<td>ANES, adaptada*</td>
 </tr>
 <tr class="even">
 <td><code>gendsal</code></td>
@@ -900,13 +933,13 @@ Tabla&nbsp;9.3: Fuente declarada por variable, módulo factorial 2020
 <td><code>atrib_pob_1</code> a <code>atrib_pob_5</code></td>
 <td>Causas de la pobreza: falta de habilidad, mala suerte, falta de esfuerzo, sistema económico y sistema educativo</td>
 <td>2</td>
-<td>No indicada</td>
+<td>ISJP, salvo sistema educativo*</td>
 </tr>
 <tr class="even">
 <td><code>atrib_riq_1</code> a <code>atrib_riq_5</code></td>
 <td>Causas de la riqueza: talento, suerte, trabajo duro, sistema económico y sistema educativo</td>
 <td>2</td>
-<td>No indicada</td>
+<td>ISJP, salvo sistema educativo*</td>
 </tr>
 </tbody>
 </table>
@@ -915,6 +948,23 @@ Tabla&nbsp;9.3: Fuente declarada por variable, módulo factorial 2020
 </div>
 
 
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-anes_trust" class="csl-entry" role="listitem">
+American National Election Studies. (s.&nbsp;f.). Cumulative Data File, 1948-1998: <span>Trust</span> in government. Recuperado de <a href="https://public.websites.umich.edu/~wmebane/gov317/anes_cdf_var/node462.html">https://public.websites.umich.edu/~wmebane/gov317/anes_cdf_var/node462.html</a>
+</div>
+<div id="ref-coes_elsoc_manual" class="csl-entry" role="listitem">
+ELSOC Team. (s.&nbsp;f.). Methodological Manual <span>ELSOC</span> 2016-2021. Centro de Estudios de Conflicto y Cohesión Social (COES). Recuperado de <a href="https://methodological-manual-elsoc.netlify.app/inequality-and-legitimacy-module">https://methodological-manual-elsoc.netlify.app/inequality-and-legitimacy-module</a>
+</div>
+<div id="ref-issp_2009" class="csl-entry" role="listitem">
+ISSP Research Group. (2017). International Social Survey Programme: Social Inequality <span>IV</span> - <span>ISSP</span> 2009 (<span>ZA5400</span>). GESIS Data Archive.
+</div>
+<div id="ref-kluegel_social_1995" class="csl-entry" role="listitem">
+Kluegel, J. R., Mason, D. S., &amp; Wegener, B. (Eds.). (1995). <em>Social Justice and Political Change: <span>Public</span> Opinion in Capitalist and Post-Communist States</em>. New York: Aldine de Gruyter. <a href="https://doi.org/10.1515/9783110868944">https://doi.org/10.1515/9783110868944</a>
+</div>
+<div id="ref-kreidl_perceptions_2000" class="csl-entry" role="listitem">
+Kreidl, M. (2000). Perceptions of Poverty and Wealth in <span>Western</span> and Post-Communist Countries. <em>Social Justice Research</em>, <em>13</em>(2), 151-176. <a href="https://doi.org/10.1023/A:1007597807110">https://doi.org/10.1023/A:1007597807110</a>
+</div>
+</div>
 </section>
 </section>
 

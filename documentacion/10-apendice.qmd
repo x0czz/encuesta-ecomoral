@@ -92,12 +92,12 @@ Verificación: "Entre el año 2003 y el año 2017, el consumo de cigarrillo en C
 
 ## Módulo factorial 2020: viñetas {#sec-tabla-vinetas}
 
-Atributos de las 120 viñetas (`input/factorial-vinetas-atributos.csv`; también en la pestaña `atributos_vinetas` del libro de códigos en Excel). La columna Viñeta (`vig_id`) corresponde al sufijo de las variables `p_a_*` y `p_b_*`, y la columna Deck indica en cuál de los 10 decks está cada viñeta (variable `mazo` en las bases).
+Atributos de las 120 viñetas (`input/factorial-vinetas-atributos.csv`; también en la pestaña `atributos_vinetas` del libro de códigos en Excel). La columna Viñeta (`vig_id`) corresponde al sufijo de las variables `p_a_*` y `p_b_*`, y la columna Deck indica en cuál de los 10 decks está cada viñeta (variable `deck` en las bases).
 
 ```{r vinetas}
 vig <- read.csv("../input/factorial-vinetas-atributos.csv",
                 colClasses = c(vig_id = "character"), encoding = "UTF-8")
-vig <- vig[, c("vig_id", "mazo", "posicion", "sexo", "apellido_origen", "edad_tramo",
+vig <- vig[, c("vig_id", "deck", "posicion", "sexo", "apellido_origen", "edad_tramo",
                "dependencia_colegio", "educacion", "hijos", "educacion_madre", "sueldo_bruto")]
 names(vig) <- c("Viñeta", "Deck", "Posición", "Sexo", "Origen del apellido", "Edad",
                 "Colegio", "Educación", "Hijos", "Educación de la madre", "Sueldo bruto ($)")

@@ -137,13 +137,13 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./02-diseno-encuesta.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Diseño de encuesta</span></span></a>
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Diseño del estudio</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./03-instrumento.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Instrumento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Instrumentos</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -241,7 +241,70 @@ ul.task-list li input[type="checkbox"] {
 <p>Este capítulo describe las bases de datos de la Encuesta Economía Moral: qué bases existen, qué contienen y de qué estudio proviene cada una. La encuesta tiene ocho bases procesadas, cinco del panel 2019-2020 y tres del módulo factorial 2020.</p>
 <section id="acceso" class="level2">
 <h2 class="anchored" data-anchor-id="acceso">Acceso</h2>
-<p>Las bases procesadas estarán disponibles en la plataforma Zenodo, en [enlace por confirmar]. Cada base estará disponible en tres formatos: <code>.dta</code> (Stata), <code>.RData</code> (R) y <code>.sav</code> (SPSS).</p>
+<p>Las cinco bases procesadas del panel 2019-2020 se pueden descargar en tres formatos: <code>.dta</code> (Stata), <code>.RData</code> (R) y <code>.sav</code> (SPSS). También están disponibles en la plataforma Zenodo: <a href="https://zenodo.org/records/25701583" class="uri">https://zenodo.org/records/25701583</a>. Las bases del módulo factorial 2020 se describen en este capítulo, pero no se incluyen en la descarga.</p>
+<div id="tbl-descarga-panel" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-descarga-panel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;6.1: Descarga de las bases del panel 2019-2020
+</figcaption>
+<div aria-describedby="tbl-descarga-panel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>N.º</th>
+<th>Base</th>
+<th>Contenido</th>
+<th>Stata</th>
+<th>R</th>
+<th>SPSS</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td><code>db_proc_e3_w01</code></td>
+<td>Ola 1</td>
+<td><a href="https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/db_proc_e3_w01.dta">.dta</a></td>
+<td><a href="https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/db_proc_e3_w01.RData">.RData</a></td>
+<td><a href="https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/db_proc_e3_w01.sav">.sav</a></td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td><code>db_proc_e3_w02</code></td>
+<td>Ola 2</td>
+<td><a href="https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/db_proc_e3_w02.dta">.dta</a></td>
+<td><a href="https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/db_proc_e3_w02.RData">.RData</a></td>
+<td><a href="https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/db_proc_e3_w02.sav">.sav</a></td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td><code>db_proc_e3_w03</code></td>
+<td>Ola 3</td>
+<td><a href="https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/db_proc_e3_w03.dta">.dta</a></td>
+<td><a href="https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/db_proc_e3_w03.RData">.RData</a></td>
+<td><a href="https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/db_proc_e3_w03.sav">.sav</a></td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td><code>ecomoral_e3_wide</code></td>
+<td>Olas 1, 2 y 3, formato ancho</td>
+<td><a href="https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/ecomoral_e3_wide.dta">.dta</a></td>
+<td><a href="https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/ecomoral_e3_wide.RData">.RData</a></td>
+<td><a href="https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/ecomoral_e3_wide.sav">.sav</a></td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td><code>ecomoral_e3_long</code></td>
+<td>Olas 1, 2 y 3, formato largo</td>
+<td><a href="https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/ecomoral_e3_long.dta">.dta</a></td>
+<td><a href="https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/ecomoral_e3_long.RData">.RData</a></td>
+<td><a href="https://github.com/x0czz/encuesta-ecomoral/raw/main/output/data/ecomoral_e3_long.sav">.sav</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
 <p>Las bases publicadas están procesadas y anonimizadas. Cada persona tiene su propio identificador anónimo (<code>id</code>), que es el mismo en todas las olas y en ambos estudios: una persona que respondió el panel y el módulo factorial tiene el mismo <code>id</code> en las dos bases.</p>
 </section>
 <section id="sec-bases-panel" class="level2">
@@ -250,7 +313,7 @@ ul.task-list li input[type="checkbox"] {
 <div id="tbl-bases-panel" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-bases-panel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabla&nbsp;6.1: Bases procesadas del panel 2019-2020
+Tabla&nbsp;6.2: Bases procesadas del panel 2019-2020
 </figcaption>
 <div aria-describedby="tbl-bases-panel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -315,7 +378,7 @@ Tabla&nbsp;6.1: Bases procesadas del panel 2019-2020
 <div id="tbl-notacion-panel" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-notacion-panel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabla&nbsp;6.2: Prefijos de las variables del panel 2019-2020
+Tabla&nbsp;6.3: Prefijos de las variables del panel 2019-2020
 </figcaption>
 <div aria-describedby="tbl-notacion-panel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -379,7 +442,7 @@ Tabla&nbsp;6.2: Prefijos de las variables del panel 2019-2020
 <div id="tbl-bases-factorial" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-bases-factorial-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabla&nbsp;6.3: Bases procesadas del módulo factorial 2020
+Tabla&nbsp;6.4: Bases procesadas del módulo factorial 2020
 </figcaption>
 <div aria-describedby="tbl-bases-factorial-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -429,7 +492,7 @@ Tabla&nbsp;6.3: Bases procesadas del módulo factorial 2020
 <div id="tbl-notacion-factorial" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-notacion-factorial-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabla&nbsp;6.4: Prefijos de las variables del módulo factorial 2020
+Tabla&nbsp;6.5: Prefijos de las variables del módulo factorial 2020
 </figcaption>
 <div aria-describedby="tbl-notacion-factorial-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">

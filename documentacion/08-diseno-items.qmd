@@ -20,7 +20,7 @@ Este capítulo describe el contenido de las baterías de preguntas de cada estud
 | Salarios percibidos y justos | Cuánto gana al mes y cuánto debería ganar "el gerente de una gran empresa nacional" y "un obrero no calificado de una fábrica" | Abierta, en pesos | 1 y 3 |
 | Estatus subjetivo | Posición en la sociedad chilena: propia, de la familia de origen y de los hijos | 0 (nivel más bajo) a 10 (nivel más alto) | 1 y 3 |
 | Percepción de la pobreza | "¿Usted cree que actualmente en Chile la cantidad de personas pobres es mayor, igual o menor que hace 20 años atrás?" | Mayor / igual / menor | 1 y 2 |
-| Creencias neoliberales | 24 ítems en cuatro subescalas: desigualdad y discriminación como problemas del pasado (7), valoración de la competencia (5), capacidad personal para salir adelante (8) y rechazo a la intervención del Estado (5). Se agregó un ítem sobre las ganancias de los empresarios | Acuerdo | 3 |
+| Creencias neoliberales | 25 ítems en cuatro subescalas: desigualdad y discriminación como problemas del pasado (7), valoración de la competencia (5), capacidad personal para salir adelante (8) y rechazo a la intervención del Estado (5). Se agregó un ítem sobre las ganancias de los empresarios | Acuerdo | 3 |
 | Preguntas del experimento | Una pregunta de verificación después de cada texto del experimento de información y una pregunta de atención que pedía marcar el valor 5 | Opción múltiple | 2 |
 | Sociodemográficas | Sexo, tramo de edad (cinco tramos, de 18-24 a 55 o más), nivel educacional y comuna en las tres olas; actividad principal, ingresos del hogar y posición política en la ola 1; nacionalidad en la ola 3 | — | 1, 2 y 3 |
 
